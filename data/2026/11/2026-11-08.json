@@ -10202,10 +10202,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Parley is now Semaphore: use link.semaphore/semaphore (https://mcp.semaphore.link/mcp)."
-      },
       "updatedAt": {
         "from": "2026-11-05T14:13:17.660919Z",
         "to": "2026-11-08T05:10:37.713332Z"
@@ -10216,10 +10212,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.membase/membase"
       },
       "updatedAt": {
         "from": "2026-10-20T06:42:03.633416Z",
@@ -10232,10 +10224,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: data-centre tools are served by com.dcblueprint/data-centres at https://dcblueprint.com/mcp; scienceshot.com/mcp now serves com.scienceshot/science."
-      },
       "updatedAt": {
         "from": "2026-10-31T11:48:26.071955Z",
         "to": "2026-11-07T13:57:56.161554Z"
@@ -10246,10 +10234,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: no longer in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-06-29T18:41:13.633512Z",
@@ -10262,10 +10246,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: no longer in the NexGenData store. For macro data see com.thenextgennexus/energy-commodity-mcp."
-      },
       "updatedAt": {
         "from": "2026-06-21T21:59:13.769894Z",
         "to": "2026-11-07T23:05:15.360451Z"
@@ -10276,10 +10256,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: no longer in the NexGenData store. For FDA recalls see com.thenextgennexus/premium-data-mcp-server."
       },
       "updatedAt": {
         "from": "2026-06-29T18:41:13.852029Z",
@@ -10292,10 +10268,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: no longer in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-06-29T18:41:54.785292Z",
         "to": "2026-11-07T23:05:15.80587Z"
@@ -10306,10 +10278,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: removed from the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-04-26T18:49:35.996691Z",
@@ -10322,10 +10290,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/academic-research-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/academic-research-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:29.001201Z",
         "to": "2026-11-07T23:05:27.585008Z"
@@ -10336,10 +10300,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/developer-tools-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/developer-tools-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:29.397172Z",
@@ -10352,10 +10312,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/ecommerce-intelligence-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/ecommerce-intelligence-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:27.54569Z",
         "to": "2026-11-07T23:05:28.026649Z"
@@ -10366,10 +10322,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/finance-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/finance-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:24.99583Z",
@@ -10382,10 +10334,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: not in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:25.342858Z",
         "to": "2026-11-07T23:05:28.577195Z"
@@ -10396,10 +10344,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/google-maps-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/google-maps-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:26.48141Z",
@@ -10412,10 +10356,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/hr-compensation-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/hr-compensation-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:26.821992Z",
         "to": "2026-11-07T23:05:29.009128Z"
@@ -10426,10 +10366,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/legal-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/legal-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:27.181996Z",
@@ -10442,10 +10378,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/news-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/news-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:29.77867Z",
         "to": "2026-11-07T23:05:29.448574Z"
@@ -10456,10 +10388,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/real-estate-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/real-estate-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:27.884742Z",
@@ -10472,10 +10400,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/redfin-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/redfin-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:28.261067Z",
         "to": "2026-11-07T23:05:29.916913Z"
@@ -10486,10 +10410,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/seo-web-analysis-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/seo-web-analysis-mcp-server?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:30.122309Z",
@@ -10502,10 +10422,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/social-content-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/social-content-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:28.609252Z",
         "to": "2026-11-07T23:05:30.354878Z"
@@ -10516,10 +10432,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-07: not in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b"
       },
       "updatedAt": {
         "from": "2026-02-21T21:16:25.727978Z",
@@ -10532,10 +10444,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded 2026-11-07: use com.thenextgennexus/yahoo-finance-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/yahoo-finance-mcp-server?fpr=2ayu9b"
-      },
       "updatedAt": {
         "from": "2026-02-21T21:16:26.135787Z",
         "to": "2026-11-07T23:05:30.844412Z"
@@ -10546,10 +10454,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.GetFluvo/odoo-lint"
       },
       "updatedAt": {
         "from": "2026-11-01T23:56:05.889367Z",
@@ -10562,10 +10466,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: mnema is now io.github.mnema-work/mnema (https://github.com/mnema-work/mnema)"
-      },
       "updatedAt": {
         "from": "2026-11-04T21:39:32.846177Z",
         "to": "2026-11-07T23:02:48.755284Z"
@@ -10576,10 +10476,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.getlarkwright/aiops-field-notes-mcp (repo: github.com/getlarkwright/aiops-field-notes-mcp). Install the new entry."
       },
       "updatedAt": {
         "from": "2026-09-05T23:09:10.700012Z",
@@ -10592,10 +10488,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.getlarkwright/netip-mcp (repo: github.com/getlarkwright/netip-mcp). Install the new entry."
-      },
       "updatedAt": {
         "from": "2026-09-06T16:51:52.797156Z",
         "to": "2026-11-07T13:51:42.467114Z"
@@ -10606,10 +10498,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.getlarkwright/netops-field-notes-mcp (repo: github.com/getlarkwright/netops-field-notes-mcp). Install the new entry."
       },
       "updatedAt": {
         "from": "2026-09-06T18:13:46.41195Z",
@@ -10622,10 +10510,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.getlarkwright/secops-field-notes-mcp (repo: github.com/getlarkwright/secops-field-notes-mcp). Install the new entry."
-      },
       "updatedAt": {
         "from": "2026-09-06T18:28:06.651074Z",
         "to": "2026-11-07T13:51:42.957038Z"
@@ -10636,10 +10520,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows"
       },
       "updatedAt": {
         "from": "2026-10-28T17:15:34.974087Z",
@@ -10652,10 +10532,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows"
-      },
       "updatedAt": {
         "from": "2026-10-28T16:11:26.02052Z",
         "to": "2026-11-07T18:43:39.99312Z"
@@ -10666,10 +10542,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows"
       },
       "updatedAt": {
         "from": "2026-10-28T18:20:36.693205Z",
@@ -10682,10 +10554,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.sparka/live-quiz-poll-wordcloud"
-      },
       "updatedAt": {
         "from": "2026-11-02T05:41:47.805941Z",
         "to": "2026-11-07T21:52:58.933261Z"
@@ -10696,10 +10564,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to eu.comunicate/publishing (https://app.comunicate.eu/mcp). The old endpoint still works."
       },
       "updatedAt": {
         "from": "2026-09-08T23:52:59.329394Z",

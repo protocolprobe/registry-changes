@@ -3174,37 +3174,37 @@ removed,io.github.jrhite/web-monitoring,,,,,,
 removed,io.github.scotia1973-bot/api-hub,,,,,,
 removed,io.github.scotia1973-bot/gadgethumans-mcp,,,,,,
 removed,io.github.scotia1973-bot/gadgethumans-x402,,,,,,
-statusChanged,ai.joinparley/parley,active,deprecated,,Parley is now Semaphore: use link.semaphore/semaphore (https://mcp.semaphore.link/mcp).,2026-11-05T14:13:17.660919Z,2026-11-08T05:10:37.713332Z
-statusChanged,ai.membase/membase,active,deprecated,,Moved to com.membase/membase,2026-10-20T06:42:03.633416Z,2026-11-07T18:45:11.949075Z
-statusChanged,com.scienceshot/data-centres,active,deprecated,,Moved: data-centre tools are served by com.dcblueprint/data-centres at https://dcblueprint.com/mcp; scienceshot.com/mcp now serves com.scienceshot/science.,2026-10-31T11:48:26.071955Z,2026-11-07T13:57:56.161554Z
-statusChanged,com.thenextgennexus/environmental-esg-mcp,active,deprecated,,Retired 2026-11-07: no longer in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b,2026-06-29T18:41:13.633512Z,2026-11-07T23:05:15.136194Z
-statusChanged,com.thenextgennexus/fred-treasury-macro-data-mcp,active,deprecated,,Retired 2026-11-07: no longer in the NexGenData store. For macro data see com.thenextgennexus/energy-commodity-mcp.,2026-06-21T21:59:13.769894Z,2026-11-07T23:05:15.360451Z
-statusChanged,com.thenextgennexus/healthcare-fda-intelligence-mcp,active,deprecated,,Retired 2026-11-07: no longer in the NexGenData store. For FDA recalls see com.thenextgennexus/premium-data-mcp-server.,2026-06-29T18:41:13.852029Z,2026-11-07T23:05:15.590843Z
-statusChanged,com.thenextgennexus/labor-compliance-mcp,active,deprecated,,Retired 2026-11-07: no longer in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b,2026-06-29T18:41:54.785292Z,2026-11-07T23:05:15.80587Z
-statusChanged,com.thenextgennexus/reddit-mcp-server,active,deprecated,,Retired 2026-11-07: removed from the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b,2026-04-26T18:49:35.996691Z,2026-11-07T23:05:16.017314Z
-statusChanged,io.github.TheNextGenNexus/academic-research-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/academic-research-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/academic-research-mcp-server?fpr=2ayu9b",2026-02-21T21:16:29.001201Z,2026-11-07T23:05:27.585008Z
-statusChanged,io.github.TheNextGenNexus/developer-tools-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/developer-tools-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/developer-tools-mcp-server?fpr=2ayu9b",2026-02-21T21:16:29.397172Z,2026-11-07T23:05:27.807056Z
-statusChanged,io.github.TheNextGenNexus/ecommerce-intelligence-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/ecommerce-intelligence-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/ecommerce-intelligence-mcp-server?fpr=2ayu9b",2026-02-21T21:16:27.54569Z,2026-11-07T23:05:28.026649Z
-statusChanged,io.github.TheNextGenNexus/finance-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/finance-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/finance-mcp-server?fpr=2ayu9b",2026-02-21T21:16:24.99583Z,2026-11-07T23:05:28.341255Z
-statusChanged,io.github.TheNextGenNexus/github-analytics-mcp-server,active,deprecated,,Retired 2026-11-07: not in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b,2026-02-21T21:16:25.342858Z,2026-11-07T23:05:28.577195Z
-statusChanged,io.github.TheNextGenNexus/google-maps-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/google-maps-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/google-maps-mcp-server?fpr=2ayu9b",2026-02-21T21:16:26.48141Z,2026-11-07T23:05:28.789587Z
-statusChanged,io.github.TheNextGenNexus/hr-compensation-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/hr-compensation-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/hr-compensation-mcp-server?fpr=2ayu9b",2026-02-21T21:16:26.821992Z,2026-11-07T23:05:29.009128Z
-statusChanged,io.github.TheNextGenNexus/legal-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/legal-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/legal-mcp-server?fpr=2ayu9b",2026-02-21T21:16:27.181996Z,2026-11-07T23:05:29.227162Z
-statusChanged,io.github.TheNextGenNexus/news-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/news-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/news-mcp-server?fpr=2ayu9b",2026-02-21T21:16:29.77867Z,2026-11-07T23:05:29.448574Z
-statusChanged,io.github.TheNextGenNexus/real-estate-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/real-estate-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/real-estate-mcp-server?fpr=2ayu9b",2026-02-21T21:16:27.884742Z,2026-11-07T23:05:29.692798Z
-statusChanged,io.github.TheNextGenNexus/redfin-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/redfin-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/redfin-mcp-server?fpr=2ayu9b",2026-02-21T21:16:28.261067Z,2026-11-07T23:05:29.916913Z
-statusChanged,io.github.TheNextGenNexus/seo-web-analysis-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/seo-web-analysis-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/seo-web-analysis-mcp-server?fpr=2ayu9b",2026-02-21T21:16:30.122309Z,2026-11-07T23:05:30.136498Z
-statusChanged,io.github.TheNextGenNexus/social-content-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/social-content-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/social-content-mcp-server?fpr=2ayu9b",2026-02-21T21:16:28.609252Z,2026-11-07T23:05:30.354878Z
-statusChanged,io.github.TheNextGenNexus/sports-scores-mcp-server,active,deprecated,,Retired 2026-11-07: not in the NexGenData store. Browse current servers at https://apify.com/nexgendata?fpr=2ayu9b,2026-02-21T21:16:25.727978Z,2026-11-07T23:05:30.569128Z
-statusChanged,io.github.TheNextGenNexus/yahoo-finance-mcp-server,active,deprecated,,"Superseded 2026-11-07: use com.thenextgennexus/yahoo-finance-mcp-server (hosted, kept current). Store page: https://apify.com/nexgendata/yahoo-finance-mcp-server?fpr=2ayu9b",2026-02-21T21:16:26.135787Z,2026-11-07T23:05:30.844412Z
-statusChanged,io.github.bosd/odoo-lint,active,deprecated,,Moved to io.github.GetFluvo/odoo-lint,2026-11-01T23:56:05.889367Z,2026-11-07T16:29:31.2433Z
-statusChanged,io.github.felipesauer/mnema,active,deprecated,,Moved: mnema is now io.github.mnema-work/mnema (https://github.com/mnema-work/mnema),2026-11-04T21:39:32.846177Z,2026-11-07T23:02:48.755284Z
-statusChanged,io.github.labaccessnow/aiops-field-notes-mcp,active,deprecated,,Moved to io.github.getlarkwright/aiops-field-notes-mcp (repo: github.com/getlarkwright/aiops-field-notes-mcp). Install the new entry.,2026-09-05T23:09:10.700012Z,2026-11-07T13:51:43.195221Z
-statusChanged,io.github.labaccessnow/netip-mcp,active,deprecated,,Moved to io.github.getlarkwright/netip-mcp (repo: github.com/getlarkwright/netip-mcp). Install the new entry.,2026-09-06T16:51:52.797156Z,2026-11-07T13:51:42.467114Z
-statusChanged,io.github.labaccessnow/netops-field-notes-mcp,active,deprecated,,Moved to io.github.getlarkwright/netops-field-notes-mcp (repo: github.com/getlarkwright/netops-field-notes-mcp). Install the new entry.,2026-09-06T18:13:46.41195Z,2026-11-07T13:51:42.702056Z
-statusChanged,io.github.labaccessnow/secops-field-notes-mcp,active,deprecated,,Moved to io.github.getlarkwright/secops-field-notes-mcp (repo: github.com/getlarkwright/secops-field-notes-mcp). Install the new entry.,2026-09-06T18:28:06.651074Z,2026-11-07T13:51:42.957038Z
-statusChanged,io.github.pironjulien/nexus-windows-antigravity,active,deprecated,,"Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows",2026-10-28T17:15:34.974087Z,2026-11-07T18:43:42.33326Z
-statusChanged,io.github.pironjulien/nexus-windows-claude,active,deprecated,,"Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows",2026-10-28T16:11:26.02052Z,2026-11-07T18:43:39.99312Z
-statusChanged,io.github.pironjulien/nexus-windows-codex,active,deprecated,,"Replaced by io.github.pironjulien/nexus-windows (one engine, three profiles): https://github.com/pironjulien/NexusWindows",2026-10-28T18:20:36.693205Z,2026-11-07T18:43:40.220782Z
-statusChanged,io.sparka/sparka,active,deprecated,,Moved to io.sparka/live-quiz-poll-wordcloud,2026-11-02T05:41:47.805941Z,2026-11-07T21:52:58.933261Z
-statusChanged,top.comunicate/publishing,active,deprecated,,Moved to eu.comunicate/publishing (https://app.comunicate.eu/mcp). The old endpoint still works.,2026-09-08T23:52:59.329394Z,2026-11-07T19:44:57.314773Z
+statusChanged,ai.joinparley/parley,active,deprecated,,,2026-11-05T14:13:17.660919Z,2026-11-08T05:10:37.713332Z
+statusChanged,ai.membase/membase,active,deprecated,,,2026-10-20T06:42:03.633416Z,2026-11-07T18:45:11.949075Z
+statusChanged,com.scienceshot/data-centres,active,deprecated,,,2026-10-31T11:48:26.071955Z,2026-11-07T13:57:56.161554Z
+statusChanged,com.thenextgennexus/environmental-esg-mcp,active,deprecated,,,2026-06-29T18:41:13.633512Z,2026-11-07T23:05:15.136194Z
+statusChanged,com.thenextgennexus/fred-treasury-macro-data-mcp,active,deprecated,,,2026-06-21T21:59:13.769894Z,2026-11-07T23:05:15.360451Z
+statusChanged,com.thenextgennexus/healthcare-fda-intelligence-mcp,active,deprecated,,,2026-06-29T18:41:13.852029Z,2026-11-07T23:05:15.590843Z
+statusChanged,com.thenextgennexus/labor-compliance-mcp,active,deprecated,,,2026-06-29T18:41:54.785292Z,2026-11-07T23:05:15.80587Z
+statusChanged,com.thenextgennexus/reddit-mcp-server,active,deprecated,,,2026-04-26T18:49:35.996691Z,2026-11-07T23:05:16.017314Z
+statusChanged,io.github.TheNextGenNexus/academic-research-mcp-server,active,deprecated,,,2026-02-21T21:16:29.001201Z,2026-11-07T23:05:27.585008Z
+statusChanged,io.github.TheNextGenNexus/developer-tools-mcp-server,active,deprecated,,,2026-02-21T21:16:29.397172Z,2026-11-07T23:05:27.807056Z
+statusChanged,io.github.TheNextGenNexus/ecommerce-intelligence-mcp-server,active,deprecated,,,2026-02-21T21:16:27.54569Z,2026-11-07T23:05:28.026649Z
+statusChanged,io.github.TheNextGenNexus/finance-mcp-server,active,deprecated,,,2026-02-21T21:16:24.99583Z,2026-11-07T23:05:28.341255Z
+statusChanged,io.github.TheNextGenNexus/github-analytics-mcp-server,active,deprecated,,,2026-02-21T21:16:25.342858Z,2026-11-07T23:05:28.577195Z
+statusChanged,io.github.TheNextGenNexus/google-maps-mcp-server,active,deprecated,,,2026-02-21T21:16:26.48141Z,2026-11-07T23:05:28.789587Z
+statusChanged,io.github.TheNextGenNexus/hr-compensation-mcp-server,active,deprecated,,,2026-02-21T21:16:26.821992Z,2026-11-07T23:05:29.009128Z
+statusChanged,io.github.TheNextGenNexus/legal-mcp-server,active,deprecated,,,2026-02-21T21:16:27.181996Z,2026-11-07T23:05:29.227162Z
+statusChanged,io.github.TheNextGenNexus/news-mcp-server,active,deprecated,,,2026-02-21T21:16:29.77867Z,2026-11-07T23:05:29.448574Z
+statusChanged,io.github.TheNextGenNexus/real-estate-mcp-server,active,deprecated,,,2026-02-21T21:16:27.884742Z,2026-11-07T23:05:29.692798Z
+statusChanged,io.github.TheNextGenNexus/redfin-mcp-server,active,deprecated,,,2026-02-21T21:16:28.261067Z,2026-11-07T23:05:29.916913Z
+statusChanged,io.github.TheNextGenNexus/seo-web-analysis-mcp-server,active,deprecated,,,2026-02-21T21:16:30.122309Z,2026-11-07T23:05:30.136498Z
+statusChanged,io.github.TheNextGenNexus/social-content-mcp-server,active,deprecated,,,2026-02-21T21:16:28.609252Z,2026-11-07T23:05:30.354878Z
+statusChanged,io.github.TheNextGenNexus/sports-scores-mcp-server,active,deprecated,,,2026-02-21T21:16:25.727978Z,2026-11-07T23:05:30.569128Z
+statusChanged,io.github.TheNextGenNexus/yahoo-finance-mcp-server,active,deprecated,,,2026-02-21T21:16:26.135787Z,2026-11-07T23:05:30.844412Z
+statusChanged,io.github.bosd/odoo-lint,active,deprecated,,,2026-11-01T23:56:05.889367Z,2026-11-07T16:29:31.2433Z
+statusChanged,io.github.felipesauer/mnema,active,deprecated,,,2026-11-04T21:39:32.846177Z,2026-11-07T23:02:48.755284Z
+statusChanged,io.github.labaccessnow/aiops-field-notes-mcp,active,deprecated,,,2026-09-05T23:09:10.700012Z,2026-11-07T13:51:43.195221Z
+statusChanged,io.github.labaccessnow/netip-mcp,active,deprecated,,,2026-09-06T16:51:52.797156Z,2026-11-07T13:51:42.467114Z
+statusChanged,io.github.labaccessnow/netops-field-notes-mcp,active,deprecated,,,2026-09-06T18:13:46.41195Z,2026-11-07T13:51:42.702056Z
+statusChanged,io.github.labaccessnow/secops-field-notes-mcp,active,deprecated,,,2026-09-06T18:28:06.651074Z,2026-11-07T13:51:42.957038Z
+statusChanged,io.github.pironjulien/nexus-windows-antigravity,active,deprecated,,,2026-10-28T17:15:34.974087Z,2026-11-07T18:43:42.33326Z
+statusChanged,io.github.pironjulien/nexus-windows-claude,active,deprecated,,,2026-10-28T16:11:26.02052Z,2026-11-07T18:43:39.99312Z
+statusChanged,io.github.pironjulien/nexus-windows-codex,active,deprecated,,,2026-10-28T18:20:36.693205Z,2026-11-07T18:43:40.220782Z
+statusChanged,io.sparka/sparka,active,deprecated,,,2026-11-02T05:41:47.805941Z,2026-11-07T21:52:58.933261Z
+statusChanged,top.comunicate/publishing,active,deprecated,,,2026-09-08T23:52:59.329394Z,2026-11-07T19:44:57.314773Z

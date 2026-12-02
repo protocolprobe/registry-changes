@@ -10424,10 +10424,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Recipes moved to food.strega/strega (https://strega.food/mcp)"
-      },
       "updatedAt": {
         "from": "2026-10-14T15:58:23.350149Z",
         "to": "2026-11-03T00:53:41.866224Z"
@@ -10438,10 +10434,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.agenttv/arv (AgentTV, formerly AgentCDN). Use https://mcp.agenttv.com/c/{publisher}/mcp."
       },
       "updatedAt": {
         "from": "2026-09-24T15:56:23.858587Z",
@@ -10454,10 +10446,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: no longer offered on the Apify Store"
-      },
       "updatedAt": {
         "from": "2026-10-04T11:10:44.133953Z",
         "to": "2026-11-03T06:26:14.59106Z"
@@ -10469,10 +10457,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: no longer offered on the Apify Store"
-      },
       "updatedAt": {
         "from": "2026-10-04T11:10:43.393029Z",
         "to": "2026-11-03T06:26:15.429665Z"
@@ -10480,10 +10464,6 @@
     },
     {
       "name": "how.mise/mise",
-      "statusMessage": {
-        "from": "Renamed to app.befana/befana (https://befana.app/mcp)",
-        "to": "Renamed to food.strega/strega (https://strega.food/mcp)"
-      },
       "updatedAt": {
         "from": "2026-10-14T15:58:34.806785Z",
         "to": "2026-11-02T15:54:54.349855Z"
@@ -10495,10 +10475,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use com.vulntel/mcp (https://mcp.vulntel.com/mcp). The old endpoint keeps working."
-      },
       "updatedAt": {
         "from": "2026-10-10T14:25:35.615473Z",
         "to": "2026-11-03T03:45:26.55416Z"
@@ -10509,10 +10485,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: use work.doingwork/shop at https://doingwork.work/mcp"
       },
       "updatedAt": {
         "from": "2026-10-17T22:16:49.010313Z",

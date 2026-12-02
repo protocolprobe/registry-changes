@@ -2728,10 +2728,10 @@ removed,io.github.jfarcand/iphone-mirroir-mcp,,,,,,
 removed,net.csclear/wire,,,,,,
 removed,online.creditunions/creditunions-online,,,,,,
 removed,you.curo/curo,,,,,,
-statusChanged,app.befana/befana,active,deprecated,,Recipes moved to food.strega/strega (https://strega.food/mcp),2026-10-14T15:58:23.350149Z,2026-11-03T00:53:41.866224Z
-statusChanged,com.agentcdn/arv,active,deprecated,,"Moved to com.agenttv/arv (AgentTV, formerly AgentCDN). Use https://mcp.agenttv.com/c/{publisher}/mcp.",2026-09-24T15:56:23.858587Z,2026-11-02T16:51:38.250815Z
-statusChanged,com.meridianlabssoftware/eu-uk-tenders-scraper,active,deprecated,,Retired: no longer offered on the Apify Store,2026-10-04T11:10:44.133953Z,2026-11-03T06:26:14.59106Z
-statusChanged,com.meridianlabssoftware/sec-form-d-funding-rounds,active,deprecated,,Retired: no longer offered on the Apify Store,2026-10-04T11:10:43.393029Z,2026-11-03T06:26:15.429665Z
-statusChanged,how.mise/mise,,,Renamed to app.befana/befana (https://befana.app/mcp),Renamed to food.strega/strega (https://strega.food/mcp),2026-10-14T15:58:34.806785Z,2026-11-02T15:54:54.349855Z
-statusChanged,io.github.rozetyp/vuln-intel,active,deprecated,,Renamed: use com.vulntel/mcp (https://mcp.vulntel.com/mcp). The old endpoint keeps working.,2026-10-10T14:25:35.615473Z,2026-11-03T03:45:26.55416Z
-statusChanged,work.doingwork/home,active,deprecated,,Moved: use work.doingwork/shop at https://doingwork.work/mcp,2026-10-17T22:16:49.010313Z,2026-11-03T00:19:44.426254Z
+statusChanged,app.befana/befana,active,deprecated,,,2026-10-14T15:58:23.350149Z,2026-11-03T00:53:41.866224Z
+statusChanged,com.agentcdn/arv,active,deprecated,,,2026-09-24T15:56:23.858587Z,2026-11-02T16:51:38.250815Z
+statusChanged,com.meridianlabssoftware/eu-uk-tenders-scraper,active,deprecated,,,2026-10-04T11:10:44.133953Z,2026-11-03T06:26:14.59106Z
+statusChanged,com.meridianlabssoftware/sec-form-d-funding-rounds,active,deprecated,,,2026-10-04T11:10:43.393029Z,2026-11-03T06:26:15.429665Z
+statusChanged,how.mise/mise,,,,,2026-10-14T15:58:34.806785Z,2026-11-02T15:54:54.349855Z
+statusChanged,io.github.rozetyp/vuln-intel,active,deprecated,,,2026-10-10T14:25:35.615473Z,2026-11-03T03:45:26.55416Z
+statusChanged,work.doingwork/home,active,deprecated,,,2026-10-17T22:16:49.010313Z,2026-11-03T00:19:44.426254Z

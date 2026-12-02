@@ -1637,9 +1637,9 @@ newVersion,xyz.agoreum/agoreum,0.19.0,0.20.0,,,,
 newVersion,xyz.agoreum/agoreum-public,0.19.0,0.20.0,,,,
 newVersion,xyz.arithym/arithym,5.0.0,6.2.0,,,,
 newVersion,xyz.shuita/ai-price,1.1.0,1.2.0,,,,
-statusChanged,com.browserssh/browser-ssh,active,deprecated,,This listing described an agent product Browser SSH no longer offers. See https://browserssh.com.,2026-07-21T00:16:20.287691Z,2026-11-08T21:23:31.971548Z
-statusChanged,com.flatlandfi/flatland,active,deprecated,,Retired. Use flatland desk: https://flatlandfi.com/download. Existing API keys keep working.,2026-07-02T12:07:26.13285Z,2026-11-08T19:50:55.235192Z
-statusChanged,com.usegithubthing/ugt,active,deprecated,,UGT is now Use the Geek Thing: com.usegeekthing/ugt,2026-11-05T09:23:58.979436Z,2026-11-09T01:55:59.926664Z
-statusChanged,io.github.Layropro/layro,active,deprecated,,Renamed to Liro. Use dev.liro/liro (https://liro.dev/api/mcp). The old address keeps working.,2026-10-29T05:53:05.217077Z,2026-11-09T07:01:21.496678Z
+statusChanged,com.browserssh/browser-ssh,active,deprecated,,,2026-07-21T00:16:20.287691Z,2026-11-08T21:23:31.971548Z
+statusChanged,com.flatlandfi/flatland,active,deprecated,,,2026-07-02T12:07:26.13285Z,2026-11-08T19:50:55.235192Z
+statusChanged,com.usegithubthing/ugt,active,deprecated,,,2026-11-05T09:23:58.979436Z,2026-11-09T01:55:59.926664Z
+statusChanged,io.github.Layropro/layro,active,deprecated,,,2026-10-29T05:53:05.217077Z,2026-11-09T07:01:21.496678Z
 statusChanged,io.github.fi4all/algoum-mcp,,,,,2026-10-11T11:02:36.337759Z,2026-11-08T14:43:48.353948Z
-statusChanged,net.homonoia/homonoia,active,deprecated,,"Renamed to Homonia: use net.homonia/homonia, at https://homonia.net/mcp. homonoia.net now only redirects there.",2026-11-08T00:58:52.495446Z,2026-11-09T04:10:29.467918Z
+statusChanged,net.homonoia/homonoia,active,deprecated,,,2026-11-08T00:58:52.495446Z,2026-11-09T04:10:29.467918Z

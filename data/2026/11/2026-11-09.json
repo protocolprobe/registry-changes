@@ -5560,10 +5560,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "This listing described an agent product Browser SSH no longer offers. See https://browserssh.com."
-      },
       "updatedAt": {
         "from": "2026-07-21T00:16:20.287691Z",
         "to": "2026-11-08T21:23:31.971548Z"
@@ -5574,10 +5570,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. Use flatland desk: https://flatlandfi.com/download. Existing API keys keep working."
       },
       "updatedAt": {
         "from": "2026-07-02T12:07:26.13285Z",
@@ -5590,10 +5582,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "UGT is now Use the Geek Thing: com.usegeekthing/ugt"
-      },
       "updatedAt": {
         "from": "2026-11-05T09:23:58.979436Z",
         "to": "2026-11-09T01:55:59.926664Z"
@@ -5604,10 +5592,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to Liro. Use dev.liro/liro (https://liro.dev/api/mcp). The old address keeps working."
       },
       "updatedAt": {
         "from": "2026-10-29T05:53:05.217077Z",
@@ -5626,10 +5610,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to Homonia: use net.homonia/homonia, at https://homonia.net/mcp. homonoia.net now only redirects there."
       },
       "updatedAt": {
         "from": "2026-11-08T00:58:52.495446Z",

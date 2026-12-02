@@ -3102,11 +3102,11 @@ removed,io.github.ekdh600/korean-quotation-demo,,,,,,
 removed,io.github.rwaldman/agentbits,,,,,,
 removed,io.usefulapi/fieldedge,,,,,,
 removed,io.usefulapi/silverfin,,,,,,
-statusChanged,ai.agentgates/mcp,active,deprecated,,The Agentgates MCP server for agents is ai.agentgates/compute (https://mcp.agentgates.ai/compute).,2026-11-03T05:11:06.221525Z,2026-11-16T19:34:09.473134Z
-statusChanged,ai.legitreviews/legitreviews,active,deprecated,,Moved to com.isitlegitreviews/isitlegit (https://isitlegitreviews.com/mcp),2026-11-03T08:09:23.510452Z,2026-11-17T11:10:26.651498Z
-statusChanged,app.vibecom/growth,active,deprecated,,Renamed to app.risemore/growth. Connect to https://www.risemore.app/mcp.,2026-05-09T05:23:54.306364Z,2026-11-17T04:16:29.605806Z
-statusChanged,build.co/cobuild,active,deprecated,,Moved to sh.cobuild/cobuild (https://cobuild.sh/mcp); co.build expired.,2026-11-04T11:31:55.986904Z,2026-11-16T18:21:45.152066Z
-statusChanged,io.github.Round-Tower/m1k3,active,deprecated,,Moved: M1K3 is listed as app.m1k3/m1k3.,2026-11-15T12:26:33.806021Z,2026-11-16T12:53:07.822058Z
-statusChanged,io.github.jasonstockman/warmio,active,deprecated,,"Replaced by io.warm/mcp, the hosted Warm server at https://app.warm.io/mcp.",2026-07-15T02:02:26.422174Z,2026-11-16T18:21:36.883073Z
-statusChanged,io.github.mithgalalfayez/nullclear,active,deprecated,,Moved to io.github.Nullclear-Protocol/nullclear,2026-10-16T01:05:08.244503Z,2026-11-16T22:48:10.446555Z
-statusChanged,nl.struq/struq,active,deprecated,,Moved to app.struq/struq (Struq lives at struq.app). Same server: https://struq.app/api/mcp.,2026-11-16T06:45:26.801702Z,2026-11-16T22:15:02.770605Z
+statusChanged,ai.agentgates/mcp,active,deprecated,,,2026-11-03T05:11:06.221525Z,2026-11-16T19:34:09.473134Z
+statusChanged,ai.legitreviews/legitreviews,active,deprecated,,,2026-11-03T08:09:23.510452Z,2026-11-17T11:10:26.651498Z
+statusChanged,app.vibecom/growth,active,deprecated,,,2026-05-09T05:23:54.306364Z,2026-11-17T04:16:29.605806Z
+statusChanged,build.co/cobuild,active,deprecated,,,2026-11-04T11:31:55.986904Z,2026-11-16T18:21:45.152066Z
+statusChanged,io.github.Round-Tower/m1k3,active,deprecated,,,2026-11-15T12:26:33.806021Z,2026-11-16T12:53:07.822058Z
+statusChanged,io.github.jasonstockman/warmio,active,deprecated,,,2026-07-15T02:02:26.422174Z,2026-11-16T18:21:36.883073Z
+statusChanged,io.github.mithgalalfayez/nullclear,active,deprecated,,,2026-10-16T01:05:08.244503Z,2026-11-16T22:48:10.446555Z
+statusChanged,nl.struq/struq,active,deprecated,,,2026-11-16T06:45:26.801702Z,2026-11-16T22:15:02.770605Z

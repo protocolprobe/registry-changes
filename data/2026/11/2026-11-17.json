@@ -12558,10 +12558,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "The Agentgates MCP server for agents is ai.agentgates/compute (https://mcp.agentgates.ai/compute)."
-      },
       "updatedAt": {
         "from": "2026-11-03T05:11:06.221525Z",
         "to": "2026-11-16T19:34:09.473134Z"
@@ -12572,10 +12568,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.isitlegitreviews/isitlegit (https://isitlegitreviews.com/mcp)"
       },
       "updatedAt": {
         "from": "2026-11-03T08:09:23.510452Z",
@@ -12588,10 +12580,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to app.risemore/growth. Connect to https://www.risemore.app/mcp."
-      },
       "updatedAt": {
         "from": "2026-05-09T05:23:54.306364Z",
         "to": "2026-11-17T04:16:29.605806Z"
@@ -12602,10 +12590,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to sh.cobuild/cobuild (https://cobuild.sh/mcp); co.build expired."
       },
       "updatedAt": {
         "from": "2026-11-04T11:31:55.986904Z",
@@ -12618,10 +12602,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: M1K3 is listed as app.m1k3/m1k3."
-      },
       "updatedAt": {
         "from": "2026-11-15T12:26:33.806021Z",
         "to": "2026-11-16T12:53:07.822058Z"
@@ -12632,10 +12612,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.warm/mcp, the hosted Warm server at https://app.warm.io/mcp."
       },
       "updatedAt": {
         "from": "2026-07-15T02:02:26.422174Z",
@@ -12648,10 +12624,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Nullclear-Protocol/nullclear"
-      },
       "updatedAt": {
         "from": "2026-10-16T01:05:08.244503Z",
         "to": "2026-11-16T22:48:10.446555Z"
@@ -12662,10 +12634,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to app.struq/struq (Struq lives at struq.app). Same server: https://struq.app/api/mcp."
       },
       "updatedAt": {
         "from": "2026-11-16T06:45:26.801702Z",

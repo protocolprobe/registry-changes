@@ -2459,12 +2459,12 @@ removed,io.github.Apex-Foundation/copilot-mcp,,,,,,
 removed,io.github.Archaofan/xusbcan,,,,,,
 removed,io.github.ChanghuLiu/factorytalk-import-preflight,,,,,,
 removed,io.transopt.delopt.api/mcp,,,,,,
-statusChanged,com.itbisp/imoveis,active,deprecated,,Merged into com.itbisp/itbisp (ITBI API): same endpoint https://itbisp.com/mcp,2026-11-03T17:51:21.05108Z,2026-11-26T11:55:52.124196Z
-statusChanged,com.neurouter/gateway,active,deprecated,,Renamed to com.neurouter/hub (Neurouter Hub),2026-11-24T21:02:50.615017Z,2026-11-26T01:29:11.963217Z
-statusChanged,gg.primitives/mcp,active,deprecated,,Moved to com.primitives/mcp,2026-11-18T16:44:32.092477Z,2026-11-25T20:50:24.310026Z
-statusChanged,io.github.aashishmahajan/kube-noob,active,deprecated,,Moved to io.github.kube-noob/kube-noob,2026-10-31T05:08:58.305997Z,2026-11-25T19:14:33.362977Z
-statusChanged,io.github.courtsapp/mcp,active,deprecated,,Moved to com.courtsapp/mcp,2026-11-19T18:17:20.165474Z,2026-11-25T20:18:51.185051Z
-statusChanged,io.github.jams4code/cypress-mcp,active,deprecated,,Moved to com.jadev-corp/cypress-mcp,2026-11-24T14:59:37.948551Z,2026-11-25T16:59:18.992227Z
-statusChanged,io.github.makz81/spendlog,active,deprecated,,No longer maintained.,2026-03-30T13:02:15.513615Z,2026-11-25T13:13:12.322555Z
-statusChanged,io.github.probityai/agent-evidence-mcp,active,deprecated,,Moved to org.probityai/agent-evidence-mcp,2026-11-21T17:49:29.016641Z,2026-11-26T08:33:14.512445Z
-statusChanged,site.chatgpt.orellise.relay-agent-services/relay,active,deprecated,,Renamed. Use com.toolskipper/toolskipper at https://toolskipper.com/api/mcp.,2026-10-12T20:43:08.479056Z,2026-11-25T21:15:44.570541Z
+statusChanged,com.itbisp/imoveis,active,deprecated,,,2026-11-03T17:51:21.05108Z,2026-11-26T11:55:52.124196Z
+statusChanged,com.neurouter/gateway,active,deprecated,,,2026-11-24T21:02:50.615017Z,2026-11-26T01:29:11.963217Z
+statusChanged,gg.primitives/mcp,active,deprecated,,,2026-11-18T16:44:32.092477Z,2026-11-25T20:50:24.310026Z
+statusChanged,io.github.aashishmahajan/kube-noob,active,deprecated,,,2026-10-31T05:08:58.305997Z,2026-11-25T19:14:33.362977Z
+statusChanged,io.github.courtsapp/mcp,active,deprecated,,,2026-11-19T18:17:20.165474Z,2026-11-25T20:18:51.185051Z
+statusChanged,io.github.jams4code/cypress-mcp,active,deprecated,,,2026-11-24T14:59:37.948551Z,2026-11-25T16:59:18.992227Z
+statusChanged,io.github.makz81/spendlog,active,deprecated,,,2026-03-30T13:02:15.513615Z,2026-11-25T13:13:12.322555Z
+statusChanged,io.github.probityai/agent-evidence-mcp,active,deprecated,,,2026-11-21T17:49:29.016641Z,2026-11-26T08:33:14.512445Z
+statusChanged,site.chatgpt.orellise.relay-agent-services/relay,active,deprecated,,,2026-10-12T20:43:08.479056Z,2026-11-25T21:15:44.570541Z

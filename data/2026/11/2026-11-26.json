@@ -7107,10 +7107,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Merged into com.itbisp/itbisp (ITBI API): same endpoint https://itbisp.com/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-03T17:51:21.05108Z",
         "to": "2026-11-26T11:55:52.124196Z"
@@ -7121,10 +7117,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.neurouter/hub (Neurouter Hub)"
       },
       "updatedAt": {
         "from": "2026-11-24T21:02:50.615017Z",
@@ -7137,10 +7129,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.primitives/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-18T16:44:32.092477Z",
         "to": "2026-11-25T20:50:24.310026Z"
@@ -7151,10 +7139,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.kube-noob/kube-noob"
       },
       "updatedAt": {
         "from": "2026-10-31T05:08:58.305997Z",
@@ -7167,10 +7151,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.courtsapp/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-19T18:17:20.165474Z",
         "to": "2026-11-25T20:18:51.185051Z"
@@ -7181,10 +7161,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.jadev-corp/cypress-mcp"
       },
       "updatedAt": {
         "from": "2026-11-24T14:59:37.948551Z",
@@ -7197,10 +7173,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "No longer maintained."
-      },
       "updatedAt": {
         "from": "2026-03-30T13:02:15.513615Z",
         "to": "2026-11-25T13:13:12.322555Z"
@@ -7212,10 +7184,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to org.probityai/agent-evidence-mcp"
-      },
       "updatedAt": {
         "from": "2026-11-21T17:49:29.016641Z",
         "to": "2026-11-26T08:33:14.512445Z"
@@ -7226,10 +7194,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed. Use com.toolskipper/toolskipper at https://toolskipper.com/api/mcp."
       },
       "updatedAt": {
         "from": "2026-10-12T20:43:08.479056Z",

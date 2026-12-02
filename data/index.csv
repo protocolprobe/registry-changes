@@ -1,4 +1,5 @@
 date,previous_snapshot,snapshot_at,source,servers,new,new_version,removed,returned,loaded_at,page,status_changed
+2026-11-05,2026-11-04,2026-11-05T12:07:08.529Z,daily pull,57026,555,2059,17,0,2026-11-05T14:33:39.998Z,https://protocolprobe.com/mcp/changes/2026-11-05,8
 2026-11-04,2026-11-03,2026-11-04T12:23:25.385Z,daily pull,56488,725,1890,10,0,2026-11-04T14:42:28.121Z,https://protocolprobe.com/mcp/changes/2026-11-04,5
 2026-11-03,2026-11-02,2026-11-03T12:21:41.033Z,daily pull,55773,799,1916,14,0,2026-11-03T15:12:36.720Z,https://protocolprobe.com/mcp/changes/2026-11-03,7
 2026-11-02,2026-11-01,2026-11-02T12:30:26.647Z,daily pull,54988,588,1652,6,1,2026-11-02T15:11:11.412Z,https://protocolprobe.com/mcp/changes/2026-11-02,6

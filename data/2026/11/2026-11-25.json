@@ -8668,10 +8668,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "NativePort's API gateway is being discontinued. NativePort now connects your team's AIs: https://nativeport.ai/"
-      },
       "updatedAt": {
         "from": "2026-10-01T02:17:06.448245Z",
         "to": "2026-11-24T15:12:33.157733Z"
@@ -8682,10 +8678,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.aidoptio/aidoptio; same endpoint."
       },
       "updatedAt": {
         "from": "2026-11-17T13:23:13.175442Z",
@@ -8705,10 +8697,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by za.co.customblinds/shop (same endpoint, current tools). Use that entry."
-      },
       "updatedAt": {
         "from": "2026-05-28T08:19:05.012728Z",
         "to": "2026-11-24T06:43:10.045448Z"
@@ -8719,10 +8707,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use io.github.SongRenShuo/mybatis-plus-sql-visualizer"
       },
       "updatedAt": {
         "from": "2026-11-23T08:50:53.185141Z",
@@ -8735,10 +8719,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Duplicate listing. Use com.agentready-tools/catalog."
-      },
       "updatedAt": {
         "from": "2026-11-20T16:58:11.937984Z",
         "to": "2026-11-24T08:42:16.412385Z"
@@ -8749,10 +8729,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by net.vealth/vealth: https://vealth.net/mcp, and https://vealth.net/mcp?mode=lean for small-context agents."
       },
       "updatedAt": {
         "from": "2026-08-02T21:55:58.72902Z",
@@ -8765,10 +8741,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 20 Nov 2026: the /mcp endpoint now returns 410. Wren has closed."
-      },
       "updatedAt": {
         "from": "2026-10-28T20:12:15.736203Z",
         "to": "2026-11-25T06:00:51.615236Z"
@@ -8779,10 +8751,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.clerk/mcp"
       },
       "updatedAt": {
         "from": "2026-03-09T21:12:24.707489Z",
@@ -8795,10 +8763,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Service will shut down on 2026-12-02. / 2026-12-02에 서비스를 종료해요"
-      },
       "updatedAt": {
         "from": "2026-10-24T04:52:42.593344Z",
         "to": "2026-11-24T15:43:46.233866Z"
@@ -8809,10 +8773,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.sapientsai/temporal-mcp-server (same npm package, temporal-mcp-server)."
       },
       "updatedAt": {
         "from": "2026-11-15T21:38:25.43445Z",
@@ -8825,10 +8785,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.chempane/chempane. Existing chemdraw-mcp installations remain compatible; use the new registry entry for new installations."
-      },
       "updatedAt": {
         "from": "2026-11-22T17:11:55.391482Z",
         "to": "2026-11-24T15:17:01.231113Z"
@@ -8840,10 +8796,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.pdxlab/trustmodel-mcp"
-      },
       "updatedAt": {
         "from": "2026-06-10T13:28:52.316976Z",
         "to": "2026-11-24T18:51:16.452091Z"
@@ -8854,10 +8806,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use ai.maxaeo/ai-visibility-api (hosted)"
       },
       "updatedAt": {
         "from": "2026-08-26T09:00:41.048941Z",

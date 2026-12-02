@@ -2851,18 +2851,18 @@ removed,io.github.neverinfamous/sqlite-mcp-server,,,,,,
 removed,io.github.stand-out-of-my-sun/diogenes-eve-frontier-mcp,,,,,,
 removed,io.github.zoharbabin/google-researcher,,,,,,
 returned,com.aeoauditing/aeo-auditor-mcp,,,,,,
-statusChanged,ai.nativeport/mcp,active,deprecated,,NativePort's API gateway is being discontinued. NativePort now connects your team's AIs: https://nativeport.ai/,2026-10-01T02:17:06.448245Z,2026-11-24T15:12:33.157733Z
-statusChanged,com.aidoptio/advisor,active,deprecated,,Renamed to com.aidoptio/aidoptio; same endpoint.,2026-11-17T13:23:13.175442Z,2026-11-24T21:19:45.115327Z
+statusChanged,ai.nativeport/mcp,active,deprecated,,,2026-10-01T02:17:06.448245Z,2026-11-24T15:12:33.157733Z
+statusChanged,com.aidoptio/advisor,active,deprecated,,,2026-11-17T13:23:13.175442Z,2026-11-24T21:19:45.115327Z
 statusChanged,dev.whiteintel/whiteintel,,,,,2026-08-19T22:48:11.333089Z,2026-11-24T10:55:01.265561Z
-statusChanged,io.github.CustomBlinds/cb-shop,active,deprecated,,"Superseded by za.co.customblinds/shop (same endpoint, current tools). Use that entry.",2026-05-28T08:19:05.012728Z,2026-11-24T06:43:10.045448Z
-statusChanged,io.github.SongRenShuo/sql-visualizer,active,deprecated,,Renamed: use io.github.SongRenShuo/mybatis-plus-sql-visualizer,2026-11-23T08:50:53.185141Z,2026-11-24T15:33:03.486734Z
-statusChanged,io.github.agentready-tools/agentready-tools,active,deprecated,,Duplicate listing. Use com.agentready-tools/catalog.,2026-11-20T16:58:11.937984Z,2026-11-24T08:42:16.412385Z
-statusChanged,io.github.brawlaphant/vealth,active,deprecated,,"Replaced by net.vealth/vealth: https://vealth.net/mcp, and https://vealth.net/mcp?mode=lean for small-context agents.",2026-08-02T21:55:58.72902Z,2026-11-24T09:13:06.08756Z
-statusChanged,io.github.claudeisgod/wren-presign-check,active,deprecated,,Retired 20 Nov 2026: the /mcp endpoint now returns 410. Wren has closed.,2026-10-28T20:12:15.736203Z,2026-11-25T06:00:51.615236Z
-statusChanged,io.github.clerk/mcp-server,active,deprecated,,Moved to com.clerk/mcp,2026-03-09T21:12:24.707489Z,2026-11-24T09:13:25.092412Z
-statusChanged,io.github.goyo-studio/korean-real-estate-mcp,active,deprecated,,Service will shut down on 2026-12-02. / 2026-12-02에 서비스를 종료해요,2026-10-24T04:52:42.593344Z,2026-11-24T15:43:46.233866Z
-statusChanged,io.github.jordanburke/temporal-mcp-server,active,deprecated,,"Moved to io.github.sapientsai/temporal-mcp-server (same npm package, temporal-mcp-server).",2026-11-15T21:38:25.43445Z,2026-11-24T20:25:42.250572Z
-statusChanged,io.github.jurimaxam-dotcom/chemdraw-mcp,active,deprecated,,Renamed to io.github.chempane/chempane. Existing chemdraw-mcp installations remain compatible; use the new registry entry for new installations.,2026-11-22T17:11:55.391482Z,2026-11-24T15:17:01.231113Z
-statusChanged,io.github.karlmehta/trustmodel-mcp,active,deprecated,,Moved to io.github.pdxlab/trustmodel-mcp,2026-06-10T13:28:52.316976Z,2026-11-24T18:51:16.452091Z
-statusChanged,io.github.maxaeo/maxaeo-ai-visibility-mcp,active,deprecated,,Use ai.maxaeo/ai-visibility-api (hosted),2026-08-26T09:00:41.048941Z,2026-11-24T12:32:53.456579Z
+statusChanged,io.github.CustomBlinds/cb-shop,active,deprecated,,,2026-05-28T08:19:05.012728Z,2026-11-24T06:43:10.045448Z
+statusChanged,io.github.SongRenShuo/sql-visualizer,active,deprecated,,,2026-11-23T08:50:53.185141Z,2026-11-24T15:33:03.486734Z
+statusChanged,io.github.agentready-tools/agentready-tools,active,deprecated,,,2026-11-20T16:58:11.937984Z,2026-11-24T08:42:16.412385Z
+statusChanged,io.github.brawlaphant/vealth,active,deprecated,,,2026-08-02T21:55:58.72902Z,2026-11-24T09:13:06.08756Z
+statusChanged,io.github.claudeisgod/wren-presign-check,active,deprecated,,,2026-10-28T20:12:15.736203Z,2026-11-25T06:00:51.615236Z
+statusChanged,io.github.clerk/mcp-server,active,deprecated,,,2026-03-09T21:12:24.707489Z,2026-11-24T09:13:25.092412Z
+statusChanged,io.github.goyo-studio/korean-real-estate-mcp,active,deprecated,,,2026-10-24T04:52:42.593344Z,2026-11-24T15:43:46.233866Z
+statusChanged,io.github.jordanburke/temporal-mcp-server,active,deprecated,,,2026-11-15T21:38:25.43445Z,2026-11-24T20:25:42.250572Z
+statusChanged,io.github.jurimaxam-dotcom/chemdraw-mcp,active,deprecated,,,2026-11-22T17:11:55.391482Z,2026-11-24T15:17:01.231113Z
+statusChanged,io.github.karlmehta/trustmodel-mcp,active,deprecated,,,2026-06-10T13:28:52.316976Z,2026-11-24T18:51:16.452091Z
+statusChanged,io.github.maxaeo/maxaeo-ai-visibility-mcp,active,deprecated,,,2026-08-26T09:00:41.048941Z,2026-11-24T12:32:53.456579Z
 statusChanged,io.github.scratchpad-sh/scratchpad,,,,,2026-11-01T15:51:38.025765Z,2026-11-24T10:55:15.73978Z

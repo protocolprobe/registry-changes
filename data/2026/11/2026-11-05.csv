@@ -2630,11 +2630,11 @@ removed,link.morningbrief/facility-compliance,,,,,,
 removed,link.morningbrief/farmland,,,,,,
 removed,link.morningbrief/magpie,,,,,,
 removed,link.morningbrief/weather,,,,,,
-statusChanged,click.mymarketing/decks,active,deprecated,,Decks saiu do catálogo em 04/11/2026: veja https://mcp.myagents.click,2026-10-21T17:24:09.654731Z,2026-11-04T22:03:35.527328Z
-statusChanged,com.amkentech/oyeh,active,deprecated,,Moved to app.oyeh/oyeh (https://oyeh.app/lite).,2026-10-04T13:21:08.842478Z,2026-11-05T01:20:34.805615Z
-statusChanged,com.assetfeed/ai-detection,active,deprecated,,"Replaced by com.assetfeed/market-data (AssetFeed), one server that includes AI text detection: https://api.assetfeed.com/mcp",2026-10-29T12:50:03.739248Z,2026-11-04T15:15:26.452747Z
-statusChanged,com.hutins.my/client-account,active,deprecated,,Merged into com.hutins.my/insurance-quotes (https://my.hutins.com/mcp): clients sign in by email code there.,2026-11-04T12:04:09.307914Z,2026-11-04T13:09:46.743133Z
-statusChanged,io.github.FROWNINGdev/django-orm-lens,active,deprecated,,Renamed to io.github.FROWNINGdev/orm-lens (PyPI: orm-lens). This entry gets no new versions.,2026-10-31T04:12:28.188006Z,2026-11-05T04:35:45.524475Z
-statusChanged,io.github.floortomproductions-droid/agentx-x402-services,active,deprecated,,"Merged into agentx-x402-gateway (same remote); use io.github.floortomproductions-droid/agentx-x402-gateway, now latest at 0.7.16",2026-10-31T20:27:03.506587Z,2026-11-04T15:01:55.353608Z
-statusChanged,io.github.matiasmaquieira96/risk-mcp,active,deprecated,,"Renamed: this server is now com.prometiam/risk-mcp (same npm package, prometiam-risk-mcp)",2026-11-03T08:01:27.989218Z,2026-11-04T22:41:16.605356Z
-statusChanged,io.github.miinimal/minimalai-mcp,active,deprecated,,Moved to org.minimalcult/minimalcult (https://ai.minimalcult.org/mcp),2026-11-04T02:42:12.547844Z,2026-11-04T21:42:24.252776Z
+statusChanged,click.mymarketing/decks,active,deprecated,,,2026-10-21T17:24:09.654731Z,2026-11-04T22:03:35.527328Z
+statusChanged,com.amkentech/oyeh,active,deprecated,,,2026-10-04T13:21:08.842478Z,2026-11-05T01:20:34.805615Z
+statusChanged,com.assetfeed/ai-detection,active,deprecated,,,2026-10-29T12:50:03.739248Z,2026-11-04T15:15:26.452747Z
+statusChanged,com.hutins.my/client-account,active,deprecated,,,2026-11-04T12:04:09.307914Z,2026-11-04T13:09:46.743133Z
+statusChanged,io.github.FROWNINGdev/django-orm-lens,active,deprecated,,,2026-10-31T04:12:28.188006Z,2026-11-05T04:35:45.524475Z
+statusChanged,io.github.floortomproductions-droid/agentx-x402-services,active,deprecated,,,2026-10-31T20:27:03.506587Z,2026-11-04T15:01:55.353608Z
+statusChanged,io.github.matiasmaquieira96/risk-mcp,active,deprecated,,,2026-11-03T08:01:27.989218Z,2026-11-04T22:41:16.605356Z
+statusChanged,io.github.miinimal/minimalai-mcp,active,deprecated,,,2026-11-04T02:42:12.547844Z,2026-11-04T21:42:24.252776Z

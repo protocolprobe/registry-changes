@@ -10898,10 +10898,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Decks saiu do catálogo em 04/11/2026: veja https://mcp.myagents.click"
-      },
       "updatedAt": {
         "from": "2026-10-21T17:24:09.654731Z",
         "to": "2026-11-04T22:03:35.527328Z"
@@ -10912,10 +10908,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to app.oyeh/oyeh (https://oyeh.app/lite)."
       },
       "updatedAt": {
         "from": "2026-10-04T13:21:08.842478Z",
@@ -10928,10 +10920,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by com.assetfeed/market-data (AssetFeed), one server that includes AI text detection: https://api.assetfeed.com/mcp"
-      },
       "updatedAt": {
         "from": "2026-10-29T12:50:03.739248Z",
         "to": "2026-11-04T15:15:26.452747Z"
@@ -10942,10 +10930,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Merged into com.hutins.my/insurance-quotes (https://my.hutins.com/mcp): clients sign in by email code there."
       },
       "updatedAt": {
         "from": "2026-11-04T12:04:09.307914Z",
@@ -10958,10 +10942,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.FROWNINGdev/orm-lens (PyPI: orm-lens). This entry gets no new versions."
-      },
       "updatedAt": {
         "from": "2026-10-31T04:12:28.188006Z",
         "to": "2026-11-05T04:35:45.524475Z"
@@ -10972,10 +10952,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Merged into agentx-x402-gateway (same remote); use io.github.floortomproductions-droid/agentx-x402-gateway, now latest at 0.7.16"
       },
       "updatedAt": {
         "from": "2026-10-31T20:27:03.506587Z",
@@ -10988,10 +10964,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: this server is now com.prometiam/risk-mcp (same npm package, prometiam-risk-mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-03T08:01:27.989218Z",
         "to": "2026-11-04T22:41:16.605356Z"
@@ -11002,10 +10974,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to org.minimalcult/minimalcult (https://ai.minimalcult.org/mcp)"
       },
       "updatedAt": {
         "from": "2026-11-04T02:42:12.547844Z",

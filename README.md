@@ -6,11 +6,11 @@ What changed in the official [MCP Registry](https://registry.modelcontextprotoco
 - **newVersion**: a listed server whose latest version changed (from and to are given).
 - **removed**: a server name that is no longer in the list.
 - **returned**: a server name that is listed again after it had been removed.
-- **statusChanged**: the same listed version, but the registry's status, status message or dates differ from the record we held. The status message is the publisher's own text, quoted.
+- **statusChanged**: the same listed version, but the registry's status or dates differ from the record we held. The publisher's own status message is not copied here (it is the publisher's text; the website quotes it). An entry with no status and no dates means only that message changed.
 
 The registry gives no reason for any change and we give none. This is a record of what the list showed, not an assessment of any server. No server's tools were called, and there is no grade, score or rating here.
 
-The same days are on the website, [protocolprobe.com/mcp/changes](https://protocolprobe.com/mcp/changes), and in its API (`https://protocolprobe.com/api/v1/changes?day=YYYY-MM-DD`, JSON, CSV or NDJSON, [documentation](https://protocolprobe.com/docs/api)). The files in this repository are made by the same code as the API's answer for that day.
+The same days are on the website, [protocolprobe.com/mcp/changes](https://protocolprobe.com/mcp/changes), and in its API (`https://protocolprobe.com/api/v1/changes?day=YYYY-MM-DD`, JSON, CSV or NDJSON, [documentation](https://protocolprobe.com/docs/api)). The files in this repository are made by the same code as the API's answer for that day, except that the publisher's status messages are left out.
 
 ## Files
 
@@ -21,9 +21,9 @@ The same days are on the website, [protocolprobe.com/mcp/changes](https://protoc
 | `data/index.csv` | one row per day, newest first (counts and the number of servers in the list) |
 | `data/latest.json` | a copy of the newest day |
 
-**JSON keys:** `date` (the day of the pull), `previousSnapshot` (the day of the pull it is compared with), `snapshotAt`, `source`, `totals.servers` (servers in the list that day), `counts`, `loadedAt` (when our daily run wrote the day), `page`, `dayPage`, `api` (links), and the lists `new`, `newVersion`, `removed`, `returned`, `statusChanged`. `counts.statusChanged` and `statusChanged` are absent for days before 2026-10-29, when this check was not recorded; absent means not recorded, never zero.
+**JSON keys:** `date` (the day of the pull), `previousSnapshot` (the day of the pull it is compared with), `snapshotAt`, `source`, `totals.servers` (servers in the list that day), `counts`, `loadedAt` (when our daily run wrote the day), `page`, `dayPage`, `api` (links), and the lists `new`, `newVersion`, `removed`, `returned`, `statusChanged` (name, and the status and date pairs that changed). `counts.statusChanged` and `statusChanged` are absent for days before 2026-10-29, when this check was not recorded; absent means not recorded, never zero.
 
-**CSV columns of a day:** `kind`, `name`, `from`, `to`, `message_from`, `message_to`, `updated_from`, `updated_to`. For `newVersion`, `from` and `to` are the versions; for `statusChanged` they are the registry status; the message and date columns are filled only on a `statusChanged` row.
+**CSV columns of a day:** `kind`, `name`, `from`, `to`, `message_from`, `message_to`, `updated_from`, `updated_to`. For `newVersion`, `from` and `to` are the versions; for `statusChanged` they are the registry status; the date columns are filled only on a `statusChanged` row. The two `message_` columns are kept so the columns equal the API's CSV; they are always empty here.
 
 **Index columns:** `date`, `previous_snapshot`, `snapshot_at`, `source`, `servers`, `new`, `new_version`, `removed`, `returned`, `loaded_at`, `page`, `status_changed`.
 

@@ -10216,10 +10216,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Albaker-Group/cloudprice-mcp"
-      },
       "updatedAt": {
         "from": "2026-04-28T10:18:57.989469Z",
         "to": "2026-11-04T11:00:15.730207Z"
@@ -10230,10 +10226,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: canonical entry is io.github.ariffazil/arifos (PyPI: arifos >= 1!2026.10.11). Legacy AAA name retired to end identity fragmentation; endpoint aaamcp.arif-fazil.com/sse no longer served. - arifOS maintainer 2026-11-03"
       },
       "updatedAt": {
         "from": "2026-02-10T12:40:27.501259Z",
@@ -10246,10 +10238,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.boy-373/mycel-mcp-example (https://site.pianam.cn/api/v1/mcp). The mcp.pianam.cn host has been retired."
-      },
       "updatedAt": {
         "from": "2026-08-25T04:01:32.94524Z",
         "to": "2026-11-03T13:41:44.637517Z"
@@ -10261,10 +10249,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-04: the Agent Council service is shut down. See https://cyberwarex.com for live CyberWareX tools."
-      },
       "updatedAt": {
         "from": "2026-09-29T22:43:36.902015Z",
         "to": "2026-11-04T05:14:24.564003Z"
@@ -10275,10 +10259,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to Notematics: com.notematics/notematics"
       },
       "updatedAt": {
         "from": "2026-10-19T09:49:00.289755Z",

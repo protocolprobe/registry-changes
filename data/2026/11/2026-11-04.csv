@@ -2624,8 +2624,8 @@ removed,io.github.Marsell-Official/marsell,,,,,,
 removed,io.github.andygkr/mailazy,,,,,,
 removed,io.github.sravanmodugula-solved/nexatron-mcp,,,,,,
 removed,io.github.wildrun-ai/records-mcp,,,,,,
-statusChanged,io.github.alialbaker/cloudprice-mcp,active,deprecated,,Moved to io.github.Albaker-Group/cloudprice-mcp,2026-04-28T10:18:57.989469Z,2026-11-04T11:00:15.730207Z
-statusChanged,io.github.ariffazil/aaa-mcp,active,deprecated,,Renamed: canonical entry is io.github.ariffazil/arifos (PyPI: arifos >= 1!2026.10.11). Legacy AAA name retired to end identity fragmentation; endpoint aaamcp.arif-fazil.com/sse no longer served. - arifOS maintainer 2026-11-03,2026-02-10T12:40:27.501259Z,2026-11-03T13:36:31.402072Z
-statusChanged,io.github.boy-373/mcp-marketplace,active,deprecated,,Superseded by io.github.boy-373/mycel-mcp-example (https://site.pianam.cn/api/v1/mcp). The mcp.pianam.cn host has been retired.,2026-08-25T04:01:32.94524Z,2026-11-03T13:41:44.637517Z
-statusChanged,io.github.cyberwareX/cyberwarex-council,active,deprecated,,Retired 2026-11-04: the Agent Council service is shut down. See https://cyberwarex.com for live CyberWareX tools.,2026-09-29T22:43:36.902015Z,2026-11-04T05:14:24.564003Z
-statusChanged,tools.datapad/math-board,active,deprecated,,Renamed to Notematics: com.notematics/notematics,2026-10-19T09:49:00.289755Z,2026-11-04T08:49:31.085897Z
+statusChanged,io.github.alialbaker/cloudprice-mcp,active,deprecated,,,2026-04-28T10:18:57.989469Z,2026-11-04T11:00:15.730207Z
+statusChanged,io.github.ariffazil/aaa-mcp,active,deprecated,,,2026-02-10T12:40:27.501259Z,2026-11-03T13:36:31.402072Z
+statusChanged,io.github.boy-373/mcp-marketplace,active,deprecated,,,2026-08-25T04:01:32.94524Z,2026-11-03T13:41:44.637517Z
+statusChanged,io.github.cyberwareX/cyberwarex-council,active,deprecated,,,2026-09-29T22:43:36.902015Z,2026-11-04T05:14:24.564003Z
+statusChanged,tools.datapad/math-board,active,deprecated,,,2026-10-19T09:49:00.289755Z,2026-11-04T08:49:31.085897Z

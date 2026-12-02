@@ -1490,17 +1490,17 @@ removed,io.github.KazKozDev/search,,,,,,
 removed,io.github.adamhudson777/filingrail-mcp,,,,,,
 removed,io.github.nicholasohjj/nusaircon,,,,,,
 removed,io.peakcam/snow,,,,,,
-statusChanged,ai.axad/axad,active,deprecated,,Renamed to ai.axad/language-tutor: use that entry.,2026-11-21T09:52:57.855172Z,2026-11-21T13:20:09.137786Z
-statusChanged,app.railway.up.autopay-site-production/autopay,active,deprecated,,Moved: use com.synairo.api/autopay (remote https://api.synairo.com/mcp).,2026-11-20T09:05:22.587323Z,2026-11-21T16:56:09.181755Z
-statusChanged,de.netzhandwerker.energy/research-hub,active,deprecated,,Moved to com.halowerk/energy-research-hub at https://energy.halowerk.com/mcp,2026-07-30T10:46:53.109973Z,2026-11-22T08:24:22.622306Z
-statusChanged,io.afi/planner,active,deprecated,,"Moved to app.dayroute/planner (DayRoute, https://my.dayroute.app/api/mcp)",2026-11-17T15:22:26.914794Z,2026-11-22T03:48:15.025142Z
-statusChanged,io.github.Mrc527/mcp-for-icloud,active,deprecated,,Moved to ch.visin.mcp/icloud,2026-11-21T11:21:20.269455Z,2026-11-21T13:08:13.443322Z
-statusChanged,io.github.PostHog/mcp,active,deprecated,,"Replaced by com.posthog/mcp, the official PostHog MCP server.",2026-01-07T16:34:40.847754Z,2026-11-22T01:25:59.945243Z
-statusChanged,io.github.afsozer/dayanak,active,deprecated,,Renamed to io.github.afsozer/ipsa-verba (PyPI: ipsa-verba 3.0.0),2026-10-09T20:49:50.963098Z,2026-11-21T21:59:28.243914Z
-statusChanged,io.github.allooloo/issuerwire,active,deprecated,,Moved to io.github.allooloo/getissuernews at https://mcp.getissuernews.ai/mcp,2026-10-25T05:15:23.273125Z,2026-11-21T21:45:39.722607Z
+statusChanged,ai.axad/axad,active,deprecated,,,2026-11-21T09:52:57.855172Z,2026-11-21T13:20:09.137786Z
+statusChanged,app.railway.up.autopay-site-production/autopay,active,deprecated,,,2026-11-20T09:05:22.587323Z,2026-11-21T16:56:09.181755Z
+statusChanged,de.netzhandwerker.energy/research-hub,active,deprecated,,,2026-07-30T10:46:53.109973Z,2026-11-22T08:24:22.622306Z
+statusChanged,io.afi/planner,active,deprecated,,,2026-11-17T15:22:26.914794Z,2026-11-22T03:48:15.025142Z
+statusChanged,io.github.Mrc527/mcp-for-icloud,active,deprecated,,,2026-11-21T11:21:20.269455Z,2026-11-21T13:08:13.443322Z
+statusChanged,io.github.PostHog/mcp,active,deprecated,,,2026-01-07T16:34:40.847754Z,2026-11-22T01:25:59.945243Z
+statusChanged,io.github.afsozer/dayanak,active,deprecated,,,2026-10-09T20:49:50.963098Z,2026-11-21T21:59:28.243914Z
+statusChanged,io.github.allooloo/issuerwire,active,deprecated,,,2026-10-25T05:15:23.273125Z,2026-11-21T21:45:39.722607Z
 statusChanged,io.github.bytedance/mcp-server-browser,,,,,2025-09-09T06:16:24.728253Z,2026-11-22T11:00:29.078604Z
 statusChanged,io.github.bytedance/mcp-server-commands,,,,,2025-09-09T06:16:30.413724Z,2026-11-22T11:00:31.892776Z
 statusChanged,io.github.bytedance/mcp-server-filesystem,,,,,2025-09-09T06:16:36.369748Z,2026-11-22T11:00:34.850891Z
 statusChanged,io.github.bytedance/mcp-server-search,,,,,2025-09-09T06:16:40.975101Z,2026-11-22T11:00:38.614487Z
 statusChanged,io.github.ycjcl868/mcp-server-fear-greed,,,,,2025-09-09T04:08:35.601638Z,2026-11-22T11:00:41.523884Z
-statusChanged,recipes.docker/docker-recipes,active,deprecated,,Renamed to com.selfhostrecipes/selfhost-recipes (https://selfhostrecipes.com/mcp),2026-11-19T21:51:56.461417Z,2026-11-21T13:37:59.692326Z
+statusChanged,recipes.docker/docker-recipes,active,deprecated,,,2026-11-19T21:51:56.461417Z,2026-11-21T13:37:59.692326Z

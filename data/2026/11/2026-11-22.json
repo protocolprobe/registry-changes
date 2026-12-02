@@ -5198,10 +5198,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to ai.axad/language-tutor: use that entry."
-      },
       "updatedAt": {
         "from": "2026-11-21T09:52:57.855172Z",
         "to": "2026-11-21T13:20:09.137786Z"
@@ -5212,10 +5208,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: use com.synairo.api/autopay (remote https://api.synairo.com/mcp)."
       },
       "updatedAt": {
         "from": "2026-11-20T09:05:22.587323Z",
@@ -5228,10 +5220,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.halowerk/energy-research-hub at https://energy.halowerk.com/mcp"
-      },
       "updatedAt": {
         "from": "2026-07-30T10:46:53.109973Z",
         "to": "2026-11-22T08:24:22.622306Z"
@@ -5242,10 +5230,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to app.dayroute/planner (DayRoute, https://my.dayroute.app/api/mcp)"
       },
       "updatedAt": {
         "from": "2026-11-17T15:22:26.914794Z",
@@ -5258,10 +5242,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to ch.visin.mcp/icloud"
-      },
       "updatedAt": {
         "from": "2026-11-21T11:21:20.269455Z",
         "to": "2026-11-21T13:08:13.443322Z"
@@ -5272,10 +5252,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by com.posthog/mcp, the official PostHog MCP server."
       },
       "updatedAt": {
         "from": "2026-01-07T16:34:40.847754Z",
@@ -5288,10 +5264,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.afsozer/ipsa-verba (PyPI: ipsa-verba 3.0.0)"
-      },
       "updatedAt": {
         "from": "2026-10-09T20:49:50.963098Z",
         "to": "2026-11-21T21:59:28.243914Z"
@@ -5302,10 +5274,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.allooloo/getissuernews at https://mcp.getissuernews.ai/mcp"
       },
       "updatedAt": {
         "from": "2026-10-25T05:15:23.273125Z",
@@ -5352,10 +5320,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.selfhostrecipes/selfhost-recipes (https://selfhostrecipes.com/mcp)"
       },
       "updatedAt": {
         "from": "2026-11-19T21:51:56.461417Z",

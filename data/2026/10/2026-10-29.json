@@ -6631,10 +6631,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "GreenLight closed on 2026-09-28 because its answers could not be kept correct; the server answers 410 Gone. Notice: https://solar.agentlookups.ai/"
-      },
       "updatedAt": {
         "from": "2026-08-26T18:02:50.186676Z",
         "to": "2026-10-26T20:15:18.12136Z"
@@ -6645,10 +6641,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to de.fibalo/mcp, https://mcp.fibalo.de/mcp"
       },
       "updatedAt": {
         "from": "2026-09-21T17:18:15.860309Z",
@@ -6661,10 +6653,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by ai.plith/rigor at https://plith.ai/api/mcp/rigor"
-      },
       "updatedAt": {
         "from": "2026-04-15T16:42:54.217435Z",
         "to": "2026-10-24T23:05:24.410768Z"
@@ -6675,10 +6663,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Skills moved to https://reqeo.com. Accounts, points and API keys are separate."
       },
       "updatedAt": {
         "from": "2026-10-04T11:50:25.74418Z",
@@ -6691,10 +6675,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
-      },
       "updatedAt": {
         "from": "2026-10-18T02:04:29.072539Z",
         "to": "2026-10-25T05:17:44.662863Z"
@@ -6705,10 +6685,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-chain (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
       },
       "updatedAt": {
         "from": "2026-10-18T02:04:38.395286Z",
@@ -6721,10 +6697,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-forensics (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
-      },
       "updatedAt": {
         "from": "2026-10-18T02:04:48.816704Z",
         "to": "2026-10-25T05:17:45.744242Z"
@@ -6735,10 +6707,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-pump (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
       },
       "updatedAt": {
         "from": "2026-10-18T02:04:31.849126Z",
@@ -6751,10 +6719,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-risk (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
-      },
       "updatedAt": {
         "from": "2026-10-18T02:04:34.566316Z",
         "to": "2026-10-25T05:17:45.088504Z"
@@ -6765,10 +6729,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-util (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
       },
       "updatedAt": {
         "from": "2026-10-18T02:04:45.94685Z",
@@ -6781,10 +6741,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-web (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
-      },
       "updatedAt": {
         "from": "2026-10-18T02:04:40.450649Z",
         "to": "2026-10-25T05:17:45.363962Z"
@@ -6795,10 +6751,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now com.augur-trade/foresight-world (A.U.G.U.R Foresight), https://augur-trade.com/foresight/"
       },
       "updatedAt": {
         "from": "2026-10-18T02:04:43.679366Z",
@@ -6811,10 +6763,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.getmattered/getmattered (https://mcp.getmattered.com/mcp)"
-      },
       "updatedAt": {
         "from": "2026-10-15T07:40:57.874058Z",
         "to": "2026-10-24T13:46:51.710137Z"
@@ -6825,10 +6773,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use com.contenta-software/contenta-photo-converter (npm @contentasoft/contenta-photo-converter-mcp). Same launcher, same Contenta Converter app."
       },
       "updatedAt": {
         "from": "2026-10-05T04:43:04.661916Z",
@@ -6841,10 +6785,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "DartzDabz is shutting down; this server is no longer maintained."
-      },
       "updatedAt": {
         "from": "2026-10-19T03:27:40.926921Z",
         "to": "2026-10-27T19:32:11.410583Z"
@@ -6855,10 +6795,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to app.lovedone/family-inbox (LovedOne). Use https://api.lovedone.app/mcp/v1."
       },
       "updatedAt": {
         "from": "2026-05-20T19:06:51.89003Z",
@@ -6871,10 +6807,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to app.lotsstore/lotsstore"
-      },
       "updatedAt": {
         "from": "2026-10-19T06:23:21.36705Z",
         "to": "2026-10-25T11:35:41.150908Z"
@@ -6885,10 +6817,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by com.traderwai/traderwai"
       },
       "updatedAt": {
         "from": "2026-04-14T16:05:22.317132Z",
@@ -6901,10 +6829,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.voiddo.data/utilities"
-      },
       "updatedAt": {
         "from": "2026-10-24T13:05:54.770107Z",
         "to": "2026-10-25T12:29:27.971544Z"
@@ -6915,10 +6839,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. WildRun AI's site server is com.wildrunai/wildrunai at https://wildrunai.com/mcp."
       },
       "updatedAt": {
         "from": "2026-03-26T05:43:21.642397Z",
@@ -6931,10 +6851,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to me.crowdspark.agents/agent-tools"
-      },
       "updatedAt": {
         "from": "2026-10-22T17:53:50.868142Z",
         "to": "2026-10-26T15:55:05.367733Z"
@@ -6945,10 +6861,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Migrated to dev.zhiyong.easyshiftplan/easyshiftplan-scheduling (EasyShiftPlan); current endpoint: https://easyshiftplan.zhiyong.dev/mcp/easyshiftplan"
       },
       "updatedAt": {
         "from": "2026-10-12T17:14:13.578887Z",
@@ -6961,10 +6873,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Deprecated: use io.github.contextstream/mcp-server, the ContextStream MCP server published with every release."
-      },
       "updatedAt": {
         "from": "2026-07-13T19:43:31.116331Z",
         "to": "2026-10-27T23:21:37.943812Z"
@@ -6975,10 +6883,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by com.geonode/mcp at https://mcp.geonode.com/mcp. This endpoint keeps working."
       },
       "updatedAt": {
         "from": "2026-10-19T12:11:27.765704Z",
@@ -6991,10 +6895,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to Carbon Forge: use io.github.100monkeys-ai/carbon-forge (https://carbonforge.dev)"
-      },
       "updatedAt": {
         "from": "2026-09-26T22:58:55.350272Z",
         "to": "2026-10-23T23:49:30.887137Z"
@@ -7005,10 +6905,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by the hosted Bounty connector at https://api.nctr.live/mcp/bounty (get_bounty, search_stores)."
       },
       "updatedAt": {
         "from": "2026-03-02T19:59:56.283417Z",
@@ -7021,10 +6917,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to tech.kyanitelabs/epoch — current releases publish there. Please switch server references."
-      },
       "updatedAt": {
         "from": "2026-10-12T15:50:26.09361Z",
         "to": "2026-10-27T19:58:18.222997Z"
@@ -7035,10 +6927,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to tech.kyanitelabs/kinocut — releases from 1.16.2 onward publish there (latest 1.16.5). Please switch server references."
       },
       "updatedAt": {
         "from": "2026-10-06T06:15:03.541781Z",
@@ -7051,10 +6939,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.pipecorn/mcp at https://mcp.pipecorn.com/mcp"
-      },
       "updatedAt": {
         "from": "2026-05-25T04:36:46.227903Z",
         "to": "2026-10-23T22:41:58.081594Z"
@@ -7065,10 +6949,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to ai.mediora/mediora (https://mcp.mediora.ai/mcp/catalog). Content is AI-generated, not physician-reviewed."
       },
       "updatedAt": {
         "from": "2026-07-06T16:36:30.448801Z",
@@ -7081,10 +6961,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.yiminspace/quarry"
-      },
       "updatedAt": {
         "from": "2026-07-02T09:16:57.226497Z",
         "to": "2026-10-23T22:25:02.665517Z"
@@ -7095,10 +6971,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.getremcp/docsy; use https://docsy.remcp.site/mcp/registry (OAuth)."
       },
       "updatedAt": {
         "from": "2026-10-14T16:01:28.986354Z",
@@ -7111,10 +6983,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: forge.atomadic.tech/mcp returns 404 and the PyPI package is a retired shim. Live server: io.github.atomadictech/aaaa-nexus. Public repo: github.com/atomadictech/atomadic-mcp"
-      },
       "updatedAt": {
         "from": "2026-05-11T22:01:27.517007Z",
         "to": "2026-10-26T19:40:48.023659Z"
@@ -7125,10 +6993,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.crosstabs/crosstabs. Install the maintained server: pip install crosstabs"
       },
       "updatedAt": {
         "from": "2026-08-13T22:06:25.256325Z",
@@ -7141,10 +7005,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.crosstabs/crosstabs. Install the maintained server: pip install crosstabs"
-      },
       "updatedAt": {
         "from": "2026-01-30T11:10:19.155447Z",
         "to": "2026-10-28T11:25:06.759271Z"
@@ -7155,10 +7015,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "QR for Agent shuts down on 9 November 2026. See https://ohmycode.net/api"
       },
       "updatedAt": {
         "from": "2026-06-09T12:03:00.204112Z",
@@ -7171,10 +7027,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.fluxmailai/fluxmail"
-      },
       "updatedAt": {
         "from": "2026-10-05T16:54:56.553265Z",
         "to": "2026-10-23T16:27:55.645265Z"
@@ -7185,10 +7037,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.ainecto/mcp"
       },
       "updatedAt": {
         "from": "2026-10-19T11:33:06.620072Z",
@@ -7201,10 +7049,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.eamwhite1/xrpl-referee 7.0.1 at https://mcp.cryptovault.co.uk/mcp"
-      },
       "updatedAt": {
         "from": "2026-04-18T17:58:23.913437Z",
         "to": "2026-10-24T19:40:05.790991Z"
@@ -7215,10 +7059,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.alicelabs-llc/marketnow"
       },
       "updatedAt": {
         "from": "2026-07-22T04:07:42.304127Z",
@@ -7231,10 +7071,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired standalone product; superseded by UBOS Sovereign Desk. No payment is accepted. See https://github.com/janus-ubos-republic/janus-kinematic-drive for the retirement notice."
-      },
       "updatedAt": {
         "from": "2026-07-16T16:52:23.367819Z",
         "to": "2026-10-23T22:45:05.917019Z"
@@ -7245,10 +7081,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.sapientsai/dokploy-mcp-server, which tracks the current releases."
       },
       "updatedAt": {
         "from": "2026-04-19T21:35:31.34343Z",
@@ -7261,10 +7093,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. This server is no longer maintained. See https://www.mued.jp for current MUED products."
-      },
       "updatedAt": {
         "from": "2026-04-11T04:09:26.12341Z",
         "to": "2026-10-26T01:36:12.434053Z"
@@ -7275,10 +7103,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. RugSlayer and its DrainBrain API end on 2026-10-29."
       },
       "updatedAt": {
         "from": "2026-02-19T17:08:27.948289Z",
@@ -7291,10 +7115,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. The server stopped on 2026-10-23 and agents.rugslayer.com answers 410."
-      },
       "updatedAt": {
         "from": "2026-04-30T20:56:15.981863Z",
         "to": "2026-10-27T12:57:11.316748Z"
@@ -7305,10 +7125,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use com.mnemopay/sdk, the canonical MnemoPay MCP server."
       },
       "updatedAt": {
         "from": "2026-04-21T21:28:00.85596Z",
@@ -7321,10 +7137,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.openscout-app/scout"
-      },
       "updatedAt": {
         "from": "2026-09-22T23:06:44.058503Z",
         "to": "2026-10-27T01:53:26.149759Z"
@@ -7335,10 +7147,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superhighway was shut down on 2026-10-26; the API it calls no longer exists."
       },
       "updatedAt": {
         "from": "2026-06-11T02:22:43.445664Z",
@@ -7351,10 +7159,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles."
-      },
       "updatedAt": {
         "from": "2026-04-07T21:35:39.670325Z",
         "to": "2026-10-28T22:44:10.426027Z"
@@ -7365,10 +7169,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles."
       },
       "updatedAt": {
         "from": "2026-04-07T21:35:39.494455Z",
@@ -7381,10 +7181,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles."
-      },
       "updatedAt": {
         "from": "2026-04-07T21:35:39.835165Z",
         "to": "2026-10-28T22:44:10.914015Z"
@@ -7396,10 +7192,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.scopeblind/protect-mcp. Use the canonical MCP Registry entry; the npm package remains protect-mcp. Current setup: https://scopeblind.com/protect-mcp"
-      },
       "updatedAt": {
         "from": "2026-04-05T15:11:17.030331Z",
         "to": "2026-10-25T08:18:01.600773Z"
@@ -7410,10 +7202,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.PaidSync/paidsync"
       },
       "updatedAt": {
         "from": "2026-04-08T13:56:28.078532Z",
@@ -7437,10 +7225,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Consolidated into falcon.sol: see https://falcon-sol-agents.vercel.app"
-      },
       "updatedAt": {
         "from": "2026-10-23T19:53:00.797793Z",
         "to": "2026-10-28T17:08:16.291521Z"
@@ -7451,10 +7235,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Mercatura has closed and this server is offline."
       },
       "updatedAt": {
         "from": "2026-10-27T12:46:40.991388Z",
@@ -7467,10 +7247,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to sh.agentbeacon/agentbeacon"
-      },
       "updatedAt": {
         "from": "2026-10-14T15:29:36.72863Z",
         "to": "2026-10-23T19:36:17.336466Z"
@@ -7482,10 +7258,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to Somewhere Cloud: use cloud.somewhere/platform at https://mcp.somewhere.cloud/mcp. Website: https://somewhere.cloud. The previous .tech endpoint is retired."
-      },
       "updatedAt": {
         "from": "2026-05-13T16:35:23.602587Z",
         "to": "2026-10-28T22:05:33.094008Z"
@@ -7496,10 +7268,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. ForSale is building something new."
       },
       "updatedAt": {
         "from": "2026-10-11T23:57:47.304316Z",

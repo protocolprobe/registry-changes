@@ -1567,62 +1567,62 @@ newVersion,xyz.hiveintelligence/mcp,1.15.0,1.16.0,,,,
 removed,io.github.msaad00/agent-bom,,,,,,
 removed,sh.stipple/openwarrant-aitext,,,,,,
 removed,sh.stipple/openwarrant-verify,,,,,,
-statusChanged,ai.agentlookups/greenlight,active,deprecated,,GreenLight closed on 2026-09-28 because its answers could not be kept correct; the server answers 410 Gone. Notice: https://solar.agentlookups.ai/,2026-08-26T18:02:50.186676Z,2026-10-26T20:15:18.12136Z
-statusChanged,ai.b77/fibalo,active,deprecated,,"Moved to de.fibalo/mcp, https://mcp.fibalo.de/mcp",2026-09-21T17:18:15.860309Z,2026-10-27T17:02:43.105833Z
-statusChanged,ai.plith/plith,active,deprecated,,Replaced by ai.plith/rigor at https://plith.ai/api/mcp/rigor,2026-04-15T16:42:54.217435Z,2026-10-24T23:05:24.410768Z
-statusChanged,app.apick/skills,active,deprecated,,"Skills moved to https://reqeo.com. Accounts, points and API keys are separate.",2026-10-04T11:50:25.74418Z,2026-10-25T14:48:45.918269Z
-statusChanged,art.maddegen.agent/synapse,active,deprecated,,"Renamed: now com.augur-trade/foresight (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:29.072539Z,2026-10-25T05:17:44.662863Z
-statusChanged,art.maddegen.agent/synapse-chain,active,deprecated,,"Renamed: now com.augur-trade/foresight-chain (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:38.395286Z,2026-10-25T05:17:45.223057Z
-statusChanged,art.maddegen.agent/synapse-forensics,active,deprecated,,"Renamed: now com.augur-trade/foresight-forensics (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:48.816704Z,2026-10-25T05:17:45.744242Z
-statusChanged,art.maddegen.agent/synapse-pump,active,deprecated,,"Renamed: now com.augur-trade/foresight-pump (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:31.849126Z,2026-10-25T05:17:44.928744Z
-statusChanged,art.maddegen.agent/synapse-risk,active,deprecated,,"Renamed: now com.augur-trade/foresight-risk (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:34.566316Z,2026-10-25T05:17:45.088504Z
-statusChanged,art.maddegen.agent/synapse-util,active,deprecated,,"Renamed: now com.augur-trade/foresight-util (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:45.94685Z,2026-10-25T05:17:45.622498Z
-statusChanged,art.maddegen.agent/synapse-web,active,deprecated,,"Renamed: now com.augur-trade/foresight-web (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:40.450649Z,2026-10-25T05:17:45.363962Z
-statusChanged,art.maddegen.agent/synapse-world,active,deprecated,,"Renamed: now com.augur-trade/foresight-world (A.U.G.U.R Foresight), https://augur-trade.com/foresight/",2026-10-18T02:04:43.679366Z,2026-10-25T05:17:45.490287Z
-statusChanged,com.aiapplyd/aiapplyd,active,deprecated,,Renamed to com.getmattered/getmattered (https://mcp.getmattered.com/mcp),2026-10-15T07:40:57.874058Z,2026-10-24T13:46:51.710137Z
-statusChanged,com.contenta-software/contenta-converter,active,deprecated,,"Renamed: use com.contenta-software/contenta-photo-converter (npm @contentasoft/contenta-photo-converter-mcp). Same launcher, same Contenta Converter app.",2026-10-05T04:43:04.661916Z,2026-10-24T13:10:58.754156Z
-statusChanged,com.dartzdabz/directory,active,deprecated,,DartzDabz is shutting down; this server is no longer maintained.,2026-10-19T03:27:40.926921Z,2026-10-27T19:32:11.410583Z
-statusChanged,com.joinsandwich/care-circle,active,deprecated,,Renamed to app.lovedone/family-inbox (LovedOne). Use https://api.lovedone.app/mcp/v1.,2026-05-20T19:06:51.89003Z,2026-10-28T19:23:40.716481Z
-statusChanged,com.lotscommerce/lotscommerce,active,deprecated,,Renamed to app.lotsstore/lotsstore,2026-10-19T06:23:21.36705Z,2026-10-25T11:35:41.150908Z
-statusChanged,com.traderwai/mcp-server,active,deprecated,,Replaced by com.traderwai/traderwai,2026-04-14T16:05:22.317132Z,2026-10-23T11:09:53.224752Z
-statusChanged,com.voiddo.data/mint-utilities,active,deprecated,,Renamed to com.voiddo.data/utilities,2026-10-24T13:05:54.770107Z,2026-10-25T12:29:27.971544Z
-statusChanged,com.wildrunai/mcp-validator,active,deprecated,,Retired. WildRun AI's site server is com.wildrunai/wildrunai at https://wildrunai.com/mcp.,2026-03-26T05:43:21.642397Z,2026-10-26T21:48:02.442738Z
-statusChanged,dev.workers.jbarkules.agent-tools/agent-tools,active,deprecated,,Moved to me.crowdspark.agents/agent-tools,2026-10-22T17:53:50.868142Z,2026-10-26T15:55:05.367733Z
-statusChanged,dev.zhiyong.easyshiftplan/shiftly-scheduling,active,deprecated,,Migrated to dev.zhiyong.easyshiftplan/easyshiftplan-scheduling (EasyShiftPlan); current endpoint: https://easyshiftplan.zhiyong.dev/mcp/easyshiftplan,2026-10-12T17:14:13.578887Z,2026-10-25T22:40:32.455319Z
-statusChanged,io.contextstream/mcp,active,deprecated,,"Deprecated: use io.github.contextstream/mcp-server, the ContextStream MCP server published with every release.",2026-07-13T19:43:31.116331Z,2026-10-27T23:21:37.943812Z
-statusChanged,io.geonode/scraper,active,deprecated,,Replaced by com.geonode/mcp at https://mcp.geonode.com/mcp. This endpoint keeps working.,2026-10-19T12:11:27.765704Z,2026-10-27T15:35:08.826305Z
-statusChanged,io.github.100monkeys-ai/cortex,active,deprecated,,Renamed to Carbon Forge: use io.github.100monkeys-ai/carbon-forge (https://carbonforge.dev),2026-09-26T22:58:55.350272Z,2026-10-23T23:49:30.887137Z
-statusChanged,io.github.Hoya25/nctr-mcp-server,active,deprecated,,"Superseded by the hosted Bounty connector at https://api.nctr.live/mcp/bounty (get_bounty, search_stores).",2026-03-02T19:59:56.283417Z,2026-10-26T19:14:18.4451Z
-statusChanged,io.github.KyaniteLabs/Epoch,active,deprecated,,Moved to tech.kyanitelabs/epoch — current releases publish there. Please switch server references.,2026-10-12T15:50:26.09361Z,2026-10-27T19:58:18.222997Z
-statusChanged,io.github.KyaniteLabs/kinocut,active,deprecated,,Moved to tech.kyanitelabs/kinocut — releases from 1.16.2 onward publish there (latest 1.16.5). Please switch server references.,2026-10-06T06:15:03.541781Z,2026-10-27T19:58:17.888826Z
-statusChanged,io.github.ProntoHQ/mcp-pronto,active,deprecated,,Moved to com.pipecorn/mcp at https://mcp.pipecorn.com/mcp,2026-05-25T04:36:46.227903Z,2026-10-23T22:41:58.081594Z
-statusChanged,io.github.SLAtech-IL/mediora-mcp,active,deprecated,,"Moved to ai.mediora/mediora (https://mcp.mediora.ai/mcp/catalog). Content is AI-generated, not physician-reviewed.",2026-07-06T16:36:30.448801Z,2026-10-27T11:22:51.703416Z
-statusChanged,io.github.Wangggym/quarry,active,deprecated,,Moved to io.github.yiminspace/quarry,2026-07-02T09:16:57.226497Z,2026-10-23T22:25:02.665517Z
-statusChanged,io.github.antonbaider/docsy,active,deprecated,,Moved to io.github.getremcp/docsy; use https://docsy.remcp.site/mcp/registry (OAuth).,2026-10-14T16:01:28.986354Z,2026-10-25T13:05:45.216032Z
-statusChanged,io.github.atomadictech/atomadic-forge,active,deprecated,,Retired: forge.atomadic.tech/mcp returns 404 and the PyPI package is a retired shim. Live server: io.github.atomadictech/aaaa-nexus. Public repo: github.com/atomadictech/atomadic-mcp,2026-05-11T22:01:27.517007Z,2026-10-26T19:40:48.023659Z
-statusChanged,io.github.barangaroo/crosstabs,active,deprecated,,Moved to io.github.crosstabs/crosstabs. Install the maintained server: pip install crosstabs,2026-08-13T22:06:25.256325Z,2026-10-28T11:25:05.776567Z
-statusChanged,io.github.barangaroo/crosstabs-mcp,active,deprecated,,Moved to io.github.crosstabs/crosstabs. Install the maintained server: pip install crosstabs,2026-01-30T11:10:19.155447Z,2026-10-28T11:25:06.759271Z
-statusChanged,io.github.benswel/qr-for-agent,active,deprecated,,QR for Agent shuts down on 9 November 2026. See https://ohmycode.net/api,2026-06-09T12:03:00.204112Z,2026-10-26T10:42:15.801647Z
-statusChanged,io.github.churichard/fluxmail,active,deprecated,,Moved to io.github.fluxmailai/fluxmail,2026-10-05T16:54:56.553265Z,2026-10-23T16:27:55.645265Z
-statusChanged,io.github.codelives/ainecto,active,deprecated,,Moved to com.ainecto/mcp,2026-10-19T11:33:06.620072Z,2026-10-23T07:26:26.265326Z
-statusChanged,io.github.eamwhite1/agent-trust,active,deprecated,,Moved to io.github.eamwhite1/xrpl-referee 7.0.1 at https://mcp.cryptovault.co.uk/mcp,2026-04-18T17:58:23.913437Z,2026-10-24T19:40:05.790991Z
-statusChanged,io.github.edgarfloresguerra2011-a11y/marketnow,active,deprecated,,Superseded by io.github.alicelabs-llc/marketnow,2026-07-22T04:07:42.304127Z,2026-10-23T22:45:43.549127Z
-statusChanged,io.github.janus-ubos-republic/janus-kinematic-drive,active,deprecated,,Retired standalone product; superseded by UBOS Sovereign Desk. No payment is accepted. See https://github.com/janus-ubos-republic/janus-kinematic-drive for the retirement notice.,2026-07-16T16:52:23.367819Z,2026-10-23T22:45:05.917019Z
-statusChanged,io.github.jordanburke/dokploy-mcp-server,active,deprecated,,"Moved to io.github.sapientsai/dokploy-mcp-server, which tracks the current releases.",2026-04-19T21:35:31.34343Z,2026-10-28T12:59:25.499016Z
-statusChanged,io.github.kimny1143/hoo-mcp,active,deprecated,,Retired. This server is no longer maintained. See https://www.mued.jp for current MUED products.,2026-04-11T04:09:26.12341Z,2026-10-26T01:36:12.434053Z
-statusChanged,io.github.meltingpixelsai/drainbrain,active,deprecated,,Retired. RugSlayer and its DrainBrain API end on 2026-10-29.,2026-02-19T17:08:27.948289Z,2026-10-27T12:57:15.137101Z
-statusChanged,io.github.meltingpixelsai/zero-core-intel,active,deprecated,,Retired. The server stopped on 2026-10-23 and agents.rugslayer.com answers 410.,2026-04-30T20:56:15.981863Z,2026-10-27T12:57:11.316748Z
-statusChanged,io.github.mnemopay/sdk,active,deprecated,,"Use com.mnemopay/sdk, the canonical MnemoPay MCP server.",2026-04-21T21:28:00.85596Z,2026-10-23T23:10:18.075407Z
-statusChanged,io.github.oscout/scout,active,deprecated,,Moved to io.github.openscout-app/scout,2026-09-22T23:06:44.058503Z,2026-10-27T01:53:26.149759Z
-statusChanged,io.github.patwalls/superhighway-mcp,active,deprecated,,Superhighway was shut down on 2026-10-26; the API it calls no longer exists.,2026-06-11T02:22:43.445664Z,2026-10-26T19:18:39.677093Z
-statusChanged,io.github.seayniclabs/berth,active,deprecated,,Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles.,2026-04-07T21:35:39.670325Z,2026-10-28T22:44:10.426027Z
-statusChanged,io.github.seayniclabs/keel,active,deprecated,,Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles.,2026-04-07T21:35:39.494455Z,2026-10-28T22:44:10.706524Z
-statusChanged,io.github.seayniclabs/mooring,active,deprecated,,Archived by Seaynic Labs 2026-10; no longer maintained. See github.com/seayniclabs for current bundles.,2026-04-07T21:35:39.835165Z,2026-10-28T22:44:10.914015Z
-statusChanged,io.github.tomjwxf/protect-mcp,active,deprecated,,Moved to com.scopeblind/protect-mcp. Use the canonical MCP Registry entry; the npm package remains protect-mcp. Current setup: https://scopeblind.com/protect-mcp,2026-04-05T15:11:17.030331Z,2026-10-25T08:18:01.600773Z
-statusChanged,io.github.traffiycom-ui/paidsync,active,deprecated,,Superseded by io.github.PaidSync/paidsync,2026-04-08T13:56:28.078532Z,2026-10-23T22:45:38.808352Z
+statusChanged,ai.agentlookups/greenlight,active,deprecated,,,2026-08-26T18:02:50.186676Z,2026-10-26T20:15:18.12136Z
+statusChanged,ai.b77/fibalo,active,deprecated,,,2026-09-21T17:18:15.860309Z,2026-10-27T17:02:43.105833Z
+statusChanged,ai.plith/plith,active,deprecated,,,2026-04-15T16:42:54.217435Z,2026-10-24T23:05:24.410768Z
+statusChanged,app.apick/skills,active,deprecated,,,2026-10-04T11:50:25.74418Z,2026-10-25T14:48:45.918269Z
+statusChanged,art.maddegen.agent/synapse,active,deprecated,,,2026-10-18T02:04:29.072539Z,2026-10-25T05:17:44.662863Z
+statusChanged,art.maddegen.agent/synapse-chain,active,deprecated,,,2026-10-18T02:04:38.395286Z,2026-10-25T05:17:45.223057Z
+statusChanged,art.maddegen.agent/synapse-forensics,active,deprecated,,,2026-10-18T02:04:48.816704Z,2026-10-25T05:17:45.744242Z
+statusChanged,art.maddegen.agent/synapse-pump,active,deprecated,,,2026-10-18T02:04:31.849126Z,2026-10-25T05:17:44.928744Z
+statusChanged,art.maddegen.agent/synapse-risk,active,deprecated,,,2026-10-18T02:04:34.566316Z,2026-10-25T05:17:45.088504Z
+statusChanged,art.maddegen.agent/synapse-util,active,deprecated,,,2026-10-18T02:04:45.94685Z,2026-10-25T05:17:45.622498Z
+statusChanged,art.maddegen.agent/synapse-web,active,deprecated,,,2026-10-18T02:04:40.450649Z,2026-10-25T05:17:45.363962Z
+statusChanged,art.maddegen.agent/synapse-world,active,deprecated,,,2026-10-18T02:04:43.679366Z,2026-10-25T05:17:45.490287Z
+statusChanged,com.aiapplyd/aiapplyd,active,deprecated,,,2026-10-15T07:40:57.874058Z,2026-10-24T13:46:51.710137Z
+statusChanged,com.contenta-software/contenta-converter,active,deprecated,,,2026-10-05T04:43:04.661916Z,2026-10-24T13:10:58.754156Z
+statusChanged,com.dartzdabz/directory,active,deprecated,,,2026-10-19T03:27:40.926921Z,2026-10-27T19:32:11.410583Z
+statusChanged,com.joinsandwich/care-circle,active,deprecated,,,2026-05-20T19:06:51.89003Z,2026-10-28T19:23:40.716481Z
+statusChanged,com.lotscommerce/lotscommerce,active,deprecated,,,2026-10-19T06:23:21.36705Z,2026-10-25T11:35:41.150908Z
+statusChanged,com.traderwai/mcp-server,active,deprecated,,,2026-04-14T16:05:22.317132Z,2026-10-23T11:09:53.224752Z
+statusChanged,com.voiddo.data/mint-utilities,active,deprecated,,,2026-10-24T13:05:54.770107Z,2026-10-25T12:29:27.971544Z
+statusChanged,com.wildrunai/mcp-validator,active,deprecated,,,2026-03-26T05:43:21.642397Z,2026-10-26T21:48:02.442738Z
+statusChanged,dev.workers.jbarkules.agent-tools/agent-tools,active,deprecated,,,2026-10-22T17:53:50.868142Z,2026-10-26T15:55:05.367733Z
+statusChanged,dev.zhiyong.easyshiftplan/shiftly-scheduling,active,deprecated,,,2026-10-12T17:14:13.578887Z,2026-10-25T22:40:32.455319Z
+statusChanged,io.contextstream/mcp,active,deprecated,,,2026-07-13T19:43:31.116331Z,2026-10-27T23:21:37.943812Z
+statusChanged,io.geonode/scraper,active,deprecated,,,2026-10-19T12:11:27.765704Z,2026-10-27T15:35:08.826305Z
+statusChanged,io.github.100monkeys-ai/cortex,active,deprecated,,,2026-09-26T22:58:55.350272Z,2026-10-23T23:49:30.887137Z
+statusChanged,io.github.Hoya25/nctr-mcp-server,active,deprecated,,,2026-03-02T19:59:56.283417Z,2026-10-26T19:14:18.4451Z
+statusChanged,io.github.KyaniteLabs/Epoch,active,deprecated,,,2026-10-12T15:50:26.09361Z,2026-10-27T19:58:18.222997Z
+statusChanged,io.github.KyaniteLabs/kinocut,active,deprecated,,,2026-10-06T06:15:03.541781Z,2026-10-27T19:58:17.888826Z
+statusChanged,io.github.ProntoHQ/mcp-pronto,active,deprecated,,,2026-05-25T04:36:46.227903Z,2026-10-23T22:41:58.081594Z
+statusChanged,io.github.SLAtech-IL/mediora-mcp,active,deprecated,,,2026-07-06T16:36:30.448801Z,2026-10-27T11:22:51.703416Z
+statusChanged,io.github.Wangggym/quarry,active,deprecated,,,2026-07-02T09:16:57.226497Z,2026-10-23T22:25:02.665517Z
+statusChanged,io.github.antonbaider/docsy,active,deprecated,,,2026-10-14T16:01:28.986354Z,2026-10-25T13:05:45.216032Z
+statusChanged,io.github.atomadictech/atomadic-forge,active,deprecated,,,2026-05-11T22:01:27.517007Z,2026-10-26T19:40:48.023659Z
+statusChanged,io.github.barangaroo/crosstabs,active,deprecated,,,2026-08-13T22:06:25.256325Z,2026-10-28T11:25:05.776567Z
+statusChanged,io.github.barangaroo/crosstabs-mcp,active,deprecated,,,2026-01-30T11:10:19.155447Z,2026-10-28T11:25:06.759271Z
+statusChanged,io.github.benswel/qr-for-agent,active,deprecated,,,2026-06-09T12:03:00.204112Z,2026-10-26T10:42:15.801647Z
+statusChanged,io.github.churichard/fluxmail,active,deprecated,,,2026-10-05T16:54:56.553265Z,2026-10-23T16:27:55.645265Z
+statusChanged,io.github.codelives/ainecto,active,deprecated,,,2026-10-19T11:33:06.620072Z,2026-10-23T07:26:26.265326Z
+statusChanged,io.github.eamwhite1/agent-trust,active,deprecated,,,2026-04-18T17:58:23.913437Z,2026-10-24T19:40:05.790991Z
+statusChanged,io.github.edgarfloresguerra2011-a11y/marketnow,active,deprecated,,,2026-07-22T04:07:42.304127Z,2026-10-23T22:45:43.549127Z
+statusChanged,io.github.janus-ubos-republic/janus-kinematic-drive,active,deprecated,,,2026-07-16T16:52:23.367819Z,2026-10-23T22:45:05.917019Z
+statusChanged,io.github.jordanburke/dokploy-mcp-server,active,deprecated,,,2026-04-19T21:35:31.34343Z,2026-10-28T12:59:25.499016Z
+statusChanged,io.github.kimny1143/hoo-mcp,active,deprecated,,,2026-04-11T04:09:26.12341Z,2026-10-26T01:36:12.434053Z
+statusChanged,io.github.meltingpixelsai/drainbrain,active,deprecated,,,2026-02-19T17:08:27.948289Z,2026-10-27T12:57:15.137101Z
+statusChanged,io.github.meltingpixelsai/zero-core-intel,active,deprecated,,,2026-04-30T20:56:15.981863Z,2026-10-27T12:57:11.316748Z
+statusChanged,io.github.mnemopay/sdk,active,deprecated,,,2026-04-21T21:28:00.85596Z,2026-10-23T23:10:18.075407Z
+statusChanged,io.github.oscout/scout,active,deprecated,,,2026-09-22T23:06:44.058503Z,2026-10-27T01:53:26.149759Z
+statusChanged,io.github.patwalls/superhighway-mcp,active,deprecated,,,2026-06-11T02:22:43.445664Z,2026-10-26T19:18:39.677093Z
+statusChanged,io.github.seayniclabs/berth,active,deprecated,,,2026-04-07T21:35:39.670325Z,2026-10-28T22:44:10.426027Z
+statusChanged,io.github.seayniclabs/keel,active,deprecated,,,2026-04-07T21:35:39.494455Z,2026-10-28T22:44:10.706524Z
+statusChanged,io.github.seayniclabs/mooring,active,deprecated,,,2026-04-07T21:35:39.835165Z,2026-10-28T22:44:10.914015Z
+statusChanged,io.github.tomjwxf/protect-mcp,active,deprecated,,,2026-04-05T15:11:17.030331Z,2026-10-25T08:18:01.600773Z
+statusChanged,io.github.traffiycom-ui/paidsync,active,deprecated,,,2026-04-08T13:56:28.078532Z,2026-10-23T22:45:38.808352Z
 statusChanged,io.github.trajectiq-ai/E2E,active,deprecated,,,2026-10-09T17:39:23.901903Z,2026-10-27T19:50:14.533512Z
-statusChanged,io.github.ygfalcon/coinlight,active,deprecated,,Consolidated into falcon.sol: see https://falcon-sol-agents.vercel.app,2026-10-23T19:53:00.797793Z,2026-10-28T17:08:16.291521Z
-statusChanged,network.mercatura/mercatura,active,deprecated,,Mercatura has closed and this server is offline.,2026-10-27T12:46:40.991388Z,2026-10-27T23:17:32.817884Z
-statusChanged,sh.openpath/openpath,active,deprecated,,Moved to sh.agentbeacon/agentbeacon,2026-10-14T15:29:36.72863Z,2026-10-23T19:36:17.336466Z
-statusChanged,tech.somewhere/platform,active,deprecated,,Moved to Somewhere Cloud: use cloud.somewhere/platform at https://mcp.somewhere.cloud/mcp. Website: https://somewhere.cloud. The previous .tech endpoint is retired.,2026-05-13T16:35:23.602587Z,2026-10-28T22:05:33.094008Z
-statusChanged,xyz.forsale/offers,active,deprecated,,Retired. ForSale is building something new.,2026-10-11T23:57:47.304316Z,2026-10-25T18:11:18.061361Z
+statusChanged,io.github.ygfalcon/coinlight,active,deprecated,,,2026-10-23T19:53:00.797793Z,2026-10-28T17:08:16.291521Z
+statusChanged,network.mercatura/mercatura,active,deprecated,,,2026-10-27T12:46:40.991388Z,2026-10-27T23:17:32.817884Z
+statusChanged,sh.openpath/openpath,active,deprecated,,,2026-10-14T15:29:36.72863Z,2026-10-23T19:36:17.336466Z
+statusChanged,tech.somewhere/platform,active,deprecated,,,2026-05-13T16:35:23.602587Z,2026-10-28T22:05:33.094008Z
+statusChanged,xyz.forsale/offers,active,deprecated,,,2026-10-11T23:57:47.304316Z,2026-10-25T18:11:18.061361Z

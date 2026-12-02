@@ -11023,10 +11023,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to so.phoenix/rush"
-      },
       "updatedAt": {
         "from": "2026-11-12T05:59:29.537608Z",
         "to": "2026-11-12T21:13:51.511998Z"
@@ -11037,10 +11033,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to LimitReceipts. Use com.aiw3b.limitreceipts/plan-fit (https://limitreceipts.aiw3b.com/mcp). The old endpoint keeps working."
       },
       "updatedAt": {
         "from": "2026-10-27T15:57:25.940754Z",
@@ -11053,10 +11045,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.grades/review-management"
-      },
       "updatedAt": {
         "from": "2026-11-09T23:43:26.96346Z",
         "to": "2026-11-12T22:09:40.564629Z"
@@ -11067,10 +11055,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to xyz.topxai.api/images"
       },
       "updatedAt": {
         "from": "2026-10-06T10:57:20.507689Z",
@@ -11083,10 +11067,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to xyz.topxai.api/models"
-      },
       "updatedAt": {
         "from": "2026-10-06T10:57:27.539501Z",
         "to": "2026-11-13T02:26:12.730621Z"
@@ -11097,10 +11077,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to xyz.topxai.api/videos"
       },
       "updatedAt": {
         "from": "2026-10-06T10:57:34.796413Z",
@@ -11113,10 +11089,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired on November 2, 2026. This service is no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-07T02:06:02.624841Z",
         "to": "2026-11-12T20:13:17.690462Z"
@@ -11127,10 +11099,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Leonardo-Engineering/davincibets-mcp"
       },
       "updatedAt": {
         "from": "2026-09-04T03:19:57.493029Z",
@@ -11143,10 +11111,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Republished under the DNS-verified name codes.countrycalling/countrycallingcodes"
-      },
       "updatedAt": {
         "from": "2026-09-08T12:55:22.335567Z",
         "to": "2026-11-12T19:00:23.104898Z"
@@ -11157,10 +11121,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Omnicord is now discord-mcp (io.github.OrygnsCode/discord-mcp): npx @orygn/discord-mcp init"
       },
       "updatedAt": {
         "from": "2026-10-17T22:30:19.08703Z",
@@ -11173,10 +11133,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.The-40-Thieves/reliquary-tc"
-      },
       "updatedAt": {
         "from": "2026-11-03T13:49:17.067653Z",
         "to": "2026-11-13T04:02:31.875329Z"
@@ -11187,10 +11143,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.cloudinary/asset-management-mcp"
       },
       "updatedAt": {
         "from": "2026-11-05T11:26:51.562882Z",
@@ -11203,10 +11155,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Kodecz was discontinued on 2026-11-12. Development continues inside Konectaz, the Konecz product (konecz.com)."
-      },
       "updatedAt": {
         "from": "2026-11-02T13:18:47.684488Z",
         "to": "2026-11-12T14:38:24.851362Z"
@@ -11218,10 +11166,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.github.DetailX-Video-Upscale/detailx-video-upscaler. Registry: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.DetailX-Video-Upscale%2Fdetailx-video-upscaler/versions/latest. MCP endpoint: https://www.detail-x.ai/api/v1/mcp/"
-      },
       "updatedAt": {
         "from": "2026-11-12T04:25:14.661268Z",
         "to": "2026-11-13T04:18:03.834279Z"
@@ -11232,10 +11176,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: install io.github.sbrunner-atx/n3fjp-mcp"
       },
       "updatedAt": {
         "from": "2026-06-26T19:21:56.327431Z",

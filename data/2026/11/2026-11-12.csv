@@ -6078,25 +6078,25 @@ removed,io.usefulapi/asset-panda,,,,,,
 removed,io.usefulapi/fmx,,,,,,
 removed,io.usefulapi/lago,,,,,,
 removed,it.reright/reright,,,,,,
-statusChanged,co.trooth/semanto,active,deprecated,,Semanto is now part of the one Trooth MCP server at https://mcp.trooth.co (io.github.troothllc/trooth-network).,2026-11-06T16:43:15.790302Z,2026-11-10T16:10:08.5152Z
-statusChanged,com.clawhard/aitab,active,deprecated,,Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://aitab.clawhard.com. For developer checks use com.clawhard/dev.,2026-11-02T21:17:25.072811Z,2026-11-09T13:49:35.790531Z
-statusChanged,com.clawhard/fluff,active,deprecated,,Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://fluff.clawhard.com. For developer checks use com.clawhard/dev.,2026-11-02T21:17:25.427746Z,2026-11-09T13:49:37.725106Z
-statusChanged,com.clawhard/lingo,active,deprecated,,Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://lingo.clawhard.com. For developer checks use com.clawhard/dev.,2026-11-02T21:17:25.812864Z,2026-11-09T13:49:36.967594Z
-statusChanged,com.clawhard/slopscore,active,deprecated,,Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://slopscore.clawhard.com. For developer checks use com.clawhard/dev.,2026-11-02T21:17:26.310997Z,2026-11-09T13:49:35.190547Z
-statusChanged,com.clawhard/tells,active,deprecated,,Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://tells.clawhard.com. For developer checks use com.clawhard/dev.,2026-11-02T21:17:26.710364Z,2026-11-09T13:49:36.342688Z
-statusChanged,com.getprepsheet/prepsheet,active,deprecated,,Renamed: now published as com.chefsums/chefsums (https://chefsums.com/mcp),2026-10-13T01:44:51.786795Z,2026-11-12T07:41:14.483649Z
-statusChanged,com.parad1gm/prism,active,deprecated,,Moved to com.revalidata/contracts at https://revalidata.com/mcp,2026-09-22T17:54:08.664546Z,2026-11-11T01:18:07.981898Z
-statusChanged,com.replyslip/replyslip,active,deprecated,,Renamed to tech.valetto/valetto (https://valetto.tech),2026-10-26T19:01:38.788425Z,2026-11-11T23:28:43.508591Z
-statusChanged,com.thehockeyanalytics/mcp,active,deprecated,,Paused until the server is public,2026-10-28T05:44:06.289812Z,2026-11-09T17:19:30.929431Z
-statusChanged,io.github.AlexReiner98/archipelago,active,deprecated,,Moved to tools.archipelago/archipelago,2026-11-02T13:43:20.595901Z,2026-11-10T15:27:51.560843Z
-statusChanged,io.github.IMAGINstudio/api-docs-mcp,active,deprecated,,Moved to io.github.IMAGIN-studio/api-docs-mcp,2026-03-24T21:15:42.067062Z,2026-11-10T14:56:20.9362Z
-statusChanged,io.github.ShinjukuStaition/shinjuku-mcp,active,deprecated,,Renamed: use io.github.ShinjukuStaition/shinjuku-shield (stable version 0.3.218).,2026-10-30T22:13:32.215968Z,2026-11-12T11:34:52.200325Z
-statusChanged,io.github.danafitkowski/cpp-cpm-engine,active,deprecated,,Moved: the same hosted server is now listed as ca.criticalpathpartners/primavera-p6-forensic-scheduling.,2026-10-22T14:49:30.925425Z,2026-11-09T13:12:46.536174Z
-statusChanged,io.github.floortomproductions-droid/agentx-x402-services,active,deprecated,,Superseded by io.github.floortomproductions-droid/agentx-x402-gateway — the live registry record for the AgentX connector,2026-11-05T12:22:54.143696Z,2026-11-10T08:36:34.838137Z
-statusChanged,io.github.forever-healthy/fh-library,active,deprecated,,Renamed: io.github.forever-healthy/evidence-mcp (npm fh-evidence-mcp),2026-11-09T00:43:45.06804Z,2026-11-09T21:34:27.61567Z
-statusChanged,io.github.johnisanerd/successfactors-jobs,active,deprecated,,Retired: the SAP SuccessFactors Actor behind this server is deprecated.,2026-09-08T17:53:46.691355Z,2026-11-09T14:41:58.653313Z
-statusChanged,io.github.sudzikcoin/versum-agent-assistant,,,Moved: use io.suverse.versum/catalog (https://versum.suverse.io/mcp/catalog) — the same 15 tools and the same data.,Renamed: SuVerse — use io.github.sudzikcoin/suverse-agent-assistant (https://www.suverse.io/mcp). This address keeps working.,2026-11-08T21:59:56.11849Z,2026-11-11T04:31:57.100837Z
-statusChanged,io.github.sustany/alcbar-match,active,deprecated,,Older name of this server. Use com.esqcopilot/matching-engine (same tools and data). This address keeps working.,2026-10-24T14:52:43.105363Z,2026-11-09T17:48:46.034744Z
-statusChanged,io.logspot/analytics,active,deprecated,,Logspot is now Leapio. Use com.leapio/analytics (https://api.leapio.com/mcp).,2026-10-20T23:49:22.694975Z,2026-11-10T05:34:11.389473Z
-statusChanged,io.suverse.versum/catalog,active,deprecated,,Renamed: SuVerse — use io.suverse.www/catalog (https://www.suverse.io/mcp/catalog). This address keeps working.,2026-11-08T20:40:29.50932Z,2026-11-11T04:31:38.889144Z
-statusChanged,tech.p7n/platform7n,active,deprecated,,Moved to dog.p7n/platform7n,2026-11-07T07:29:23.581181Z,2026-11-12T02:27:12.504369Z
+statusChanged,co.trooth/semanto,active,deprecated,,,2026-11-06T16:43:15.790302Z,2026-11-10T16:10:08.5152Z
+statusChanged,com.clawhard/aitab,active,deprecated,,,2026-11-02T21:17:25.072811Z,2026-11-09T13:49:35.790531Z
+statusChanged,com.clawhard/fluff,active,deprecated,,,2026-11-02T21:17:25.427746Z,2026-11-09T13:49:37.725106Z
+statusChanged,com.clawhard/lingo,active,deprecated,,,2026-11-02T21:17:25.812864Z,2026-11-09T13:49:36.967594Z
+statusChanged,com.clawhard/slopscore,active,deprecated,,,2026-11-02T21:17:26.310997Z,2026-11-09T13:49:35.190547Z
+statusChanged,com.clawhard/tells,active,deprecated,,,2026-11-02T21:17:26.710364Z,2026-11-09T13:49:36.342688Z
+statusChanged,com.getprepsheet/prepsheet,active,deprecated,,,2026-10-13T01:44:51.786795Z,2026-11-12T07:41:14.483649Z
+statusChanged,com.parad1gm/prism,active,deprecated,,,2026-09-22T17:54:08.664546Z,2026-11-11T01:18:07.981898Z
+statusChanged,com.replyslip/replyslip,active,deprecated,,,2026-10-26T19:01:38.788425Z,2026-11-11T23:28:43.508591Z
+statusChanged,com.thehockeyanalytics/mcp,active,deprecated,,,2026-10-28T05:44:06.289812Z,2026-11-09T17:19:30.929431Z
+statusChanged,io.github.AlexReiner98/archipelago,active,deprecated,,,2026-11-02T13:43:20.595901Z,2026-11-10T15:27:51.560843Z
+statusChanged,io.github.IMAGINstudio/api-docs-mcp,active,deprecated,,,2026-03-24T21:15:42.067062Z,2026-11-10T14:56:20.9362Z
+statusChanged,io.github.ShinjukuStaition/shinjuku-mcp,active,deprecated,,,2026-10-30T22:13:32.215968Z,2026-11-12T11:34:52.200325Z
+statusChanged,io.github.danafitkowski/cpp-cpm-engine,active,deprecated,,,2026-10-22T14:49:30.925425Z,2026-11-09T13:12:46.536174Z
+statusChanged,io.github.floortomproductions-droid/agentx-x402-services,active,deprecated,,,2026-11-05T12:22:54.143696Z,2026-11-10T08:36:34.838137Z
+statusChanged,io.github.forever-healthy/fh-library,active,deprecated,,,2026-11-09T00:43:45.06804Z,2026-11-09T21:34:27.61567Z
+statusChanged,io.github.johnisanerd/successfactors-jobs,active,deprecated,,,2026-09-08T17:53:46.691355Z,2026-11-09T14:41:58.653313Z
+statusChanged,io.github.sudzikcoin/versum-agent-assistant,,,,,2026-11-08T21:59:56.11849Z,2026-11-11T04:31:57.100837Z
+statusChanged,io.github.sustany/alcbar-match,active,deprecated,,,2026-10-24T14:52:43.105363Z,2026-11-09T17:48:46.034744Z
+statusChanged,io.logspot/analytics,active,deprecated,,,2026-10-20T23:49:22.694975Z,2026-11-10T05:34:11.389473Z
+statusChanged,io.suverse.versum/catalog,active,deprecated,,,2026-11-08T20:40:29.50932Z,2026-11-11T04:31:38.889144Z
+statusChanged,tech.p7n/platform7n,active,deprecated,,,2026-11-07T07:29:23.581181Z,2026-11-12T02:27:12.504369Z

@@ -20534,10 +20534,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Semanto is now part of the one Trooth MCP server at https://mcp.trooth.co (io.github.troothllc/trooth-network)."
-      },
       "updatedAt": {
         "from": "2026-11-06T16:43:15.790302Z",
         "to": "2026-11-10T16:10:08.5152Z"
@@ -20548,10 +20544,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://aitab.clawhard.com. For developer checks use com.clawhard/dev."
       },
       "updatedAt": {
         "from": "2026-11-02T21:17:25.072811Z",
@@ -20564,10 +20556,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://fluff.clawhard.com. For developer checks use com.clawhard/dev."
-      },
       "updatedAt": {
         "from": "2026-11-02T21:17:25.427746Z",
         "to": "2026-11-09T13:49:37.725106Z"
@@ -20578,10 +20566,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://lingo.clawhard.com. For developer checks use com.clawhard/dev."
       },
       "updatedAt": {
         "from": "2026-11-02T21:17:25.812864Z",
@@ -20594,10 +20578,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://slopscore.clawhard.com. For developer checks use com.clawhard/dev."
-      },
       "updatedAt": {
         "from": "2026-11-02T21:17:26.310997Z",
         "to": "2026-11-09T13:49:35.190547Z"
@@ -20608,10 +20588,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired from the Clawhard connectors on 2026-11-09. The web app stays at https://tells.clawhard.com. For developer checks use com.clawhard/dev."
       },
       "updatedAt": {
         "from": "2026-11-02T21:17:26.710364Z",
@@ -20624,10 +20600,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: now published as com.chefsums/chefsums (https://chefsums.com/mcp)"
-      },
       "updatedAt": {
         "from": "2026-10-13T01:44:51.786795Z",
         "to": "2026-11-12T07:41:14.483649Z"
@@ -20638,10 +20610,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.revalidata/contracts at https://revalidata.com/mcp"
       },
       "updatedAt": {
         "from": "2026-09-22T17:54:08.664546Z",
@@ -20654,10 +20622,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to tech.valetto/valetto (https://valetto.tech)"
-      },
       "updatedAt": {
         "from": "2026-10-26T19:01:38.788425Z",
         "to": "2026-11-11T23:28:43.508591Z"
@@ -20668,10 +20632,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Paused until the server is public"
       },
       "updatedAt": {
         "from": "2026-10-28T05:44:06.289812Z",
@@ -20684,10 +20644,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to tools.archipelago/archipelago"
-      },
       "updatedAt": {
         "from": "2026-11-02T13:43:20.595901Z",
         "to": "2026-11-10T15:27:51.560843Z"
@@ -20698,10 +20654,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.IMAGIN-studio/api-docs-mcp"
       },
       "updatedAt": {
         "from": "2026-03-24T21:15:42.067062Z",
@@ -20714,10 +20666,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use io.github.ShinjukuStaition/shinjuku-shield (stable version 0.3.218)."
-      },
       "updatedAt": {
         "from": "2026-10-30T22:13:32.215968Z",
         "to": "2026-11-12T11:34:52.200325Z"
@@ -20728,10 +20676,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved: the same hosted server is now listed as ca.criticalpathpartners/primavera-p6-forensic-scheduling."
       },
       "updatedAt": {
         "from": "2026-10-22T14:49:30.925425Z",
@@ -20744,10 +20688,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.floortomproductions-droid/agentx-x402-gateway — the live registry record for the AgentX connector"
-      },
       "updatedAt": {
         "from": "2026-11-05T12:22:54.143696Z",
         "to": "2026-11-10T08:36:34.838137Z"
@@ -20758,10 +20698,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: io.github.forever-healthy/evidence-mcp (npm fh-evidence-mcp)"
       },
       "updatedAt": {
         "from": "2026-11-09T00:43:45.06804Z",
@@ -20774,10 +20710,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: the SAP SuccessFactors Actor behind this server is deprecated."
-      },
       "updatedAt": {
         "from": "2026-09-08T17:53:46.691355Z",
         "to": "2026-11-09T14:41:58.653313Z"
@@ -20785,10 +20717,6 @@
     },
     {
       "name": "io.github.sudzikcoin/versum-agent-assistant",
-      "statusMessage": {
-        "from": "Moved: use io.suverse.versum/catalog (https://versum.suverse.io/mcp/catalog) — the same 15 tools and the same data.",
-        "to": "Renamed: SuVerse — use io.github.sudzikcoin/suverse-agent-assistant (https://www.suverse.io/mcp). This address keeps working."
-      },
       "updatedAt": {
         "from": "2026-11-08T21:59:56.11849Z",
         "to": "2026-11-11T04:31:57.100837Z"
@@ -20799,10 +20727,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Older name of this server. Use com.esqcopilot/matching-engine (same tools and data). This address keeps working."
       },
       "updatedAt": {
         "from": "2026-10-24T14:52:43.105363Z",
@@ -20815,10 +20739,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Logspot is now Leapio. Use com.leapio/analytics (https://api.leapio.com/mcp)."
-      },
       "updatedAt": {
         "from": "2026-10-20T23:49:22.694975Z",
         "to": "2026-11-10T05:34:11.389473Z"
@@ -20830,10 +20750,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: SuVerse — use io.suverse.www/catalog (https://www.suverse.io/mcp/catalog). This address keeps working."
-      },
       "updatedAt": {
         "from": "2026-11-08T20:40:29.50932Z",
         "to": "2026-11-11T04:31:38.889144Z"
@@ -20844,10 +20760,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to dog.p7n/platform7n"
       },
       "updatedAt": {
         "from": "2026-11-07T07:29:23.581181Z",

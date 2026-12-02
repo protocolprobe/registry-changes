@@ -4419,7 +4419,7 @@ removed,io.github.airbytehq/agents,,,,,,
 removed,io.github.anuragind003/ad-extract,,,,,,
 removed,io.github.integromat/make,,,,,,
 removed,stream.govideo/govideo,,,,,,
-statusChanged,finance.betteroff/public,active,deprecated,,Retired. https://betteroff.finance/mcp no longer serves MCP. Use finance.betteroff/mcp at https://api.betteroff.finance/mcp.,2026-08-28T19:20:27.906799Z,2026-10-29T08:13:51.466551Z
-statusChanged,io.github.codevanmoose/truncus-mcp-server,active,deprecated,,Use io.github.codevanmoose/vanmoose-mcp-server (set TRUNCUS_API_KEY),2026-04-02T17:16:01.332564Z,2026-10-29T13:03:43.470819Z
-statusChanged,io.github.eutech-directory/legis-link,active,deprecated,,Moved to com.legis-link/legis-link (hosted at https://legis-link.com/mcp),2026-04-07T16:52:36.969766Z,2026-10-29T17:50:12.011211Z
-statusChanged,io.github.ruslan-mm18/yandex-tools-mcp,active,deprecated,,Moved to ru.seyka/yandex-tools-mcp. Use the brand-owned namespace.,2026-10-28T12:30:31.536735Z,2026-10-30T02:03:32.185918Z
+statusChanged,finance.betteroff/public,active,deprecated,,,2026-08-28T19:20:27.906799Z,2026-10-29T08:13:51.466551Z
+statusChanged,io.github.codevanmoose/truncus-mcp-server,active,deprecated,,,2026-04-02T17:16:01.332564Z,2026-10-29T13:03:43.470819Z
+statusChanged,io.github.eutech-directory/legis-link,active,deprecated,,,2026-04-07T16:52:36.969766Z,2026-10-29T17:50:12.011211Z
+statusChanged,io.github.ruslan-mm18/yandex-tools-mcp,active,deprecated,,,2026-10-28T12:30:31.536735Z,2026-10-30T02:03:32.185918Z

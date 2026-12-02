@@ -18243,10 +18243,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. https://betteroff.finance/mcp no longer serves MCP. Use finance.betteroff/mcp at https://api.betteroff.finance/mcp."
-      },
       "updatedAt": {
         "from": "2026-08-28T19:20:27.906799Z",
         "to": "2026-10-29T08:13:51.466551Z"
@@ -18257,10 +18253,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use io.github.codevanmoose/vanmoose-mcp-server (set TRUNCUS_API_KEY)"
       },
       "updatedAt": {
         "from": "2026-04-02T17:16:01.332564Z",
@@ -18273,10 +18265,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.legis-link/legis-link (hosted at https://legis-link.com/mcp)"
-      },
       "updatedAt": {
         "from": "2026-04-07T16:52:36.969766Z",
         "to": "2026-10-29T17:50:12.011211Z"
@@ -18287,10 +18275,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to ru.seyka/yandex-tools-mcp. Use the brand-owned namespace."
       },
       "updatedAt": {
         "from": "2026-10-28T12:30:31.536735Z",

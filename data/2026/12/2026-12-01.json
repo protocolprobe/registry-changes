@@ -7476,10 +7476,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use ai.allgasnobrakes/agnb (https://mcp.allgasnobrakes.ai/mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-30T02:47:11.339949Z",
         "to": "2026-12-01T04:55:02.030859Z"
@@ -7490,10 +7486,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Finished Listing is paused"
       },
       "updatedAt": {
         "from": "2026-10-25T02:43:57.074185Z",
@@ -7506,10 +7498,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Closed on 1 December 2026. Drug questions: https://www.midgardfinance.com/ask/ . Organisations: https://www.midgardfinance.com/data-api/"
-      },
       "updatedAt": {
         "from": "2026-10-30T09:21:33.279477Z",
         "to": "2026-12-01T06:10:02.654116Z"
@@ -7520,10 +7508,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.recipe-clipper/recipe-clipper. The old address keeps working."
       },
       "updatedAt": {
         "from": "2026-04-03T07:53:55.338652Z",
@@ -7536,10 +7520,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.socialcrawl/socialcrawl"
-      },
       "updatedAt": {
         "from": "2026-11-23T23:56:36.300532Z",
         "to": "2026-11-30T14:07:22.63449Z"
@@ -7551,10 +7531,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Formerly MediaRAG; renamed to bibliotheque. Package name stopped advancing at 0.1.26 — current development publishes as io.github.dyiapanis/bibliotheque (PyPI: bibliotheque)."
-      },
       "updatedAt": {
         "from": "2026-11-24T09:47:16.351344Z",
         "to": "2026-12-01T09:39:34.928605Z"
@@ -7565,10 +7541,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: this lab is now PEPE LAB, listed as io.pepelab/pepelab with its endpoint at https://pepelab.io/mcp. The opsinlab.io endpoint keeps answering."
       },
       "updatedAt": {
         "from": "2026-11-07T18:03:17.582692Z",

@@ -6176,10 +6176,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by com.ebrbe/ebrbe 1.4.0 (streamable HTTP remote https://ebrbe.com/mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-10T21:28:34.035841Z",
         "to": "2026-11-23T04:39:40.30388Z"
@@ -6190,10 +6186,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use com.greencyclepedia/mcp"
       },
       "updatedAt": {
         "from": "2026-10-22T15:43:41.27457Z",
@@ -6206,10 +6198,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by com.partstable/mcp"
-      },
       "updatedAt": {
         "from": "2026-10-22T05:38:13.743081Z",
         "to": "2026-11-22T22:19:43.233036Z"
@@ -6221,10 +6209,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.sendseven/whatsapp-instagram-telegram-sms-messenger-email"
-      },
       "updatedAt": {
         "from": "2026-11-04T10:55:40.741221Z",
         "to": "2026-11-23T10:01:12.928669Z"
@@ -6235,10 +6219,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.ChatPush/whatsapp-telegram-max-sms"
       },
       "updatedAt": {
         "from": "2026-11-16T14:54:06.988544Z",
@@ -6258,10 +6238,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by xyz.twzrd.intel/twzrd-agent-intel (hosted remote https://intel.twzrd.xyz/mcp)."
-      },
       "updatedAt": {
         "from": "2026-10-20T06:51:08.204244Z",
         "to": "2026-11-22T21:25:05.448338Z"
@@ -6269,10 +6245,6 @@
     },
     {
       "name": "io.github.twzrd-sol/twzrd-mcp",
-      "statusMessage": {
-        "from": "Renamed/superseded by io.github.twzrd-sol/twzrd-agent-intel (repo twzrd-sol/twzrd-trust); the twzrd-mcp GitHub repo no longer exists.",
-        "to": "Superseded by the PyPI package twzrd-mcp (local auto-pay client). Hosted tools: xyz.twzrd.intel/twzrd-agent-intel."
-      },
       "updatedAt": {
         "from": "2026-09-04T04:46:49.68134Z",
         "to": "2026-11-22T21:26:17.28698Z"
@@ -6283,10 +6255,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by com.iban-analyzer/iban-analyzer, the DNS-verified listing for the same server at https://iban-analyzer.com/mcp"
       },
       "updatedAt": {
         "from": "2026-11-16T17:21:59.921464Z",

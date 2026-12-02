@@ -2230,13 +2230,13 @@ removed,za.co.thebrettacademy/brettacademy-mcp,,,,,,
 removed,za.co.twvs/twvs-mcp,,,,,,
 removed,za.co.webuyclubz/webuyclubz-mcp,,,,,,
 statusChanged,ai.marketintell/marketintell,,,,,2026-06-01T22:07:15.763336Z,2026-11-22T12:14:53.442856Z
-statusChanged,com.ebrbe/agency-compute-ledger,active,deprecated,,Replaced by com.ebrbe/ebrbe 1.4.0 (streamable HTTP remote https://ebrbe.com/mcp),2026-11-10T21:28:34.035841Z,2026-11-23T04:39:40.30388Z
-statusChanged,com.greencyclepedia/atlas,active,deprecated,,Renamed: use com.greencyclepedia/mcp,2026-10-22T15:43:41.27457Z,2026-11-22T21:06:48.016766Z
-statusChanged,com.partstable/partstable,active,deprecated,,Superseded by com.partstable/mcp,2026-10-22T05:38:13.743081Z,2026-11-22T22:19:43.233036Z
-statusChanged,com.sendseven/messaging,active,deprecated,,Renamed to com.sendseven/whatsapp-instagram-telegram-sms-messenger-email,2026-11-04T10:55:40.741221Z,2026-11-23T10:01:12.928669Z
-statusChanged,io.github.ChatPush/mcp-chatpush,active,deprecated,,Renamed to io.github.ChatPush/whatsapp-telegram-max-sms,2026-11-16T14:54:06.988544Z,2026-11-23T05:55:52.378554Z
+statusChanged,com.ebrbe/agency-compute-ledger,active,deprecated,,,2026-11-10T21:28:34.035841Z,2026-11-23T04:39:40.30388Z
+statusChanged,com.greencyclepedia/atlas,active,deprecated,,,2026-10-22T15:43:41.27457Z,2026-11-22T21:06:48.016766Z
+statusChanged,com.partstable/partstable,active,deprecated,,,2026-10-22T05:38:13.743081Z,2026-11-22T22:19:43.233036Z
+statusChanged,com.sendseven/messaging,active,deprecated,,,2026-11-04T10:55:40.741221Z,2026-11-23T10:01:12.928669Z
+statusChanged,io.github.ChatPush/mcp-chatpush,active,deprecated,,,2026-11-16T14:54:06.988544Z,2026-11-23T05:55:52.378554Z
 statusChanged,io.github.tlkc888-Jenkins/joy,,,,,2026-05-06T12:55:57.849199Z,2026-11-22T22:59:01.361123Z
-statusChanged,io.github.twzrd-sol/twzrd-agent-intel,active,deprecated,,Superseded by xyz.twzrd.intel/twzrd-agent-intel (hosted remote https://intel.twzrd.xyz/mcp).,2026-10-20T06:51:08.204244Z,2026-11-22T21:25:05.448338Z
-statusChanged,io.github.twzrd-sol/twzrd-mcp,,,Renamed/superseded by io.github.twzrd-sol/twzrd-agent-intel (repo twzrd-sol/twzrd-trust); the twzrd-mcp GitHub repo no longer exists.,Superseded by the PyPI package twzrd-mcp (local auto-pay client). Hosted tools: xyz.twzrd.intel/twzrd-agent-intel.,2026-09-04T04:46:49.68134Z,2026-11-22T21:26:17.28698Z
-statusChanged,io.github.vitaliyyun/iban-analyzer,active,deprecated,,"Superseded by com.iban-analyzer/iban-analyzer, the DNS-verified listing for the same server at https://iban-analyzer.com/mcp",2026-11-16T17:21:59.921464Z,2026-11-23T10:12:31.430786Z
+statusChanged,io.github.twzrd-sol/twzrd-agent-intel,active,deprecated,,,2026-10-20T06:51:08.204244Z,2026-11-22T21:25:05.448338Z
+statusChanged,io.github.twzrd-sol/twzrd-mcp,,,,,2026-09-04T04:46:49.68134Z,2026-11-22T21:26:17.28698Z
+statusChanged,io.github.vitaliyyun/iban-analyzer,active,deprecated,,,2026-11-16T17:21:59.921464Z,2026-11-23T10:12:31.430786Z
 statusChanged,io.github.writerslogic/holographic-memory-mcp,,,,,2026-10-25T23:47:33.998347Z,2026-11-22T22:59:12.372132Z

@@ -1734,8 +1734,8 @@ removed,io.github.HeliumEdu/connector,,,,,,
 removed,io.github.leoly5945-hash/saveiq,,,,,,
 removed,io.github.trymultitude/multitude-memory,,,,,,
 returned,jp.yomitasu/orecen-com,,,,,,
-statusChanged,io.github.Artexis10/exomem,active,deprecated,,Exomem is now Evermatter. New installs use io.github.substrate-systems/evermatter.,2026-11-23T20:09:58.107591Z,2026-11-29T10:01:32.249692Z
-statusChanged,io.github.MikeyPetrillo/agent402,active,deprecated,,Moved to tools.agent402/agent402,2026-11-25T16:59:32.164241Z,2026-11-28T16:07:10.937035Z
-statusChanged,io.github.flgisimone/agentrica,active,deprecated,,Agentrica is now AIgentrica: use io.github.flgisimone/aigentrica (@aigentrica/mcp).,2026-11-28T11:18:09.223043Z,2026-11-28T14:00:50.549543Z
-statusChanged,io.lochless/lochless,active,deprecated,,Deprecated,2026-10-10T08:38:35.288687Z,2026-11-28T15:50:09.621648Z
-statusChanged,ke.co.swiftpesa/african-money,active,deprecated,,Renamed: use com.mulabase/african-money (https://mulabase.com/mcp/),2026-11-26T16:02:36.944379Z,2026-11-28T23:19:45.912472Z
+statusChanged,io.github.Artexis10/exomem,active,deprecated,,,2026-11-23T20:09:58.107591Z,2026-11-29T10:01:32.249692Z
+statusChanged,io.github.MikeyPetrillo/agent402,active,deprecated,,,2026-11-25T16:59:32.164241Z,2026-11-28T16:07:10.937035Z
+statusChanged,io.github.flgisimone/agentrica,active,deprecated,,,2026-11-28T11:18:09.223043Z,2026-11-28T14:00:50.549543Z
+statusChanged,io.lochless/lochless,active,deprecated,,,2026-10-10T08:38:35.288687Z,2026-11-28T15:50:09.621648Z
+statusChanged,ke.co.swiftpesa/african-money,active,deprecated,,,2026-11-26T16:02:36.944379Z,2026-11-28T23:19:45.912472Z

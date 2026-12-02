@@ -5683,10 +5683,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Exomem is now Evermatter. New installs use io.github.substrate-systems/evermatter."
-      },
       "updatedAt": {
         "from": "2026-11-23T20:09:58.107591Z",
         "to": "2026-11-29T10:01:32.249692Z"
@@ -5697,10 +5693,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to tools.agent402/agent402"
       },
       "updatedAt": {
         "from": "2026-11-25T16:59:32.164241Z",
@@ -5713,10 +5705,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Agentrica is now AIgentrica: use io.github.flgisimone/aigentrica (@aigentrica/mcp)."
-      },
       "updatedAt": {
         "from": "2026-11-28T11:18:09.223043Z",
         "to": "2026-11-28T14:00:50.549543Z"
@@ -5728,10 +5716,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Deprecated"
-      },
       "updatedAt": {
         "from": "2026-10-10T08:38:35.288687Z",
         "to": "2026-11-28T15:50:09.621648Z"
@@ -5742,10 +5726,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use com.mulabase/african-money (https://mulabase.com/mcp/)"
       },
       "updatedAt": {
         "from": "2026-11-26T16:02:36.944379Z",

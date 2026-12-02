@@ -2257,14 +2257,14 @@ removed,com.scriptmasterlabs/ticker-research,,,,,,
 removed,io.github.cortex-bus/cortex-bus,,,,,,
 removed,io.github.otsirh/book-cover-generator,,,,,,
 removed,io.github.russellzhengrocks-arch/suba,,,,,,
-statusChanged,com.ingest0r.api/cook-county-property-data,active,deprecated,,Service retired November 2026; the endpoint is offline.,2026-10-16T06:16:44.315416Z,2026-11-20T17:31:29.95962Z
-statusChanged,com.manoonlabs/doc2json,active,deprecated,,Renamed to com.manoonlabs/doxtract. Use https://doxtract.manoonlabs.com/mcp,2026-10-30T09:12:14.022291Z,2026-11-20T22:31:44.051451Z
-statusChanged,io.github.7jb28c9mtk-web/harbor,active,deprecated,,Moved to io.github.dooryardd/harbor,2026-11-18T22:40:08.081878Z,2026-11-20T15:27:11.799341Z
-statusChanged,io.github.AronSoto/verbaly,active,deprecated,,Moved to io.github.verbaly-i18n/verbaly,2026-11-20T04:54:48.453664Z,2026-11-20T22:40:53.405952Z
-statusChanged,io.github.IgorGanapolsky/mcp-memory-gateway,active,deprecated,,Renamed to ThumbGate. Use io.github.IgorGanapolsky/thumbgate (npm: thumbgate).,2026-03-21T17:37:08.489366Z,2026-11-20T15:50:18.570226Z
-statusChanged,io.github.IgorGanapolsky/rlhf-feedback-loop,active,deprecated,,Renamed to ThumbGate. Use io.github.IgorGanapolsky/thumbgate (npm: thumbgate).,2026-03-11T17:40:22.264272Z,2026-11-20T15:50:19.548646Z
-statusChanged,io.github.TanKucukhas/dank-meme-sounds,active,deprecated,,Moved to com.dankmachine/dank-meme-sounds,2026-11-18T16:29:30.308398Z,2026-11-20T19:57:23.657681Z
+statusChanged,com.ingest0r.api/cook-county-property-data,active,deprecated,,,2026-10-16T06:16:44.315416Z,2026-11-20T17:31:29.95962Z
+statusChanged,com.manoonlabs/doc2json,active,deprecated,,,2026-10-30T09:12:14.022291Z,2026-11-20T22:31:44.051451Z
+statusChanged,io.github.7jb28c9mtk-web/harbor,active,deprecated,,,2026-11-18T22:40:08.081878Z,2026-11-20T15:27:11.799341Z
+statusChanged,io.github.AronSoto/verbaly,active,deprecated,,,2026-11-20T04:54:48.453664Z,2026-11-20T22:40:53.405952Z
+statusChanged,io.github.IgorGanapolsky/mcp-memory-gateway,active,deprecated,,,2026-03-21T17:37:08.489366Z,2026-11-20T15:50:18.570226Z
+statusChanged,io.github.IgorGanapolsky/rlhf-feedback-loop,active,deprecated,,,2026-03-11T17:40:22.264272Z,2026-11-20T15:50:19.548646Z
+statusChanged,io.github.TanKucukhas/dank-meme-sounds,active,deprecated,,,2026-11-18T16:29:30.308398Z,2026-11-20T19:57:23.657681Z
 statusChanged,io.github.aartiq/servicenow-mcp,active,deprecated,,,2026-03-01T17:20:42.187136Z,2026-11-21T00:39:42.343519Z
-statusChanged,io.github.dev55acc-ai/motion-menu,active,deprecated,,Migrated to io.github.MotionMenu/motion-menu (entire library free). Use the new listing.,2026-09-01T00:45:49.079709Z,2026-11-20T16:00:40.999835Z
-statusChanged,io.github.habenani/servicenow-mcp,active,deprecated,,Renamed: use io.github.aartiq/nowaikit,2026-03-01T17:08:51.813183Z,2026-11-21T00:40:03.705743Z
-statusChanged,io.github.stos-technologies/agentcoin,active,deprecated,,Renamed to AgentKoin: use io.github.stos-technologies/agentkoin,2026-11-12T04:50:29.057612Z,2026-11-20T13:09:11.987484Z
+statusChanged,io.github.dev55acc-ai/motion-menu,active,deprecated,,,2026-09-01T00:45:49.079709Z,2026-11-20T16:00:40.999835Z
+statusChanged,io.github.habenani/servicenow-mcp,active,deprecated,,,2026-03-01T17:08:51.813183Z,2026-11-21T00:40:03.705743Z
+statusChanged,io.github.stos-technologies/agentcoin,active,deprecated,,,2026-11-12T04:50:29.057612Z,2026-11-20T13:09:11.987484Z

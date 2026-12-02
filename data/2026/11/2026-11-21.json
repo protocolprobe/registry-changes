@@ -8785,10 +8785,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Service retired November 2026; the endpoint is offline."
-      },
       "updatedAt": {
         "from": "2026-10-16T06:16:44.315416Z",
         "to": "2026-11-20T17:31:29.95962Z"
@@ -8799,10 +8795,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.manoonlabs/doxtract. Use https://doxtract.manoonlabs.com/mcp"
       },
       "updatedAt": {
         "from": "2026-10-30T09:12:14.022291Z",
@@ -8815,10 +8807,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.dooryardd/harbor"
-      },
       "updatedAt": {
         "from": "2026-11-18T22:40:08.081878Z",
         "to": "2026-11-20T15:27:11.799341Z"
@@ -8829,10 +8817,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.verbaly-i18n/verbaly"
       },
       "updatedAt": {
         "from": "2026-11-20T04:54:48.453664Z",
@@ -8845,10 +8829,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to ThumbGate. Use io.github.IgorGanapolsky/thumbgate (npm: thumbgate)."
-      },
       "updatedAt": {
         "from": "2026-03-21T17:37:08.489366Z",
         "to": "2026-11-20T15:50:18.570226Z"
@@ -8860,10 +8840,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to ThumbGate. Use io.github.IgorGanapolsky/thumbgate (npm: thumbgate)."
-      },
       "updatedAt": {
         "from": "2026-03-11T17:40:22.264272Z",
         "to": "2026-11-20T15:50:19.548646Z"
@@ -8874,10 +8850,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.dankmachine/dank-meme-sounds"
       },
       "updatedAt": {
         "from": "2026-11-18T16:29:30.308398Z",
@@ -8901,10 +8873,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Migrated to io.github.MotionMenu/motion-menu (entire library free). Use the new listing."
-      },
       "updatedAt": {
         "from": "2026-09-01T00:45:49.079709Z",
         "to": "2026-11-20T16:00:40.999835Z"
@@ -8916,10 +8884,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use io.github.aartiq/nowaikit"
-      },
       "updatedAt": {
         "from": "2026-03-01T17:08:51.813183Z",
         "to": "2026-11-21T00:40:03.705743Z"
@@ -8930,10 +8894,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to AgentKoin: use io.github.stos-technologies/agentkoin"
       },
       "updatedAt": {
         "from": "2026-11-12T04:50:29.057612Z",

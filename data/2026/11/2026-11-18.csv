@@ -2970,27 +2970,27 @@ removed,io.github.alexanderdandrea-art/italian-company-check,,,,,,
 removed,io.github.mindcase-co/mindcase,,,,,,
 removed,io.github.sisense/sisense-mcp-server,,,,,,
 removed,net.pitchai.skybuyfly/skybuyfly,,,,,,
-statusChanged,ai.bolthub/mcp,active,deprecated,,bolthub.ai shuts down on 18 December 2026. This server is no longer maintained.,2026-07-25T02:10:18.959626Z,2026-11-18T01:17:28.76288Z
-statusChanged,br.com.designmaster/dmcommerce,active,deprecated,,Moved to br.app.dmcommerce/dmcommerce (https://dmcommerce.app.br/mcp),2026-10-11T09:33:53.546317Z,2026-11-17T14:35:15.663151Z
-statusChanged,co.bitcoinyield/yields,active,deprecated,,"BitcoinYield is offline: this server, its site and its API are no longer available.",2026-10-27T09:31:04.887709Z,2026-11-18T08:05:06.909757Z
-statusChanged,com.numbru/client-compass,active,deprecated,,Moved to com.numbru/numbru,2026-07-22T14:39:35.508066Z,2026-11-17T23:16:26.642714Z
-statusChanged,com.ownyouragent/agentvoordeur,active,deprecated,,Renamed to com.ownyouragent/ownyouragent; same endpoint.,2026-11-13T11:10:54.096036Z,2026-11-17T20:09:59.897085Z
-statusChanged,dev.pages.scrapemole/arxiv,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-12T12:36:58.753734Z,2026-11-18T11:27:47.989527Z
-statusChanged,dev.pages.scrapemole/companies,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-11T19:58:46.747311Z,2026-11-18T11:27:49.495383Z
-statusChanged,dev.pages.scrapemole/domains,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-11T19:58:46.244162Z,2026-11-18T11:27:50.901118Z
-statusChanged,dev.pages.scrapemole/onchain,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-13T18:32:43.832552Z,2026-11-18T11:27:53.371664Z
-statusChanged,dev.pages.scrapemole/pkgs,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-12T09:25:57.776601Z,2026-11-18T11:27:54.778935Z
-statusChanged,dev.pages.scrapemole/pulse,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-19T07:40:58.722198Z,2026-11-18T11:27:56.231874Z
-statusChanged,dev.pages.scrapemole/quotes,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-13T06:20:52.831931Z,2026-11-18T11:27:57.438536Z
-statusChanged,dev.pages.scrapemole/reader,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-11T19:58:45.939188Z,2026-11-18T11:27:58.750565Z
-statusChanged,dev.pages.scrapemole/search,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-13T10:07:32.028707Z,2026-11-18T11:28:18.655342Z
-statusChanged,dev.pages.scrapemole/social,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-13T18:19:52.839215Z,2026-11-18T11:28:09.981267Z
-statusChanged,dev.pages.scrapemole/wiki,active,deprecated,,Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole,2026-10-11T19:58:47.017634Z,2026-11-18T11:28:11.097933Z
-statusChanged,io.diagrid/catalyst,active,deprecated,,Renamed to io.diagrid/mcp. Same server and URL; install io.diagrid/mcp instead.,2026-10-21T15:49:30.35166Z,2026-11-17T14:45:53.452289Z
-statusChanged,io.github.Ilusiv-media/fyug,active,deprecated,,Fyug is now listed as fm.fyug/fyug,2026-11-16T22:26:00.479171Z,2026-11-17T19:34:53.558591Z
-statusChanged,io.github.Ilusiv-media/fyug-hosted,active,deprecated,,Fyug's hosted server is now listed as fm.fyug/mcp,2026-11-16T22:38:11.70637Z,2026-11-17T19:34:58.920653Z
-statusChanged,io.github.ctrlpi/mcp-bridge,active,deprecated,,Renamed to io.github.ctrlpi/ctrlpi-mcp (npm: ctrlpi-mcp),2026-11-08T11:02:56.165178Z,2026-11-18T08:45:46.812357Z
-statusChanged,io.github.ethanhawkes-gif/agent-provider-depot,active,deprecated,,Superseded by the canonical listing com.getagentdepot/agent-provider-depot (currently 0.17.43). Use that name; this io.github listing is no longer updated.,2026-10-29T01:27:37.383457Z,2026-11-17T14:44:10.513433Z
-statusChanged,io.github.fdcommercial/property-finance-mcp,active,deprecated,,FD Commercial has closed. Use io.github.foxdavidson/property-mortgage-mcp (https://mcp.foxdavidson.co.uk/mcp).,2026-05-19T18:20:49.700343Z,2026-11-18T07:06:04.493567Z
-statusChanged,io.github.peturgeorgievv-factory/postfast-mcp,active,deprecated,,"Moved to st.postfa/postfast, the same server listed under PostFast's own domain, postfa.st.",2026-11-12T15:13:04.672063Z,2026-11-17T22:08:49.517149Z
-statusChanged,io.github.zhiyuanvision-lang/inkmap,active,deprecated,,Superseded by io.github.zhiyuanvision-lang/inkmap-markdown-mindmap-markmap,2026-11-16T07:00:46.446952Z,2026-11-18T07:59:44.123727Z
+statusChanged,ai.bolthub/mcp,active,deprecated,,,2026-07-25T02:10:18.959626Z,2026-11-18T01:17:28.76288Z
+statusChanged,br.com.designmaster/dmcommerce,active,deprecated,,,2026-10-11T09:33:53.546317Z,2026-11-17T14:35:15.663151Z
+statusChanged,co.bitcoinyield/yields,active,deprecated,,,2026-10-27T09:31:04.887709Z,2026-11-18T08:05:06.909757Z
+statusChanged,com.numbru/client-compass,active,deprecated,,,2026-07-22T14:39:35.508066Z,2026-11-17T23:16:26.642714Z
+statusChanged,com.ownyouragent/agentvoordeur,active,deprecated,,,2026-11-13T11:10:54.096036Z,2026-11-17T20:09:59.897085Z
+statusChanged,dev.pages.scrapemole/arxiv,active,deprecated,,,2026-10-12T12:36:58.753734Z,2026-11-18T11:27:47.989527Z
+statusChanged,dev.pages.scrapemole/companies,active,deprecated,,,2026-10-11T19:58:46.747311Z,2026-11-18T11:27:49.495383Z
+statusChanged,dev.pages.scrapemole/domains,active,deprecated,,,2026-10-11T19:58:46.244162Z,2026-11-18T11:27:50.901118Z
+statusChanged,dev.pages.scrapemole/onchain,active,deprecated,,,2026-10-13T18:32:43.832552Z,2026-11-18T11:27:53.371664Z
+statusChanged,dev.pages.scrapemole/pkgs,active,deprecated,,,2026-10-12T09:25:57.776601Z,2026-11-18T11:27:54.778935Z
+statusChanged,dev.pages.scrapemole/pulse,active,deprecated,,,2026-10-19T07:40:58.722198Z,2026-11-18T11:27:56.231874Z
+statusChanged,dev.pages.scrapemole/quotes,active,deprecated,,,2026-10-13T06:20:52.831931Z,2026-11-18T11:27:57.438536Z
+statusChanged,dev.pages.scrapemole/reader,active,deprecated,,,2026-10-11T19:58:45.939188Z,2026-11-18T11:27:58.750565Z
+statusChanged,dev.pages.scrapemole/search,active,deprecated,,,2026-10-13T10:07:32.028707Z,2026-11-18T11:28:18.655342Z
+statusChanged,dev.pages.scrapemole/social,active,deprecated,,,2026-10-13T18:19:52.839215Z,2026-11-18T11:28:09.981267Z
+statusChanged,dev.pages.scrapemole/wiki,active,deprecated,,,2026-10-11T19:58:47.017634Z,2026-11-18T11:28:11.097933Z
+statusChanged,io.diagrid/catalyst,active,deprecated,,,2026-10-21T15:49:30.35166Z,2026-11-17T14:45:53.452289Z
+statusChanged,io.github.Ilusiv-media/fyug,active,deprecated,,,2026-11-16T22:26:00.479171Z,2026-11-17T19:34:53.558591Z
+statusChanged,io.github.Ilusiv-media/fyug-hosted,active,deprecated,,,2026-11-16T22:38:11.70637Z,2026-11-17T19:34:58.920653Z
+statusChanged,io.github.ctrlpi/mcp-bridge,active,deprecated,,,2026-11-08T11:02:56.165178Z,2026-11-18T08:45:46.812357Z
+statusChanged,io.github.ethanhawkes-gif/agent-provider-depot,active,deprecated,,,2026-10-29T01:27:37.383457Z,2026-11-17T14:44:10.513433Z
+statusChanged,io.github.fdcommercial/property-finance-mcp,active,deprecated,,,2026-05-19T18:20:49.700343Z,2026-11-18T07:06:04.493567Z
+statusChanged,io.github.peturgeorgievv-factory/postfast-mcp,active,deprecated,,,2026-11-12T15:13:04.672063Z,2026-11-17T22:08:49.517149Z
+statusChanged,io.github.zhiyuanvision-lang/inkmap,active,deprecated,,,2026-11-16T07:00:46.446952Z,2026-11-18T07:59:44.123727Z

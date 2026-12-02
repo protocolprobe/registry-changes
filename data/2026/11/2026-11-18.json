@@ -11826,10 +11826,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "bolthub.ai shuts down on 18 December 2026. This server is no longer maintained."
-      },
       "updatedAt": {
         "from": "2026-07-25T02:10:18.959626Z",
         "to": "2026-11-18T01:17:28.76288Z"
@@ -11840,10 +11836,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to br.app.dmcommerce/dmcommerce (https://dmcommerce.app.br/mcp)"
       },
       "updatedAt": {
         "from": "2026-10-11T09:33:53.546317Z",
@@ -11856,10 +11848,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "BitcoinYield is offline: this server, its site and its API are no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-27T09:31:04.887709Z",
         "to": "2026-11-18T08:05:06.909757Z"
@@ -11870,10 +11858,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.numbru/numbru"
       },
       "updatedAt": {
         "from": "2026-07-22T14:39:35.508066Z",
@@ -11886,10 +11870,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.ownyouragent/ownyouragent; same endpoint."
-      },
       "updatedAt": {
         "from": "2026-11-13T11:10:54.096036Z",
         "to": "2026-11-17T20:09:59.897085Z"
@@ -11900,10 +11880,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-12T12:36:58.753734Z",
@@ -11916,10 +11892,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
-      },
       "updatedAt": {
         "from": "2026-10-11T19:58:46.747311Z",
         "to": "2026-11-18T11:27:49.495383Z"
@@ -11930,10 +11902,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-11T19:58:46.244162Z",
@@ -11946,10 +11914,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
-      },
       "updatedAt": {
         "from": "2026-10-13T18:32:43.832552Z",
         "to": "2026-11-18T11:27:53.371664Z"
@@ -11960,10 +11924,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-12T09:25:57.776601Z",
@@ -11976,10 +11936,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
-      },
       "updatedAt": {
         "from": "2026-10-19T07:40:58.722198Z",
         "to": "2026-11-18T11:27:56.231874Z"
@@ -11990,10 +11946,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-13T06:20:52.831931Z",
@@ -12006,10 +11958,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
-      },
       "updatedAt": {
         "from": "2026-10-11T19:58:45.939188Z",
         "to": "2026-11-18T11:27:58.750565Z"
@@ -12020,10 +11968,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-13T10:07:32.028707Z",
@@ -12036,10 +11980,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
-      },
       "updatedAt": {
         "from": "2026-10-13T18:19:52.839215Z",
         "to": "2026-11-18T11:28:09.981267Z"
@@ -12050,10 +11990,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-09. Use dev.pages.scrapemole/scrapemole (YouTube/Trends) or https://apify.com/scrapemole"
       },
       "updatedAt": {
         "from": "2026-10-11T19:58:47.017634Z",
@@ -12066,10 +12002,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.diagrid/mcp. Same server and URL; install io.diagrid/mcp instead."
-      },
       "updatedAt": {
         "from": "2026-10-21T15:49:30.35166Z",
         "to": "2026-11-17T14:45:53.452289Z"
@@ -12080,10 +12012,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Fyug is now listed as fm.fyug/fyug"
       },
       "updatedAt": {
         "from": "2026-11-16T22:26:00.479171Z",
@@ -12096,10 +12024,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Fyug's hosted server is now listed as fm.fyug/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-16T22:38:11.70637Z",
         "to": "2026-11-17T19:34:58.920653Z"
@@ -12110,10 +12034,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.ctrlpi/ctrlpi-mcp (npm: ctrlpi-mcp)"
       },
       "updatedAt": {
         "from": "2026-11-08T11:02:56.165178Z",
@@ -12126,10 +12046,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by the canonical listing com.getagentdepot/agent-provider-depot (currently 0.17.43). Use that name; this io.github listing is no longer updated."
-      },
       "updatedAt": {
         "from": "2026-10-29T01:27:37.383457Z",
         "to": "2026-11-17T14:44:10.513433Z"
@@ -12140,10 +12056,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "FD Commercial has closed. Use io.github.foxdavidson/property-mortgage-mcp (https://mcp.foxdavidson.co.uk/mcp)."
       },
       "updatedAt": {
         "from": "2026-05-19T18:20:49.700343Z",
@@ -12156,10 +12068,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to st.postfa/postfast, the same server listed under PostFast's own domain, postfa.st."
-      },
       "updatedAt": {
         "from": "2026-11-12T15:13:04.672063Z",
         "to": "2026-11-17T22:08:49.517149Z"
@@ -12170,10 +12078,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.zhiyuanvision-lang/inkmap-markdown-mindmap-markmap"
       },
       "updatedAt": {
         "from": "2026-11-16T07:00:46.446952Z",

@@ -10980,10 +10980,6 @@
   "statusChanged": [
     {
       "name": "co.trooth/semanto",
-      "statusMessage": {
-        "from": "Semanto is now part of the one Trooth MCP server at https://mcp.trooth.co (io.github.troothllc/trooth-network).",
-        "to": "Now co.trooth/trooth, the one Trooth MCP server at https://mcp.trooth.co."
-      },
       "updatedAt": {
         "from": "2026-11-10T16:10:08.5152Z",
         "to": "2026-11-15T18:55:47.371414Z"
@@ -10994,10 +10990,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "This site is no longer a BotLens customer; its gateway has been removed."
       },
       "updatedAt": {
         "from": "2026-08-27T16:07:36.336898Z",
@@ -11010,10 +11002,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "This site is no longer a BotLens customer; its gateway has been removed."
-      },
       "updatedAt": {
         "from": "2026-08-27T16:07:37.533991Z",
         "to": "2026-11-15T15:16:06.374408Z"
@@ -11024,10 +11012,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by com.heyprov/prov"
       },
       "updatedAt": {
         "from": "2026-10-14T16:06:06.421988Z",
@@ -11040,10 +11024,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/usdot-mcs150-biennial-update-deadline"
-      },
       "updatedAt": {
         "from": "2026-11-10T12:57:26.699342Z",
         "to": "2026-11-15T15:45:12.867234Z"
@@ -11054,10 +11034,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/us-disaster-relief-deadlines"
       },
       "updatedAt": {
         "from": "2026-11-10T12:58:14.716197Z",
@@ -11070,10 +11046,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/france-catnat-natural-disaster-claim-deadline"
-      },
       "updatedAt": {
         "from": "2026-11-08T20:00:33.38297Z",
         "to": "2026-11-15T15:45:26.661485Z"
@@ -11084,10 +11056,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/bodacc-insolvency-claim-deadline"
       },
       "updatedAt": {
         "from": "2026-11-08T22:09:04.910306Z",
@@ -11100,10 +11068,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/bodacc-creditor-opposition-deadline"
-      },
       "updatedAt": {
         "from": "2026-11-10T12:58:50.326366Z",
         "to": "2026-11-15T15:45:46.638854Z"
@@ -11114,10 +11078,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/france-phyto-pesticide-grace-period"
       },
       "updatedAt": {
         "from": "2026-11-10T12:59:34.292092Z",
@@ -11130,10 +11090,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to fr.amacunia/france-condominium-syndic-mandate-end"
-      },
       "updatedAt": {
         "from": "2026-11-10T13:00:25.040725Z",
         "to": "2026-11-15T15:45:56.705566Z"
@@ -11141,10 +11097,6 @@
     },
     {
       "name": "io.github.fullstck/stream-estate",
-      "statusMessage": {
-        "from": "Sunset 31 December 2026. Use estate.stream/mcp (https://api-v2.stream.estate/mcp)",
-        "to": "Sunset end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp)"
-      },
       "updatedAt": {
         "from": "2026-10-09T14:51:04.904169Z",
         "to": "2026-11-16T10:59:20.711344Z"
@@ -11155,10 +11107,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.basphere/ratatosk-mcp. This name no longer receives updates."
       },
       "updatedAt": {
         "from": "2026-09-28T23:20:36.430422Z",
@@ -11171,10 +11119,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. This server is listed as com.comos-federation/gateway (https://mcp.comos-federation.com/mcp, Streamable HTTP). Use that listing."
-      },
       "updatedAt": {
         "from": "2026-11-15T01:54:20.609751Z",
         "to": "2026-11-15T20:01:05.628002Z"
@@ -11185,10 +11129,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired. This server is listed as com.comos-federation/gateway (https://mcp.comos-federation.com/mcp, Streamable HTTP). Use that listing."
       },
       "updatedAt": {
         "from": "2026-08-09T18:50:58.343352Z",
@@ -11201,10 +11141,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Sourcey is listed as com.sourcey/sourcey, which carries @sourcey/mcp-server as its local stdio option."
-      },
       "updatedAt": {
         "from": "2026-09-02T03:15:30.887813Z",
         "to": "2026-11-15T22:39:57.550109Z"
@@ -11215,10 +11151,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.sumioshi/wacrew-whatsapp-mcp"
       },
       "updatedAt": {
         "from": "2026-11-14T14:50:15.75913Z",
@@ -11231,10 +11163,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "This server was discontinued in November 2026. The endpoint is no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-15T06:09:47.277497Z",
         "to": "2026-11-16T04:48:47.535517Z"
@@ -11245,10 +11173,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Now co.trooth/trooth, the one Trooth MCP server at https://mcp.trooth.co."
       },
       "updatedAt": {
         "from": "2026-11-10T06:04:23.082983Z",
@@ -11261,10 +11185,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.sathya-sankaran/bharatlas-mcp"
-      },
       "updatedAt": {
         "from": "2026-06-09T10:57:00.647147Z",
         "to": "2026-11-15T16:56:50.281398Z"
@@ -11276,10 +11196,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.radarbg/radar-tools (https://radarbg.com/mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-15T11:43:10.805953Z",
         "to": "2026-11-15T19:42:43.029252Z"
@@ -11290,10 +11206,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "SignKaro is now DulySigned. Use app.dulysigned/dulysigned."
       },
       "updatedAt": {
         "from": "2026-11-11T16:53:28.954738Z",

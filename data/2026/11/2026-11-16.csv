@@ -2872,25 +2872,25 @@ removed,io.github.fluttersdk/telescope,,,,,,
 removed,io.github.getopencrawl/opencrawl,,,,,,
 removed,io.github.sjh9714/journal,,,,,,
 removed,nl.nationaleboekhoudmaatschappij/mcp,,,,,,
-statusChanged,co.trooth/semanto,,,Semanto is now part of the one Trooth MCP server at https://mcp.trooth.co (io.github.troothllc/trooth-network).,"Now co.trooth/trooth, the one Trooth MCP server at https://mcp.trooth.co.",2026-11-10T16:10:08.5152Z,2026-11-15T18:55:47.371414Z
-statusChanged,com.getbotlens/1845meat,active,deprecated,,This site is no longer a BotLens customer; its gateway has been removed.,2026-08-27T16:07:36.336898Z,2026-11-15T15:16:06.685256Z
-statusChanged,com.getbotlens/donhuffines,active,deprecated,,This site is no longer a BotLens customer; its gateway has been removed.,2026-08-27T16:07:37.533991Z,2026-11-15T15:16:06.374408Z
-statusChanged,com.heyecco/ecco,active,deprecated,,Superseded by com.heyprov/prov,2026-10-14T16:06:06.421988Z,2026-11-15T15:57:51.385767Z
-statusChanged,io.github.Marcoco27/biennial-update-sentinel,active,deprecated,,Moved to fr.amacunia/usdot-mcs150-biennial-update-deadline,2026-11-10T12:57:26.699342Z,2026-11-15T15:45:12.867234Z
-statusChanged,io.github.Marcoco27/disaster-deadline-sentinel,active,deprecated,,Moved to fr.amacunia/us-disaster-relief-deadlines,2026-11-10T12:58:14.716197Z,2026-11-15T15:45:19.514968Z
-statusChanged,io.github.Marcoco27/sentinelle-catnat,active,deprecated,,Moved to fr.amacunia/france-catnat-natural-disaster-claim-deadline,2026-11-08T20:00:33.38297Z,2026-11-15T15:45:26.661485Z
-statusChanged,io.github.Marcoco27/sentinelle-creances,active,deprecated,,Moved to fr.amacunia/bodacc-insolvency-claim-deadline,2026-11-08T22:09:04.910306Z,2026-11-15T15:45:31.819248Z
-statusChanged,io.github.Marcoco27/sentinelle-oppositions,active,deprecated,,Moved to fr.amacunia/bodacc-creditor-opposition-deadline,2026-11-10T12:58:50.326366Z,2026-11-15T15:45:46.638854Z
-statusChanged,io.github.Marcoco27/sentinelle-phyto,active,deprecated,,Moved to fr.amacunia/france-phyto-pesticide-grace-period,2026-11-10T12:59:34.292092Z,2026-11-15T15:45:51.845636Z
-statusChanged,io.github.Marcoco27/sentinelle-syndic,active,deprecated,,Moved to fr.amacunia/france-condominium-syndic-mandate-end,2026-11-10T13:00:25.040725Z,2026-11-15T15:45:56.705566Z
-statusChanged,io.github.fullstck/stream-estate,,,Sunset 31 December 2026. Use estate.stream/mcp (https://api-v2.stream.estate/mcp),Sunset end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp),2026-10-09T14:51:04.904169Z,2026-11-16T10:59:20.711344Z
-statusChanged,io.github.garlicKim21/ratatosk-mcp,active,deprecated,,Moved to io.github.basphere/ratatosk-mcp. This name no longer receives updates.,2026-09-28T23:20:36.430422Z,2026-11-16T00:58:10.922526Z
-statusChanged,io.github.ronrey/comos-federation,active,deprecated,,"Retired. This server is listed as com.comos-federation/gateway (https://mcp.comos-federation.com/mcp, Streamable HTTP). Use that listing.",2026-11-15T01:54:20.609751Z,2026-11-15T20:01:05.628002Z
-statusChanged,io.github.ronrey/federation,active,deprecated,,"Retired. This server is listed as com.comos-federation/gateway (https://mcp.comos-federation.com/mcp, Streamable HTTP). Use that listing.",2026-08-09T18:50:58.343352Z,2026-11-15T20:01:06.058688Z
-statusChanged,io.github.sourcey/mcp-server,active,deprecated,,"Sourcey is listed as com.sourcey/sourcey, which carries @sourcey/mcp-server as its local stdio option.",2026-09-02T03:15:30.887813Z,2026-11-15T22:39:57.550109Z
-statusChanged,io.github.sumioshi/wacrew,active,deprecated,,Moved to io.github.sumioshi/wacrew-whatsapp-mcp,2026-11-14T14:50:15.75913Z,2026-11-15T22:19:56.704291Z
-statusChanged,io.github.tonbifun/fixmyjson,active,deprecated,,This server was discontinued in November 2026. The endpoint is no longer available.,2026-10-15T06:09:47.277497Z,2026-11-16T04:48:47.535517Z
-statusChanged,io.github.troothllc/trooth-network,active,deprecated,,"Now co.trooth/trooth, the one Trooth MCP server at https://mcp.trooth.co.",2026-11-10T06:04:23.082983Z,2026-11-15T19:00:28.34922Z
-statusChanged,io.github.urbanmorph/bharatlas-mcp,active,deprecated,,Moved to io.github.sathya-sankaran/bharatlas-mcp,2026-06-09T10:57:00.647147Z,2026-11-15T16:56:50.281398Z
-statusChanged,io.sslip.2-29-135-242/radar-agent-tools,active,deprecated,,Moved to com.radarbg/radar-tools (https://radarbg.com/mcp),2026-11-15T11:43:10.805953Z,2026-11-15T19:42:43.029252Z
-statusChanged,org.signkaro/signkaro,active,deprecated,,SignKaro is now DulySigned. Use app.dulysigned/dulysigned.,2026-11-11T16:53:28.954738Z,2026-11-15T16:52:43.769842Z
+statusChanged,co.trooth/semanto,,,,,2026-11-10T16:10:08.5152Z,2026-11-15T18:55:47.371414Z
+statusChanged,com.getbotlens/1845meat,active,deprecated,,,2026-08-27T16:07:36.336898Z,2026-11-15T15:16:06.685256Z
+statusChanged,com.getbotlens/donhuffines,active,deprecated,,,2026-08-27T16:07:37.533991Z,2026-11-15T15:16:06.374408Z
+statusChanged,com.heyecco/ecco,active,deprecated,,,2026-10-14T16:06:06.421988Z,2026-11-15T15:57:51.385767Z
+statusChanged,io.github.Marcoco27/biennial-update-sentinel,active,deprecated,,,2026-11-10T12:57:26.699342Z,2026-11-15T15:45:12.867234Z
+statusChanged,io.github.Marcoco27/disaster-deadline-sentinel,active,deprecated,,,2026-11-10T12:58:14.716197Z,2026-11-15T15:45:19.514968Z
+statusChanged,io.github.Marcoco27/sentinelle-catnat,active,deprecated,,,2026-11-08T20:00:33.38297Z,2026-11-15T15:45:26.661485Z
+statusChanged,io.github.Marcoco27/sentinelle-creances,active,deprecated,,,2026-11-08T22:09:04.910306Z,2026-11-15T15:45:31.819248Z
+statusChanged,io.github.Marcoco27/sentinelle-oppositions,active,deprecated,,,2026-11-10T12:58:50.326366Z,2026-11-15T15:45:46.638854Z
+statusChanged,io.github.Marcoco27/sentinelle-phyto,active,deprecated,,,2026-11-10T12:59:34.292092Z,2026-11-15T15:45:51.845636Z
+statusChanged,io.github.Marcoco27/sentinelle-syndic,active,deprecated,,,2026-11-10T13:00:25.040725Z,2026-11-15T15:45:56.705566Z
+statusChanged,io.github.fullstck/stream-estate,,,,,2026-10-09T14:51:04.904169Z,2026-11-16T10:59:20.711344Z
+statusChanged,io.github.garlicKim21/ratatosk-mcp,active,deprecated,,,2026-09-28T23:20:36.430422Z,2026-11-16T00:58:10.922526Z
+statusChanged,io.github.ronrey/comos-federation,active,deprecated,,,2026-11-15T01:54:20.609751Z,2026-11-15T20:01:05.628002Z
+statusChanged,io.github.ronrey/federation,active,deprecated,,,2026-08-09T18:50:58.343352Z,2026-11-15T20:01:06.058688Z
+statusChanged,io.github.sourcey/mcp-server,active,deprecated,,,2026-09-02T03:15:30.887813Z,2026-11-15T22:39:57.550109Z
+statusChanged,io.github.sumioshi/wacrew,active,deprecated,,,2026-11-14T14:50:15.75913Z,2026-11-15T22:19:56.704291Z
+statusChanged,io.github.tonbifun/fixmyjson,active,deprecated,,,2026-10-15T06:09:47.277497Z,2026-11-16T04:48:47.535517Z
+statusChanged,io.github.troothllc/trooth-network,active,deprecated,,,2026-11-10T06:04:23.082983Z,2026-11-15T19:00:28.34922Z
+statusChanged,io.github.urbanmorph/bharatlas-mcp,active,deprecated,,,2026-06-09T10:57:00.647147Z,2026-11-15T16:56:50.281398Z
+statusChanged,io.sslip.2-29-135-242/radar-agent-tools,active,deprecated,,,2026-11-15T11:43:10.805953Z,2026-11-15T19:42:43.029252Z
+statusChanged,org.signkaro/signkaro,active,deprecated,,,2026-11-11T16:53:28.954738Z,2026-11-15T16:52:43.769842Z

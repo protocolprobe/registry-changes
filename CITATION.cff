@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "ProtocolProbe registry changes: daily changes in the official MCP Registry list"
+type: dataset
+authors:
+  - name: "ProtocolProbe"
+repository-code: "https://github.com/protocolprobe/registry-changes"
+url: "https://protocolprobe.com/mcp/changes"
+license: CC-BY-4.0
+abstract: "One file per day of what changed in the official MCP Registry list between two pulls: new servers, new versions, servers no longer listed, servers listed again, and status changes at the same version. The registry gives no reason for a change and none is given."
+keywords:
+  - "Model Context Protocol"
+  - "MCP registry"
+  - "changelog"
+references:
+  - type: dataset
+    title: "ProtocolProbe: MCP server facts from the official MCP registry (snapshot 2026-11-03)"
+    authors:
+      - name: "ProtocolProbe"
+    doi: "10.5281/zenodo.23943460"
+    year: 2026

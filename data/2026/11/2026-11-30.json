@@ -7168,10 +7168,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-29. Use ai.zestli/commerce: one Zestli connector for travelers, businesses and creators at https://api.zestli.ai/commerce/mcp."
-      },
       "updatedAt": {
         "from": "2026-11-23T22:05:11.012658Z",
         "to": "2026-11-29T20:36:05.945078Z"
@@ -7194,10 +7190,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Merci is paused for now. Thanks for stopping by."
-      },
       "updatedAt": {
         "from": "2026-10-23T10:45:16.124639Z",
         "to": "2026-11-30T13:01:28.878047Z"
@@ -7208,10 +7200,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Merged into com.grantsights/grantsights (https://mcp.grantsights.com/mcp), which has the same signed-in finder tools after sign-in."
       },
       "updatedAt": {
         "from": "2026-11-26T06:59:04.874358Z",
@@ -7224,10 +7212,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.hyperdash/hyperliquid-data"
-      },
       "updatedAt": {
         "from": "2026-11-28T20:44:11.509507Z",
         "to": "2026-11-29T17:38:56.440184Z"
@@ -7238,10 +7222,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.autonomousobserver/news"
       },
       "updatedAt": {
         "from": "2026-11-29T06:37:47.390172Z",
@@ -7254,10 +7234,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.xsi-hq/google-ads-transparency"
-      },
       "updatedAt": {
         "from": "2026-11-26T15:00:37.753394Z",
         "to": "2026-11-30T10:31:17.623473Z"
@@ -7268,10 +7244,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.datatoolsforall/bulk-domain-availability-checker (https://datatoolsforall.com)"
       },
       "updatedAt": {
         "from": "2026-11-26T08:59:16.6092Z",
@@ -7284,10 +7256,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.datatoolsforall/lighthouse-pagespeed-audit (https://datatoolsforall.com)"
-      },
       "updatedAt": {
         "from": "2026-11-26T08:59:16.791525Z",
         "to": "2026-11-29T23:08:03.339754Z"
@@ -7298,10 +7266,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.datatoolsforall/secretary-of-state-business-search (https://datatoolsforall.com)"
       },
       "updatedAt": {
         "from": "2026-11-26T08:59:17.153007Z",
@@ -7314,10 +7278,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.datatoolsforall/sitemap-url-extractor (https://datatoolsforall.com)"
-      },
       "updatedAt": {
         "from": "2026-11-26T08:59:16.971073Z",
         "to": "2026-11-29T23:08:03.623047Z"
@@ -7329,10 +7289,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to ai.casama/casama. Use that entry."
-      },
       "updatedAt": {
         "from": "2026-11-20T03:59:25.011596Z",
         "to": "2026-11-30T02:19:30.035468Z"
@@ -7343,10 +7299,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.firacloudtech/enki"
       },
       "updatedAt": {
         "from": "2026-11-29T11:27:38.858396Z",

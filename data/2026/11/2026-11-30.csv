@@ -2248,16 +2248,16 @@ removed,io.github.mishingo/renewalmath,,,,,,
 removed,io.github.nzdsf2-gif/relayshield-firewall,,,,,,
 removed,io.github.sobelendimm/deskhand,,,,,,
 removed,io.sslip.199-204-26-49/mirror-eye,,,,,,
-statusChanged,ai.zestli/operator,active,deprecated,,"Retired 2026-11-29. Use ai.zestli/commerce: one Zestli connector for travelers, businesses and creators at https://api.zestli.ai/commerce/mcp.",2026-11-23T22:05:11.012658Z,2026-11-29T20:36:05.945078Z
+statusChanged,ai.zestli/operator,active,deprecated,,,2026-11-23T22:05:11.012658Z,2026-11-29T20:36:05.945078Z
 statusChanged,com.astockevent/astockevent,active,deprecated,,,2026-10-21T11:52:27.561512Z,2026-11-30T10:31:45.100329Z
-statusChanged,com.getmerciai/merci,active,deprecated,,Merci is paused for now. Thanks for stopping by.,2026-10-23T10:45:16.124639Z,2026-11-30T13:01:28.878047Z
-statusChanged,com.grantsights/grant-finder,active,deprecated,,"Merged into com.grantsights/grantsights (https://mcp.grantsights.com/mcp), which has the same signed-in finder tools after sign-in.",2026-11-26T06:59:04.874358Z,2026-11-29T18:59:47.815647Z
-statusChanged,com.hyperdash/data,active,deprecated,,Renamed to com.hyperdash/hyperliquid-data,2026-11-28T20:44:11.509507Z,2026-11-29T17:38:56.440184Z
-statusChanged,com.newswithoutpictures/news,active,deprecated,,Moved to com.autonomousobserver/news,2026-11-29T06:37:47.390172Z,2026-11-30T05:11:42.948273Z
-statusChanged,io.github.Bilal10B/google-ads-transparency,active,deprecated,,Moved to io.github.xsi-hq/google-ads-transparency,2026-11-26T15:00:37.753394Z,2026-11-30T10:31:17.623473Z
-statusChanged,io.github.slizer138/bulk-domain-availability-checker,active,deprecated,,Moved to com.datatoolsforall/bulk-domain-availability-checker (https://datatoolsforall.com),2026-11-26T08:59:16.6092Z,2026-11-29T23:08:03.070782Z
-statusChanged,io.github.slizer138/lighthouse-pagespeed-audit,active,deprecated,,Moved to com.datatoolsforall/lighthouse-pagespeed-audit (https://datatoolsforall.com),2026-11-26T08:59:16.791525Z,2026-11-29T23:08:03.339754Z
-statusChanged,io.github.slizer138/secretary-of-state-business-search,active,deprecated,,Moved to com.datatoolsforall/secretary-of-state-business-search (https://datatoolsforall.com),2026-11-26T08:59:17.153007Z,2026-11-29T23:08:03.879614Z
-statusChanged,io.github.slizer138/sitemap-url-extractor,active,deprecated,,Moved to com.datatoolsforall/sitemap-url-extractor (https://datatoolsforall.com),2026-11-26T08:59:16.971073Z,2026-11-29T23:08:03.623047Z
-statusChanged,io.github.stackwares/casama,active,deprecated,,Moved to ai.casama/casama. Use that entry.,2026-11-20T03:59:25.011596Z,2026-11-30T02:19:30.035468Z
-statusChanged,io.github.yogenpoonudurai/enki,active,deprecated,,Moved to io.github.firacloudtech/enki,2026-11-29T11:27:38.858396Z,2026-11-29T17:12:11.353688Z
+statusChanged,com.getmerciai/merci,active,deprecated,,,2026-10-23T10:45:16.124639Z,2026-11-30T13:01:28.878047Z
+statusChanged,com.grantsights/grant-finder,active,deprecated,,,2026-11-26T06:59:04.874358Z,2026-11-29T18:59:47.815647Z
+statusChanged,com.hyperdash/data,active,deprecated,,,2026-11-28T20:44:11.509507Z,2026-11-29T17:38:56.440184Z
+statusChanged,com.newswithoutpictures/news,active,deprecated,,,2026-11-29T06:37:47.390172Z,2026-11-30T05:11:42.948273Z
+statusChanged,io.github.Bilal10B/google-ads-transparency,active,deprecated,,,2026-11-26T15:00:37.753394Z,2026-11-30T10:31:17.623473Z
+statusChanged,io.github.slizer138/bulk-domain-availability-checker,active,deprecated,,,2026-11-26T08:59:16.6092Z,2026-11-29T23:08:03.070782Z
+statusChanged,io.github.slizer138/lighthouse-pagespeed-audit,active,deprecated,,,2026-11-26T08:59:16.791525Z,2026-11-29T23:08:03.339754Z
+statusChanged,io.github.slizer138/secretary-of-state-business-search,active,deprecated,,,2026-11-26T08:59:17.153007Z,2026-11-29T23:08:03.879614Z
+statusChanged,io.github.slizer138/sitemap-url-extractor,active,deprecated,,,2026-11-26T08:59:16.971073Z,2026-11-29T23:08:03.623047Z
+statusChanged,io.github.stackwares/casama,active,deprecated,,,2026-11-20T03:59:25.011596Z,2026-11-30T02:19:30.035468Z
+statusChanged,io.github.yogenpoonudurai/enki,active,deprecated,,,2026-11-29T11:27:38.858396Z,2026-11-29T17:12:11.353688Z

@@ -2246,9 +2246,9 @@ removed,io.github.YoanWai/agent-manager-docs,,,,,,
 removed,io.github.elmatis172/validalatam-mcp,,,,,,
 removed,io.github.tonymaynard97/blockscholes-mcp-server,,,,,,
 returned,com.gadgethumans/gadgethumans-mcp,,,,,,
-statusChanged,dev.dvt/dvt,active,deprecated,,dvt has been shut down; mcp.dvt.dev is offline.,2026-10-16T22:56:57.910797Z,2026-11-01T20:13:00.118668Z
-statusChanged,io.github.johnisanerd/apple-maps,active,deprecated,,The Apify Actor behind this server has been retired.,2026-05-19T06:44:03.961559Z,2026-11-02T00:58:21.632775Z
-statusChanged,io.github.johnisanerd/google-flights-deals,active,deprecated,,The Apify Actor behind this server has been retired.,2026-08-10T01:06:57.469933Z,2026-11-02T00:59:51.419261Z
-statusChanged,io.github.johnisanerd/google-maps-photos,active,deprecated,,The Apify Actor behind this server has been retired.,2026-08-10T01:06:57.264902Z,2026-11-02T01:00:35.944302Z
-statusChanged,io.github.johnisanerd/isolved-jobs-api,active,deprecated,,The Apify Actor behind this server has been retired.,2026-09-08T17:22:08.614127Z,2026-11-02T00:59:06.387033Z
-statusChanged,io.github.soyeladice-svg/bursia-canary,active,deprecated,,Consolidated into io.github.soyeladice-svg/bursia-utils,2026-09-18T11:50:22.274622Z,2026-11-02T01:15:16.469949Z
+statusChanged,dev.dvt/dvt,active,deprecated,,,2026-10-16T22:56:57.910797Z,2026-11-01T20:13:00.118668Z
+statusChanged,io.github.johnisanerd/apple-maps,active,deprecated,,,2026-05-19T06:44:03.961559Z,2026-11-02T00:58:21.632775Z
+statusChanged,io.github.johnisanerd/google-flights-deals,active,deprecated,,,2026-08-10T01:06:57.469933Z,2026-11-02T00:59:51.419261Z
+statusChanged,io.github.johnisanerd/google-maps-photos,active,deprecated,,,2026-08-10T01:06:57.264902Z,2026-11-02T01:00:35.944302Z
+statusChanged,io.github.johnisanerd/isolved-jobs-api,active,deprecated,,,2026-09-08T17:22:08.614127Z,2026-11-02T00:59:06.387033Z
+statusChanged,io.github.soyeladice-svg/bursia-canary,active,deprecated,,,2026-09-18T11:50:22.274622Z,2026-11-02T01:15:16.469949Z

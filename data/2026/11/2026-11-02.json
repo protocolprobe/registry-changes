@@ -8887,10 +8887,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "dvt has been shut down; mcp.dvt.dev is offline."
-      },
       "updatedAt": {
         "from": "2026-10-16T22:56:57.910797Z",
         "to": "2026-11-01T20:13:00.118668Z"
@@ -8901,10 +8897,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "The Apify Actor behind this server has been retired."
       },
       "updatedAt": {
         "from": "2026-05-19T06:44:03.961559Z",
@@ -8917,10 +8909,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "The Apify Actor behind this server has been retired."
-      },
       "updatedAt": {
         "from": "2026-08-10T01:06:57.469933Z",
         "to": "2026-11-02T00:59:51.419261Z"
@@ -8931,10 +8919,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "The Apify Actor behind this server has been retired."
       },
       "updatedAt": {
         "from": "2026-08-10T01:06:57.264902Z",
@@ -8947,10 +8931,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "The Apify Actor behind this server has been retired."
-      },
       "updatedAt": {
         "from": "2026-09-08T17:22:08.614127Z",
         "to": "2026-11-02T00:59:06.387033Z"
@@ -8961,10 +8941,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Consolidated into io.github.soyeladice-svg/bursia-utils"
       },
       "updatedAt": {
         "from": "2026-09-18T11:50:22.274622Z",

@@ -8970,10 +8970,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.jdhart81/verdigraph (https://mcp.viridisconservation.com/verdigraph/mcp)"
-      },
       "updatedAt": {
         "from": "2026-05-19T02:57:25.512177Z",
         "to": "2026-10-31T15:03:31.475658Z"

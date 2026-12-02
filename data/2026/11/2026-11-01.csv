@@ -2422,4 +2422,4 @@ removed,io.github.hurcanNansen/nansen-mcp,,,,,,
 removed,io.github.jotamed/itv-quiosco,,,,,,
 removed,io.github.sevalla-hosting/mcp,,,,,,
 removed,io.github.weiyongxu/mne-docs,,,,,,
-statusChanged,io.github.jdhart81/verdigraph-mcp,active,deprecated,,Superseded by io.github.jdhart81/verdigraph (https://mcp.viridisconservation.com/verdigraph/mcp),2026-05-19T02:57:25.512177Z,2026-10-31T15:03:31.475658Z
+statusChanged,io.github.jdhart81/verdigraph-mcp,active,deprecated,,,2026-05-19T02:57:25.512177Z,2026-10-31T15:03:31.475658Z

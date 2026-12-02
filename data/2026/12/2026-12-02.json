@@ -1,0 +1,7189 @@
+{
+  "date": "2026-12-02",
+  "previousSnapshot": "2026-12-01",
+  "snapshotAt": "2026-12-02T12:37:50.863Z",
+  "source": "daily pull",
+  "totals": {
+    "servers": 80158
+  },
+  "counts": {
+    "new": 845,
+    "newVersion": 1242,
+    "removed": 15,
+    "returned": 1,
+    "statusChanged": 8
+  },
+  "loadedAt": "2026-12-02T16:32:12.473Z",
+  "page": "https://protocolprobe.com/mcp/changes#2026-12-02",
+  "dayPage": "https://protocolprobe.com/mcp/changes/2026-12-02",
+  "api": "https://protocolprobe.com/api/v1/changes?day=2026-12-02",
+  "new": [
+    "ai.0miss/receptionist",
+    "ai.adaptionlabs/adaption",
+    "ai.agentsmcp/agentsmcp",
+    "ai.alternately/alternately",
+    "ai.arihaan/people",
+    "ai.bobwork/sendra",
+    "ai.botpolis/botpolis",
+    "ai.carriersfy/carriersfy-si-factory-mcp",
+    "ai.com.ipe/ipe-data",
+    "ai.dessn/mcp",
+    "ai.discry/index",
+    "ai.doovalacky/doovalacky",
+    "ai.epicaeo/epicaeo",
+    "ai.fluidgrids/fluidgrids",
+    "ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown",
+    "ai.mnrv/minerva",
+    "ai.mssj/public",
+    "ai.neohive/neohive",
+    "ai.nimbase/nimbase",
+    "ai.nppu/mcp",
+    "ai.onetransform/one-transform",
+    "ai.sceneflux/sceneflux",
+    "ai.sim/sim",
+    "ai.taskwind/taskwind",
+    "ai.teammates/workforce",
+    "ai.tokenomat/account",
+    "ai.tokenomat/media",
+    "ai.tokenomat/second-opinion",
+    "ai.yaps/post-yaps",
+    "app.altmo/altmo",
+    "app.anyx/whatsapp-groups",
+    "app.askyi/ask-yi",
+    "app.authproxy/dashboard",
+    "app.botphone/bot-phone",
+    "app.botsai/botsai",
+    "app.builtbody/bltbdy",
+    "app.clozett/clozett",
+    "app.confita/confita",
+    "app.datatoll/app-store-reviews",
+    "app.datatoll/ats-job-boards",
+    "app.datatoll/google-ads-transparency",
+    "app.datatoll/shopify-storefront",
+    "app.datatoll/youtube-transcripts",
+    "app.duckybot/ducky-stock",
+    "app.featherstar/featherstar",
+    "app.fedsift/fedsift",
+    "app.homelo/homelo",
+    "app.jetzo/jetzo",
+    "app.matrixify/matrixify",
+    "app.moneyowed/moneyowed",
+    "app.olbi/olbi",
+    "app.shipops/shipops",
+    "app.sweetboard/sweetboard",
+    "app.tiered/salary-data",
+    "art.atteste/connector",
+    "bd.com.nextjobz/claude-mcp",
+    "boutique.cop/cop",
+    "ca.alphamanifold/canadian-filings",
+    "ca.batirarabais/prix-materiaux",
+    "ca.lotai/foncier",
+    "ca.ontariocertificationregistry/registry",
+    "ca.portageprep/citizenship",
+    "cat.kopi/kopicat",
+    "ch.apartment24/zimmer",
+    "cloud.always-on/memory",
+    "cloud.helfinity/mcp",
+    "cloud.team2fa/team2fa",
+    "cloud.tripmaster/tripmaster",
+    "co.baliestate/bali-estate",
+    "co.balievents/bali-events",
+    "co.bullestate/bull-estate",
+    "co.com.compraloco/store",
+    "co.golivesoftware/golivesoftware",
+    "co.shoplist/shoplist",
+    "co.tryclapper/clapper",
+    "co.valiron/pass",
+    "co.watchfaces/watchfaces",
+    "com.234native/mcp",
+    "com.67aios/mycodi",
+    "com.aapwire/research",
+    "com.abrachat.ai/abrachat",
+    "com.abstractapi/mcp",
+    "com.adcamera/adcamera",
+    "com.adplus/adplus",
+    "com.agentshopper/agent-shopper",
+    "com.aiskillpod/aiskillpod",
+    "com.aisourceoftruth/rooms",
+    "com.aivideowatch/pricing-mcp",
+    "com.aivocorp/assist",
+    "com.alfaview/alfaview-for-mcp",
+    "com.aliyapromotions/promotions",
+    "com.allaiforms/allai-api",
+    "com.allfami/allfami",
+    "com.allsweb/mcp",
+    "com.alpinkarte/gpx-maps",
+    "com.amarkos/mcp",
+    "com.apiclay/apiclay",
+    "com.apudeal/apudeal",
+    "com.arquivix.notas/nfse",
+    "com.aserp/aserp",
+    "com.askcrawl/mcp",
+    "com.athenssearch/athens-search",
+    "com.atomlesslabs/apis",
+    "com.atzuno/safe-data-cleaner",
+    "com.ayskilllab/tools",
+    "com.b4battle.feed/bidfeed",
+    "com.beanbox/mcp",
+    "com.bettingdataapi/odds",
+    "com.bhookflix/endless-table",
+    "com.bizabee/landing-page-builder",
+    "com.bjornlaku/profile",
+    "com.bonusroam/offer-finder",
+    "com.botnudge/mcp",
+    "com.bragwire/bragwire",
+    "com.buildsavr/building-material-prices",
+    "com.bulletproofhandyman/handyman-tools",
+    "com.bulletproofhandyman/member",
+    "com.caelario/caelario",
+    "com.cahootsapp/cahoots",
+    "com.caratsnap/appraisals",
+    "com.cazimedia.agentnative/court-cases-citations-judges-dockets-data",
+    "com.cazimedia.agentnative/product-recalls-nhtsa-cpsc-fda-data",
+    "com.cazimedia.agentnative/sanctions-lists-ofac-uk-eu-screening-data",
+    "com.cazimedia.agentnative/sec-filings-insider-trades-8k-cftc-treasury-data",
+    "com.chatcoat/chatcoat",
+    "com.checknewbrands/mcp",
+    "com.chekzy/mcp",
+    "com.chessmovecalc/chessmovecalc",
+    "com.china-snapshot/china-snapshot",
+    "com.clockcrest/time-tools",
+    "com.columbiabmw.ai/dealership-inventory",
+    "com.columbiamercedesbenz.ai/dealership-inventory",
+    "com.contentum/contentum",
+    "com.convivialconcierge/convivial-concierge",
+    "com.corewrk/assessments",
+    "com.corkcli/docs",
+    "com.coverhk/coverhk",
+    "com.datamainstay.products/product-discovery",
+    "com.dataprius/mcp",
+    "com.datiacode/datiacode",
+    "com.davapprove/residential-permit-screening",
+    "com.dclguide/mcp",
+    "com.deepplaneclinic/guides",
+    "com.devguides/devguides",
+    "com.dialadev/dialadev",
+    "com.dispenseflow/store-builder",
+    "com.dollarliquidity/dollar-liquidity",
+    "com.editsquare/mcp",
+    "com.eurocarindex/prices",
+    "com.euroscrape/company-leads",
+    "com.euroscrape/new-companies",
+    "com.euroscrape/property-data",
+    "com.euroscrape/public-tenders",
+    "com.euroscrape/second-hand-marketplaces",
+    "com.euroscrape/travel-prices",
+    "com.factaboard/factaboard",
+    "com.fantasticforms/forms",
+    "com.fidelon/shield",
+    "com.fidenubi/cloud-mac",
+    "com.fiscalvivienda/appealdesk-property-tax-mcp",
+    "com.fiscalvivienda/spain-car-import-boe-mcp",
+    "com.fiscalvivienda/spain-real-estate-tax-mcp",
+    "com.fixtureodds/mcp",
+    "com.form-timer/formtimer",
+    "com.formamcp/company-signals",
+    "com.formation-anglais-cpf/cpf-anglais-mcp",
+    "com.fraintic/fraintic",
+    "com.friendsintherow/companion-planting",
+    "com.fulfillbot/sourcing-fulfillment",
+    "com.fundingdata/mcp",
+    "com.gauvendi/stays",
+    "com.getblackpepper/blackpepper",
+    "com.getdeltascout/deltascout",
+    "com.givearoo/givearoo",
+    "com.gogochimp/rubric",
+    "com.gopitcrew/pitcrew",
+    "com.govdata-api/open-data",
+    "com.greenearthhousecleaning/info",
+    "com.grocerystats/grocery-prices",
+    "com.ground-alpha/groundalpha",
+    "com.gujo-ai/kds",
+    "com.handandwall/mahjong",
+    "com.handlehaul/social-data",
+    "com.happyfamilydinners/happy-family-dinners",
+    "com.hellobill/switching",
+    "com.hkipoai.www/hk-ipo-mcp",
+    "com.homeparadiso/listings",
+    "com.humanblended/humanblend",
+    "com.ilolink/mcp",
+    "com.inventoryflow/inventoryflow",
+    "com.kcalsnap/kcalsnap",
+    "com.kituno/kituno",
+    "com.kizaimusic/catalog",
+    "com.kurationai/kuration",
+    "com.kvicket/kvicket",
+    "com.landedinspain/landed-in-spain",
+    "com.launchfastlegacyx/mcp",
+    "com.leanraceplan/lean-race-plan",
+    "com.lebonintervenant/le-bon-intervenant",
+    "com.letmd/letmd",
+    "com.lextandem/lextandem",
+    "com.littlebigbrain/lbb",
+    "com.localcutguide/local-cut-guide",
+    "com.logtend/logtend",
+    "com.lokutor/lokutor",
+    "com.loopandchain/crochet",
+    "com.loyaldigicard/loyal-digicard",
+    "com.luxatolls/resorts",
+    "com.mailshake/mailshake",
+    "com.makemeshes/makemeshes",
+    "com.mambabuilt/mcp-foundit-jobs-search",
+    "com.mambabuilt/mcp-internshala-jobs-internships",
+    "com.mambabuilt/mcp-kleinanzeigen-listings",
+    "com.mambabuilt/mcp-npm-pypi-package-adoption",
+    "com.mambabuilt/mcp-stepstone-jobs",
+    "com.manideepgouraram/reliable-gate",
+    "com.marathontrip/races",
+    "com.mcpcomms/chain",
+    "com.mepanui/taxi",
+    "com.meridiancool/site",
+    "com.mirai-insights/sa-public-data",
+    "com.miralente/teleprompter",
+    "com.moses-ai/voice",
+    "com.movekit/exercise-catalog",
+    "com.mycrmsim/mcp",
+    "com.mypeptidestory/reference",
+    "com.nolandsoftwarellc.capsules/store",
+    "com.northlinemath/bonus-ev",
+    "com.nxtlsim/esim",
+    "com.nycpropertymarket/mcp",
+    "com.oldseadogs/fetchkit",
+    "com.onionloop/onionloop",
+    "com.onixfy/crm",
+    "com.orbytlink/orbytlink",
+    "com.oricalo/oricalo",
+    "com.oshcut/mcp",
+    "com.osintblogs/mcp",
+    "com.outinaz/out-in-az",
+    "com.patefona/mcp",
+    "com.pingjury/uptime-monitoring",
+    "com.pipelinica/pipelinica",
+    "com.plainkitbin/company-and-contract-registers",
+    "com.plainkitbin/dev-packages-and-earth-data",
+    "com.plainkitbin/jobs-seo-and-web-tools",
+    "com.plainkitbin/pharma-and-research-data",
+    "com.plainkitbin/public-data-actors",
+    "com.plogins/catalogue",
+    "com.priceofelectricity/electricity-prices",
+    "com.profitableagentstack/gtm-tools",
+    "com.publedia/mcp",
+    "com.pythonanywhere.novaforgeapi/novaforge-tools",
+    "com.qualibooth.mcp/accessibility",
+    "com.qualibooth.mcp/free-scanner",
+    "com.rangeyard/rangeyard",
+    "com.rankedsoft/rankedsoft",
+    "com.recallic/recallic",
+    "com.rustydrewingchevroletbuickgmc.ai/dealership-inventory",
+    "com.rustydrewingtoyota.ai/dealership-inventory",
+    "com.ruthvenmedical/clinic-information",
+    "com.rwamaps/registry",
+    "com.scallywagai/scallywag",
+    "com.schengenzen/schengen-90-180",
+    "com.serpkeep/serpkeep",
+    "com.shipeditapp/shipedit",
+    "com.shippibility/directory",
+    "com.shotrig/cinema-ir",
+    "com.sidekickforge/lore",
+    "com.sitetrail/newspass-pr",
+    "com.slipfresh/grocery-tools",
+    "com.smartoppio/creator-tools",
+    "com.solderwright/solderwright",
+    "com.spacesos/spaces",
+    "com.sporeline/sporeline",
+    "com.standingformarriage/teaching-library",
+    "com.startjamming.www/grass",
+    "com.stayfritz/agent-commerce",
+    "com.stencilsheet/stencilsheet",
+    "com.tagmanifest/gtm-audit",
+    "com.tarotbirthcardcalculator/tarot-birth-card-calculator",
+    "com.tasktohuman/mcp",
+    "com.tasteray/business-mcp",
+    "com.teamengine/ai-connector",
+    "com.terlihat/terlihat-com",
+    "com.testertribe/testertribe",
+    "com.theammoacademy.www/the-ammo-academy",
+    "com.thegreycolumn/mcp",
+    "com.theklipsy/klipsy",
+    "com.thereservewatch/reservewatch",
+    "com.tidy/mcp",
+    "com.tidybutton/ai-readiness",
+    "com.tidybutton/crawl-guard",
+    "com.tidybutton/cwv-watch",
+    "com.tidybutton/energy-watch",
+    "com.tidybutton/index-ping",
+    "com.tidybutton/oa-finder",
+    "com.tidybutton/perf-budget",
+    "com.tidybutton/recipe-nutrition",
+    "com.tidybutton/scholar-watch",
+    "com.tix4/vegas-tonight-deals",
+    "com.tokenbookclub/club",
+    "com.tradeflags/trade-flags-mcp",
+    "com.truthsignal/truthsignal",
+    "com.turleo/tours",
+    "com.umbralmarket/wow-forever-prices",
+    "com.undtec/namedstorm",
+    "com.unemplacement/annonces",
+    "com.unitedpetclub/mcp",
+    "com.ursakai/ursakai",
+    "com.usebuzzer/buzzer",
+    "com.usemanner/manner",
+    "com.usereelcut/reelcut",
+    "com.valor-co.adadocs/ada",
+    "com.vasaandvivi/songs",
+    "com.viewfinch/youtube",
+    "com.waitoutside/waitoutside",
+    "com.waresport/waresport",
+    "com.waypostdata/business-leads-by-technology",
+    "com.waypostdata/businesses-without-websites",
+    "com.waypostdata/tech-stack-lookup",
+    "com.webinarclose/webinarclose",
+    "com.weightship/rulebench",
+    "com.whichsitesuse/whichsitesuse",
+    "com.whoismydentist/dental-ownership",
+    "com.zardix/prices",
+    "com.zempost/zempost",
+    "com.zumbay/jenkins-kia-of-ocala",
+    "cz.dovolenanorsko/zajezdy",
+    "cz.mpo-distribuce/brunox",
+    "cz.mpo-distribuce/bruns",
+    "cz.mpo-distribuce/catalog",
+    "cz.mpo-distribuce/faren",
+    "cz.mpo-distribuce/fartools",
+    "cz.mpo-distribuce/form-tech",
+    "cz.mpo-distribuce/j-b-weld",
+    "cz.mpo-distribuce/peugeot",
+    "cz.mpo-distribuce/shoulderdolly",
+    "cz.mpo-distribuce/ultragrime",
+    "cz.mpo-distribuce/wolfcraft",
+    "de.flowfin360/flowfin360",
+    "dev.appdeploy/cloud",
+    "dev.aymu/aymu",
+    "dev.bricktrack/mcp",
+    "dev.builtsecure/mcp",
+    "dev.danit/siteplumb",
+    "dev.darkcrawl/darkcrawl",
+    "dev.ebbr/mcp",
+    "dev.enclaus/mcp",
+    "dev.exende/mcp",
+    "dev.flovia/flovia",
+    "dev.keelwise/keelwise",
+    "dev.mailboxer/mailboxer",
+    "dev.pitchapi/mcp",
+    "dev.plask/plask",
+    "dev.portroom/portroom",
+    "dev.pullinsights/pull-insights",
+    "dev.rithub/rithub",
+    "dev.rnui/catalogue",
+    "dev.sharpskill/mcp",
+    "dev.stagecut/launch-film",
+    "dev.stea/stea",
+    "dev.taifoon.coord/event-log-proof-1232055",
+    "dev.taifoon.coord/transaction-proof-1232056",
+    "dev.traceapi/trace",
+    "dev.waltrack/mcp",
+    "dev.watchlog/mcp",
+    "dev.workers.venturesites.answerplume/citations",
+    "dev.zaltrack/mcp",
+    "dk.fyrvagt/status",
+    "do.ripple/mcp",
+    "es.comovaespana/como-va-espana",
+    "es.sillitasdecoche/editorial",
+    "eu.energypriceforecast/electricity-price-forecast",
+    "eu.mailcraft/mailcraft",
+    "fi.kotitila/kauppa",
+    "fi.saloniemenjuustola/kauppa",
+    "fr.ai-first/ai-first",
+    "fr.amacunia/legal-deadline-rules-mcs150-bodacc-insolvency",
+    "fr.cpilote/cpilote",
+    "fr.deallocker/deallocker",
+    "fr.verifsiren/verif-entreprise-fr",
+    "fyi.afterword/afterword",
+    "fyi.unsupervised/unsupervised",
+    "gallery.boringweb/boringweb",
+    "ge.kvitiko/kvitiko",
+    "gr.topognosia/topognosia",
+    "house.vivio/vivio",
+    "hu.hellokontroll/jogkereso",
+    "il.co.wizstore/prices",
+    "il.co.xtik/xtik",
+    "in.bhusetu/bhusetu",
+    "in.getdealo/dealo",
+    "ing.onbox/onbox",
+    "io.arcdemo/arcdemo",
+    "io.bitfetcher/mcp",
+    "io.bunzy/seo",
+    "io.buzzlytics/buzzlytics",
+    "io.github.52doho/smartlink-translation",
+    "io.github.721189/synapse-memory",
+    "io.github.AiChildHood/ai-childhood",
+    "io.github.AlejandroCasa/aegis-mcp",
+    "io.github.AlexisAMZ/spclips",
+    "io.github.AlterAIDev/github-mcp",
+    "io.github.AlterAIDev/gmail-mcp",
+    "io.github.AlterAIDev/google-calendar-mcp",
+    "io.github.AlterAIDev/google-drive-mcp",
+    "io.github.AlterAIDev/hubspot-mcp",
+    "io.github.AlterAIDev/jira-mcp",
+    "io.github.AlterAIDev/linear-mcp",
+    "io.github.AlterAIDev/linkedin-mcp",
+    "io.github.AlterAIDev/notion-mcp",
+    "io.github.AlterAIDev/slack-mcp",
+    "io.github.AlterAIDev/stripe-mcp",
+    "io.github.AlterAIDev/x-mcp",
+    "io.github.Aludel/antigravity-pdf-reader",
+    "io.github.Anandtripathiii/cloud-keepalive-mcp",
+    "io.github.Andrii2203/clearcaption-reddit-search",
+    "io.github.BlackBadHope/agent-killswitch",
+    "io.github.BlackBadHope/agent-token-forensics",
+    "io.github.CreafexLab/simplelisten",
+    "io.github.Custoden/mcp",
+    "io.github.Drax3041-tech/sec-formd-mcp",
+    "io.github.Drax3041-tech/solana-forensics-mcp",
+    "io.github.DreamLightLabs/cadular",
+    "io.github.DustMinerX/lite-computer",
+    "io.github.Edoouuard/insights-french-tech",
+    "io.github.ElAdagioDeJP/clean-context",
+    "io.github.EllaMaxine/actual-budget-mcp",
+    "io.github.FranklinFranklin/agentstack-mcp",
+    "io.github.G2on61/momo-mcp",
+    "io.github.Goldcote/gamepricefeed",
+    "io.github.Goldcote/pickthebus",
+    "io.github.Goldcote/pickthetrain",
+    "io.github.HGN-ind/paid-mcp",
+    "io.github.HamzaQai/intelliacore-afip",
+    "io.github.Havali55/borsa-zeka",
+    "io.github.Holojerm/drawthesystem",
+    "io.github.JJordPy/official-records-company",
+    "io.github.JJordPy/official-records-health",
+    "io.github.JJordPy/official-records-property",
+    "io.github.JJordPy/official-records-travel",
+    "io.github.JJordPy/official-records-vehicle",
+    "io.github.JohnnyTheTank/openscad-mcp-v2",
+    "io.github.Kompweb/oaio",
+    "io.github.Laarpi/laarpi",
+    "io.github.LordMoMA/crimewatch-mcp",
+    "io.github.LozitskyiAlex/inboxly",
+    "io.github.Mike3285/justeat-mcp",
+    "io.github.Negentro-ai/piyapi",
+    "io.github.Nero-Engine/plasterer-pack",
+    "io.github.NexusFox88/iso-topology",
+    "io.github.NotAisu/allyward",
+    "io.github.OrganeticSphere/yuce",
+    "io.github.Oxforce/china-tax-mcp",
+    "io.github.Pairwise-Technologies/pairwise-recruiting",
+    "io.github.Panda-Intelligence/anyremote",
+    "io.github.Programmer-govind/hookmetry",
+    "io.github.PrySky-Labs/agent-remote",
+    "io.github.R-Hruthvik/augeron",
+    "io.github.RafaGallardo7/mcp-sri-ecuador",
+    "io.github.Rel8ble/rel8ble-scrapers-mcp",
+    "io.github.Rinava/marksight",
+    "io.github.SimpleMuscle/simple-muscle",
+    "io.github.SimplePhotoGallery/simple-photo-gallery",
+    "io.github.SparklingBee05/sparklingbee",
+    "io.github.SwagerFeed/kvantis",
+    "io.github.TBTha-maker/recallcheck",
+    "io.github.TBTha-maker/tokenvouch",
+    "io.github.TBTha-maker/toolscout",
+    "io.github.TBTha-maker/toolvouch",
+    "io.github.The-825/copyworthy",
+    "io.github.The-825/counselordesk",
+    "io.github.ThomasXin50/skillscout",
+    "io.github.VincentPorquet777/neocore",
+    "io.github.Wayhub386/agent-readiness",
+    "io.github.YHQT-code/hanziva-checks-mcp",
+    "io.github.Yangyan0012/pixel-art-studio-mcp",
+    "io.github.a3152557994-ship-it/bid-docx-checker",
+    "io.github.a3152557994-ship-it/store-radar-mcp",
+    "io.github.abangdwie/calmlet-mcp",
+    "io.github.adamgraymon/proofmarket",
+    "io.github.agenticsettleio/agent-marketplace",
+    "io.github.alaev-dev/pg-doctor",
+    "io.github.alik472/indieapis",
+    "io.github.amneeksingh/prodlock",
+    "io.github.and-milo/milo",
+    "io.github.andreilungeanu/grok-delegate-mcp",
+    "io.github.androsmeda/incus-mcp",
+    "io.github.anh-chu/pagefork",
+    "io.github.apexhive-hq/burnguard",
+    "io.github.apexhive-hq/mcplock",
+    "io.github.apifymcpfactory-droid/company-profile-evidence-review",
+    "io.github.apifymcpfactory-droid/facebook-page-identity-review",
+    "io.github.apifymcpfactory-droid/linkedin-post-timeline-review",
+    "io.github.apifymcpfactory-droid/linkedin-post-topic-review",
+    "io.github.apifymcpfactory-droid/professional-people-evidence-search",
+    "io.github.apiserpent/apiserpent-mcp",
+    "io.github.appalize/appalize",
+    "io.github.atilaahmettaner/tradingmcp",
+    "io.github.barney-wp/metricvero",
+    "io.github.bbrainfuckk/qorx",
+    "io.github.bitvault-developers/link-lens",
+    "io.github.bjornification/cashbook-finance",
+    "io.github.bmacbuilds/ownbox-business-agent",
+    "io.github.boh5/meltdots-mcp",
+    "io.github.boh5/seatvp-mcp",
+    "io.github.brava-finance/brava",
+    "io.github.brightsidestreams/brightside-streams",
+    "io.github.buibuibui9527/b2b-x402-mcp-gateway",
+    "io.github.bvenu17/artiwright",
+    "io.github.bystrex/bystrex",
+    "io.github.c-office/1job",
+    "io.github.cadenzova/cadenzova",
+    "io.github.cakraegg/verdict-mcp",
+    "io.github.caliberfoundry/apple-app-store-aso-reviews-mcp",
+    "io.github.caliberfoundry/b2b-website-contact-enricher-mcp",
+    "io.github.caliberfoundry/remote-jobs-aggregator-mcp",
+    "io.github.caliberfoundry/shopify-woocommerce-store-intel-mcp",
+    "io.github.caliberfoundry/substack-newsletter-posts-intel-mcp",
+    "io.github.caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+    "io.github.calnugget/abstaincheck",
+    "io.github.calypso-so/whatsapp-agent-mcp-server",
+    "io.github.caspershes/plc-lint",
+    "io.github.ccliffy444/the-cap-gap",
+    "io.github.chabulab/web-devops-mcp-utilities",
+    "io.github.chrischall/boardgamearena-mcp",
+    "io.github.christurtleday-hue/agent-door-check",
+    "io.github.christurtleday-hue/author-death-year-lookup",
+    "io.github.christurtleday-hue/data-gap-auditor",
+    "io.github.christurtleday-hue/http-receipt",
+    "io.github.christurtleday-hue/public-domain-day",
+    "io.github.connext-solutions/flowctl",
+    "io.github.corabase/corabase",
+    "io.github.corsair96/fr-company-enrichment",
+    "io.github.costas1379/mcp-plan-runner",
+    "io.github.criptogus/super-agent-skill",
+    "io.github.cryptocollider/agent1",
+    "io.github.cyanheads/australia-parliament-mcp-server",
+    "io.github.cyanheads/austria-parliament-mcp-server",
+    "io.github.cyanheads/brazil-parliament-mcp-server",
+    "io.github.cyanheads/clingen-mcp-server",
+    "io.github.cyanheads/denmark-legislation-mcp-server",
+    "io.github.cyanheads/finland-law-mcp-server",
+    "io.github.cyanheads/france-parliament-mcp-server",
+    "io.github.cyanheads/genealogy-mcp-server",
+    "io.github.cyanheads/germany-parliament-mcp-server",
+    "io.github.cyanheads/italy-legislation-mcp-server",
+    "io.github.cyanheads/italy-parliament-mcp-server",
+    "io.github.cyanheads/norway-legislation-mcp-server",
+    "io.github.dan-beranek/dio-odi-mcp",
+    "io.github.davimaciel1/appdeploy",
+    "io.github.dayzero-eng/dayzero-accounting",
+    "io.github.denizcakiroglu322/evds-mcp-server",
+    "io.github.devag7/indian-option-mcp",
+    "io.github.dnncha/turbo-picard",
+    "io.github.econumo/econumo",
+    "io.github.enkhbold470/bci-mcp",
+    "io.github.eqdoc/stock-market-mcp",
+    "io.github.ericx0/tkcaption-mcp",
+    "io.github.estebansuero/mercadillo",
+    "io.github.ezchx/indieml-ves",
+    "io.github.f0rr0/hinge-mcp",
+    "io.github.falahi1/mylatex",
+    "io.github.fanqiao-net/ai-ip-check",
+    "io.github.fanqiao-net/fanqiao-public",
+    "io.github.flarepanel-dev/flarepanel",
+    "io.github.forever-healthy/health-plus-mcp",
+    "io.github.gavinz0228/botposted",
+    "io.github.gergototh1/hellokontroll-jogkereso",
+    "io.github.getlarkwright/computer-vitals",
+    "io.github.getlarkwright/printer-doctor",
+    "io.github.getsubmi/submi",
+    "io.github.h0lang/h0-mcp",
+    "io.github.harryjaxx/onrecord",
+    "io.github.huntcuttin/blippd",
+    "io.github.ijgc1020/ultrathink-api-gateway",
+    "io.github.infocubatv/fieldform-sports",
+    "io.github.infocubatv/handlevo-cotizaciones",
+    "io.github.itssaeedyari/mcp-server-asvs-security-assistant",
+    "io.github.itssaeedyari/mcp-server-pci-dss-compliance-assistant",
+    "io.github.jacklaw1410/opencode-peer-mcp",
+    "io.github.jamiehayle/hayleai-video-transcripts",
+    "io.github.jishnucz/trueglyph",
+    "io.github.johnfoster1012-pixel/supplement-intelligence",
+    "io.github.jp903/open-market-scout",
+    "io.github.jul6art/devtools",
+    "io.github.justoneapi/justoneapi",
+    "io.github.jyatesbrown/travel-advisory",
+    "io.github.klove-app/saga-mcp",
+    "io.github.koscak-labs/instinct",
+    "io.github.kyletran77/takehound-broll-shot-list",
+    "io.github.lastmanupinc-hub/print-my-design",
+    "io.github.levontumanyan/stealth-browser-mcp",
+    "io.github.leyscore/kalka",
+    "io.github.lingxiao10/doubao-image-mcp",
+    "io.github.lingxiao10/parley",
+    "io.github.liuyewang/hotlens-mcp",
+    "io.github.lor4irdrop/verdict-mcp",
+    "io.github.lostsh/rawroom",
+    "io.github.lucas-rus/seamlock",
+    "io.github.mind-flow-tech/serena-mcp",
+    "io.github.mohammadjamilu/chatmakky",
+    "io.github.mohdibrahimaiml/epi-recorder-mcp",
+    "io.github.monmetierfaceia/palabre",
+    "io.github.mqfarooqi1/preflight-review",
+    "io.github.mrpkk/airealty",
+    "io.github.myroster-ai/roster",
+    "io.github.naveen6768/shotnode-studio",
+    "io.github.nemata-xyz/eu-compliance",
+    "io.github.nodemaven/stealthmaven",
+    "io.github.noisefilmprod-design/noise-film-mcp",
+    "io.github.nonimoai/nonimo-mcp",
+    "io.github.nrvmodi/genieseo",
+    "io.github.ondersamet97/tore",
+    "io.github.ondinc/pangea-mcp",
+    "io.github.opamiai/opami-protect-mcp",
+    "io.github.opusnewbee-pixel/flowapi",
+    "io.github.orchestor-inc/orchestor-mcp",
+    "io.github.orthus-studio/anteroom-mcp",
+    "io.github.orthus-studio/hometoolkit-mcp",
+    "io.github.otterolie/shipcard",
+    "io.github.pagecraftAPI/uk-sanctions-check",
+    "io.github.pietrastudio/mentiondock",
+    "io.github.piggy20060821/lemmafield",
+    "io.github.pilldrops-oss/pilldrops",
+    "io.github.postware-ai/postware",
+    "io.github.raydeoliveira/qecguard",
+    "io.github.reginaldcodes/postware",
+    "io.github.requiredtruth/igneos-systems",
+    "io.github.riedwaan-7/qala-jobs",
+    "io.github.roboticforce/sugar-memory",
+    "io.github.roboticforce/sugar-tasks",
+    "io.github.russkiih/postfree",
+    "io.github.russol07/makebox-pinterest",
+    "io.github.ryus1234/sampleimg",
+    "io.github.safelatch-dev/safelatch",
+    "io.github.sagarmodha9-dotcom/entra-mcp",
+    "io.github.shashikanth-a/yomorai",
+    "io.github.shellshelltorres-pixel/x402-preflight-api",
+    "io.github.simple-post/simplepost",
+    "io.github.sinhsac/android-camera-mcp",
+    "io.github.skirberg/psst",
+    "io.github.someshsingh22/openexperiments",
+    "io.github.statelyai/stately",
+    "io.github.supercanary-ai/supercanary",
+    "io.github.synclane-dev/synclane",
+    "io.github.tablex-org/tablex-mcp",
+    "io.github.tahoebio/tara",
+    "io.github.tanbopiao/iee-engine",
+    "io.github.tanbopiao/zongyuan-chronicle",
+    "io.github.tanbopiao/zongyuangen",
+    "io.github.tcuenca1/utmach-mcp",
+    "io.github.tdries/microsoft-copilot-studio-metadata-mcp",
+    "io.github.telerik/kendo-vue-mcp",
+    "io.github.the-tergestin/trieste-datum",
+    "io.github.thecapgap/the-cap-gap",
+    "io.github.theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp",
+    "io.github.theluckystrike/clinicaltrials-gov-biotech-studies-mcp",
+    "io.github.theluckystrike/fda-drug-device-recalls-openfda-mcp",
+    "io.github.theluckystrike/federal-register-regulations-mcp",
+    "io.github.theluckystrike/gleif-lei-corporate-entities-mcp",
+    "io.github.theluckystrike/openalex-scientific-research-mcp",
+    "io.github.theluckystrike/osv-supply-chain-vulnerabilities-mcp",
+    "io.github.theluckystrike/world-bank-macro-indicators-mcp",
+    "io.github.thengineer/structural-mcp-csi",
+    "io.github.tianrich/stegno",
+    "io.github.tomphere/shopify-app-intel-mcp",
+    "io.github.traceroot-ai/traceroot-docs",
+    "io.github.tradebird-ai/tradebird-mcp",
+    "io.github.upsetdev/pyo",
+    "io.github.vaibhav11123/academic-studio",
+    "io.github.vaibhavreddys/android-agent",
+    "io.github.vei66rus/toolsgambling-mcp",
+    "io.github.vinigomes/structcraft",
+    "io.github.vykio/webread",
+    "io.github.worklist-pro/worklist",
+    "io.github.xiaokillua/chrome-mcp-bridge",
+    "io.github.xmap-ai/xmap",
+    "io.github.ynnickw/adport",
+    "io.github.zaro/pdf-metadata-editor",
+    "io.github.zfir-dev/atto-mcp",
+    "io.github.zlujhohol-create/tat-risk",
+    "io.github.zyc945/snipchat",
+    "io.invideo.mcp/mcp",
+    "io.kexlo/public",
+    "io.kryptr/kryptr-mcp",
+    "io.litetile/mcp",
+    "io.parksby/parksby",
+    "io.playmcp/playmcp",
+    "io.sslip.179-67-192-31.taskharbor/taskharbor",
+    "io.tradefacts/tariff-data",
+    "io.usefulapi/basin",
+    "io.usefulapi/billingo",
+    "io.usefulapi/cafe24",
+    "io.usefulapi/callhub",
+    "io.usefulapi/callrail",
+    "io.usefulapi/chili-piper",
+    "io.usefulapi/clockodo",
+    "io.usefulapi/cmap",
+    "io.usefulapi/combo-rota",
+    "io.usefulapi/creatomate",
+    "io.usefulapi/daktela",
+    "io.usefulapi/deployhq",
+    "io.usefulapi/dialpad",
+    "io.usefulapi/dispatchtrack",
+    "io.usefulapi/domotz",
+    "io.usefulapi/ecomail",
+    "io.usefulapi/fergus",
+    "io.usefulapi/float",
+    "io.usefulapi/freelo",
+    "io.usefulapi/fynk",
+    "io.usefulapi/givebutter",
+    "io.usefulapi/glockapps",
+    "io.usefulapi/gupshup",
+    "io.usefulapi/holded",
+    "io.usefulapi/hotmart",
+    "io.usefulapi/icypeas",
+    "io.usefulapi/jitbit-helpdesk",
+    "io.usefulapi/jobtread",
+    "io.usefulapi/jumpseller",
+    "io.usefulapi/klicktipp",
+    "io.usefulapi/kylas",
+    "io.usefulapi/locize",
+    "io.usefulapi/matomo",
+    "io.usefulapi/memberstack",
+    "io.usefulapi/microlink",
+    "io.usefulapi/mouseflow",
+    "io.usefulapi/nuclino",
+    "io.usefulapi/offorte",
+    "io.usefulapi/ohdear",
+    "io.usefulapi/omie",
+    "io.usefulapi/openprovider",
+    "io.usefulapi/papaya-pos",
+    "io.usefulapi/payhawk",
+    "io.usefulapi/planyo",
+    "io.usefulapi/pricelabs",
+    "io.usefulapi/privy",
+    "io.usefulapi/process-street",
+    "io.usefulapi/prospeo",
+    "io.usefulapi/pushengage",
+    "io.usefulapi/quire",
+    "io.usefulapi/resemble-ai",
+    "io.usefulapi/rootly",
+    "io.usefulapi/salesmate",
+    "io.usefulapi/scrapingbee",
+    "io.usefulapi/sellfy",
+    "io.usefulapi/senja",
+    "io.usefulapi/seobility",
+    "io.usefulapi/serphouse",
+    "io.usefulapi/seven-io",
+    "io.usefulapi/ship24",
+    "io.usefulapi/shippo",
+    "io.usefulapi/signnow",
+    "io.usefulapi/slite",
+    "io.usefulapi/surfer-seo",
+    "io.usefulapi/systeme-io",
+    "io.usefulapi/tolgee",
+    "io.usefulapi/tripleseat",
+    "io.usefulapi/upflow",
+    "io.usefulapi/uptime-com",
+    "io.usefulapi/whop",
+    "io.usefulapi/wialon",
+    "io.usefulapi/workflowmax",
+    "io.vibeshipped/vibeshipped",
+    "io.vincs/decisis",
+    "io.vincs/vinc",
+    "kr.ai.suneng/public",
+    "lat.calculatodo/calculatodo",
+    "lc.context/context",
+    "llc.moonx.sigchain/sigseek",
+    "med.jacks/studio",
+    "mobile.getagent/agentmob",
+    "net.adcopilot/adcopilot",
+    "net.andrii/noc",
+    "net.cyrustech.social/cyrus-social",
+    "net.tradeeasyai/tradeeasy",
+    "new.timer/timer",
+    "news.doublecheck/double-check",
+    "nl.plekio/plekio",
+    "no.oppfang/data",
+    "now.appt/global-entry",
+    "now.freedrama/catalogue",
+    "now.here.vivid-saddle-hv47/receipt-check",
+    "one.o2c.citeready/citeready",
+    "online.coletiva/coletiva",
+    "online.gimwachan/hesokuri",
+    "online.mastros/mastros",
+    "org.apjraise/research",
+    "org.kcbsolutions/crypto-cost-basis",
+    "org.montenegrofacts/montenegro-facts",
+    "org.seasr/quote-checker",
+    "pl.lbdigitalworks/desktraverse",
+    "pl.oponafelga/catalog",
+    "pro.agentinbox/agentinboxpro",
+    "pro.megahard/megahard",
+    "pt.fazfaz/fazfaz",
+    "ro.fons/mcp",
+    "ro.lowroll/catalog",
+    "ro.protimeniu/protein-guide",
+    "ru.airlok/airlok",
+    "ru.app-baza.crm/mcp",
+    "ru.app-baza.pro/mcp",
+    "ru.app-baza/catalog",
+    "ru.ironlog/fitness-tools",
+    "ru.ophthalmology/portal",
+    "run.tensorgrid/mcp",
+    "se.vardbetyg/vardbetyg",
+    "sh.atome/atome",
+    "sh.okidoki/analytics",
+    "shop.aktobis/product-info",
+    "shop.my-bite/grocery",
+    "shop.shadowos/shadowos-market",
+    "site.chatgpt.kyonah.tradecheck-agent-orders/tradecheck",
+    "site.filerewind/converter",
+    "site.rightseek/travel",
+    "social.gaio/mcp",
+    "software.jointeffort.kit/kit",
+    "studio.cartographer/cartographer",
+    "style.stash/stash",
+    "tech.epko/epko",
+    "tech.mcpendpoint/intelligence-suite",
+    "tech.zahyo/fs",
+    "technology.inhouse/inhouse-technology",
+    "technology.watchtower/connect",
+    "technology.watchtower/research",
+    "tirol.diezillertalerin/availability",
+    "to.picked/picked",
+    "today.bookabillboard/billboard",
+    "tr.sigastra/horoskop",
+    "ua.com.finzvitnist/companies",
+    "ua.com.pereplata/pereplata",
+    "uk.co.city-scope.www/planning-search",
+    "uk.co.sparkwellservices.optimus/credit-control",
+    "uk.co.spswe/enrichstack",
+    "uk.moonon/mcp",
+    "vn.eno/ads",
+    "vn.softwarehub.render/renderhub",
+    "work.overto/overto",
+    "xyz.quantumatlas/audio-studio",
+    "xyz.quantumatlas/music-hub",
+    "xyz.quantumatlas/personal-agent-hub",
+    "xyz.quantumatlas/rules-hub",
+    "xyz.quantumatlas/smart-glass-studio",
+    "xyz.quantumatlas/verified-news-hub",
+    "xyz.recastai/recast",
+    "za.co.goseamless/seamless-shopper"
+  ],
+  "newVersion": [
+    {
+      "name": "aero.avioverse/library",
+      "from": "1.0.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "ai.2kw/mcp-server",
+      "from": "8.0.3",
+      "to": "8.5.3"
+    },
+    {
+      "name": "ai.agentplaybooks/agentplaybooks",
+      "from": "0.10.1",
+      "to": "0.11.0"
+    },
+    {
+      "name": "ai.akinly/builders",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "ai.akinly/builders-post",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "ai.allgasnobrakes/agnb",
+      "from": "2.30.1",
+      "to": "2.32.0"
+    },
+    {
+      "name": "ai.anyforge/anyforge",
+      "from": "3.28.0",
+      "to": "3.29.1"
+    },
+    {
+      "name": "ai.awen/awen",
+      "from": "1.2.0",
+      "to": "1.3.1"
+    },
+    {
+      "name": "ai.azwell.apps.cytric/cytrix",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "ai.bluenexus/universal-mcp",
+      "from": "2.5.1",
+      "to": "2.6.0"
+    },
+    {
+      "name": "ai.bowmark/bowmark",
+      "from": "8.238.0",
+      "to": "8.240.0"
+    },
+    {
+      "name": "ai.carbackground/carbackground",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "ai.catalystdesk/mcp-server",
+      "from": "1.4.1",
+      "to": "1.5.0"
+    },
+    {
+      "name": "ai.commercializer/commercializer",
+      "from": "1.3.2",
+      "to": "2.0.0"
+    },
+    {
+      "name": "ai.denegra.taskthread/taskthread",
+      "from": "1.0.4",
+      "to": "1.1.0"
+    },
+    {
+      "name": "ai.docnexus.mcp/nexusiq",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "ai.elicitly/elicitly",
+      "from": "0.8.8",
+      "to": "0.8.10"
+    },
+    {
+      "name": "ai.eljo.www/career-intelligence",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "ai.elvex/elvex",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "ai.foreverlearning/conversations",
+      "from": "0.1.16",
+      "to": "0.1.17"
+    },
+    {
+      "name": "ai.foreverlearning/learn",
+      "from": "0.1.16",
+      "to": "0.1.17"
+    },
+    {
+      "name": "ai.foura/mcp",
+      "from": "0.12.0",
+      "to": "0.12.1"
+    },
+    {
+      "name": "ai.glassflow/tares",
+      "from": "2.0.1",
+      "to": "2.1.0"
+    },
+    {
+      "name": "ai.greatarrow/great-arrow",
+      "from": "1.1.2",
+      "to": "1.1.3"
+    },
+    {
+      "name": "ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/astrologia-horoscopo-carta-natal-sinastria-oraculo-efemerides-constelaciones-familiares-tarot-bazi-maya-ching-cabala-diseno-humano-arquetipos-espiritual-alma-destino-ancestors",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.homouniversalis/astrology-swiss-ephemeris-natal-chart-synastry-horoscope-zodiac-draconic-astronomy-cosmos-cosmic-soul-spiritual-esoteric-destiny-numerology-meditation",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.homouniversalis/bazi-ba-zi-tarot-vedic-jyotish-nakshatra-mayan-iching-i-ching-human-design-humandesign-kabbalah-alchemy-karmic-compatibility-family-constellation",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/diamond-verifier",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/four-pillars-tzolkin-dreamspell-hexagram-gene-keys-genekeys-sephiroth-tree-of-life-gematria-arcana-chakras-kundalini-ayurveda-elements-relationship-matchmaking-couple-lineage",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/planetary-planets-lunar-solar-ascendant-transits-retrograde-chiron-lilith-nodes-houses-divination-mystic-karma-dharma-fate-consciousness-awakening-archetypes-jungian",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit",
+      "from": "1.13.0",
+      "to": "1.14.0"
+    },
+    {
+      "name": "ai.homouniversalis/viveka-oracle",
+      "from": "1.5.2",
+      "to": "1.5.3"
+    },
+    {
+      "name": "ai.januaport/gateway",
+      "from": "0.109.0",
+      "to": "0.110.0"
+    },
+    {
+      "name": "ai.keepstate/ks",
+      "from": "0.1.52",
+      "to": "0.1.54"
+    },
+    {
+      "name": "ai.lianex/lianex",
+      "from": "1.0.1",
+      "to": "1.0.4"
+    },
+    {
+      "name": "ai.liquidinference/liquid",
+      "from": "4.20.0",
+      "to": "4.21.0"
+    },
+    {
+      "name": "ai.monthlet/monthlet",
+      "from": "1.2.1",
+      "to": "1.4.0"
+    },
+    {
+      "name": "ai.mroffice/office",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "ai.nauro/nauro",
+      "from": "1.23.2",
+      "to": "1.23.3"
+    },
+    {
+      "name": "ai.ndaa/mcp",
+      "from": "0.1.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "ai.needwing/needwing",
+      "from": "2.7.2",
+      "to": "2.7.3"
+    },
+    {
+      "name": "ai.payments.mor/payments-ai-mcp",
+      "from": "2.7.1",
+      "to": "2.7.2"
+    },
+    {
+      "name": "ai.perfloop/perfloop",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "ai.plori/plori",
+      "from": "0.27.6",
+      "to": "0.27.8"
+    },
+    {
+      "name": "ai.provian/mcp",
+      "from": "1.5.0",
+      "to": "1.7.0"
+    },
+    {
+      "name": "ai.qompass/meister",
+      "from": "0.6.1",
+      "to": "0.7.0"
+    },
+    {
+      "name": "ai.qonvert/qonvert",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "ai.ripae/join",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "ai.ripae/room",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "ai.robosystems/xbrlkit",
+      "from": "0.26.4",
+      "to": "0.27.0"
+    },
+    {
+      "name": "ai.rystic/rystic",
+      "from": "0.0.121",
+      "to": "0.0.129"
+    },
+    {
+      "name": "ai.saveslot/saveslot",
+      "from": "0.2.0-rc.2",
+      "to": "0.2.1"
+    },
+    {
+      "name": "ai.sendinel/mcp-server",
+      "from": "1.0.405",
+      "to": "1.0.416"
+    },
+    {
+      "name": "ai.shuut/shuut",
+      "from": "1.1.28",
+      "to": "1.1.41"
+    },
+    {
+      "name": "ai.signal8/mcp",
+      "from": "0.20.0",
+      "to": "0.24.0"
+    },
+    {
+      "name": "ai.slyd.rent/python-sandbox",
+      "from": "1.28.2",
+      "to": "1.28.3"
+    },
+    {
+      "name": "ai.smblistings/smblistings",
+      "from": "0.4.0",
+      "to": "0.4.3"
+    },
+    {
+      "name": "ai.spaceresearch/space-ai",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "ai.stimhaus/emma-for-agents",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "ai.talmbout.leviathan/community",
+      "from": "1.0.5",
+      "to": "1.1.0"
+    },
+    {
+      "name": "ai.toolsenabled/tesi-agent",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "ai.toolsenabled/tesi-agent-api",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "ai.tryfade.www/fade",
+      "from": "1.0.1",
+      "to": "1.0.10"
+    },
+    {
+      "name": "ai.useaccord/accord",
+      "from": "0.12.0",
+      "to": "0.12.2"
+    },
+    {
+      "name": "ai.whyiq.www/whyiq",
+      "from": "1.3.1",
+      "to": "1.3.2"
+    },
+    {
+      "name": "ai.winsly/winsly",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "app.allagents/directory",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "app.amendment/amendment",
+      "from": "1.1.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "app.apick/all",
+      "from": "5.14.5",
+      "to": "5.18.0"
+    },
+    {
+      "name": "app.apiguru/amazon-data",
+      "from": "1.1.72",
+      "to": "1.1.73"
+    },
+    {
+      "name": "app.cellarion/cellarion",
+      "from": "1.316.0",
+      "to": "1.317.0"
+    },
+    {
+      "name": "app.cellarion/wine-registry",
+      "from": "1.316.0",
+      "to": "1.317.0"
+    },
+    {
+      "name": "app.cometpost/cometpost",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "app.datatoll/commercial-intel",
+      "from": "0.3.4",
+      "to": "0.4.0"
+    },
+    {
+      "name": "app.eezly/nana",
+      "from": "3.0.1",
+      "to": "3.0.2"
+    },
+    {
+      "name": "app.floot.via-router/via-gateway",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "app.go2fa/go2fa",
+      "from": "0.1.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "app.gravitynotes/gravity",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "app.healthsave/observatory",
+      "from": "1.5.3",
+      "to": "1.5.4"
+    },
+    {
+      "name": "app.kanbanq/kanbanq",
+      "from": "1.0.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "app.keeploop/keeploop",
+      "from": "0.27.19",
+      "to": "0.27.20"
+    },
+    {
+      "name": "app.lasers.guildcontrol/discord",
+      "from": "2.3.10",
+      "to": "2.4.0"
+    },
+    {
+      "name": "app.managebetcodes/managebetcodes-mcp",
+      "from": "2.1.0",
+      "to": "2.1.1"
+    },
+    {
+      "name": "app.marketgenius/mcp",
+      "from": "2026-12-01",
+      "to": "2026-12-02"
+    },
+    {
+      "name": "app.newsmind/mcp",
+      "from": "1.283.97",
+      "to": "1.283.100"
+    },
+    {
+      "name": "app.pianoaura/piano-aura",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "app.rarylib/rarylib",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "app.sallim/korea-realty",
+      "from": "0.137.1",
+      "to": "0.137.8"
+    },
+    {
+      "name": "app.sallim/korea-stay",
+      "from": "0.7.18",
+      "to": "0.7.20"
+    },
+    {
+      "name": "app.sstracker/sstracker",
+      "from": "5.81.0",
+      "to": "5.82.2"
+    },
+    {
+      "name": "app.supposing/supposing",
+      "from": "1.6.6",
+      "to": "1.7.0"
+    },
+    {
+      "name": "app.tabularia/tabularia",
+      "from": "1.38.0",
+      "to": "1.39.0"
+    },
+    {
+      "name": "app.viewthrough/viewthrough",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "au.com.brandrail/brandrail",
+      "from": "0.10.6",
+      "to": "0.11.0"
+    },
+    {
+      "name": "au.com.cgctransfers/booking",
+      "from": "1.3.15",
+      "to": "1.3.16"
+    },
+    {
+      "name": "au.com.getneatly/neatly",
+      "from": "1.2.0",
+      "to": "1.6.1"
+    },
+    {
+      "name": "be.co-legal/legal-lookup",
+      "from": "1.39.0",
+      "to": "1.40.4"
+    },
+    {
+      "name": "biz.nibiashara/shelves",
+      "from": "1.7.0",
+      "to": "1.10.0"
+    },
+    {
+      "name": "biz.valuein/mcp",
+      "from": "3.43.1",
+      "to": "3.43.2"
+    },
+    {
+      "name": "ca.sophialabs/nomos",
+      "from": "4.39.1",
+      "to": "4.41.0"
+    },
+    {
+      "name": "ca.weatherradar/canada-weather",
+      "from": "1.1.0",
+      "to": "2.5.0"
+    },
+    {
+      "name": "ca.xcelsior/gpu-cloud",
+      "from": "4.0.0",
+      "to": "4.2.0"
+    },
+    {
+      "name": "cam.rooster/rooster",
+      "from": "1.12.0",
+      "to": "1.13.0"
+    },
+    {
+      "name": "city.promenade/promenade",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "co.getchime/scheduler",
+      "from": "1.0.1",
+      "to": "1.2.0"
+    },
+    {
+      "name": "co.internationalcall/dialing",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "co.interva/interva",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "co.nudgelink/nudgelink",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "co.quizquiz/quiz-builder",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "co.rocketreach/mcp",
+      "from": "0.0.162",
+      "to": "0.0.163"
+    },
+    {
+      "name": "co.submagic/submagic",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.activationking/activationking",
+      "from": "1.5.0",
+      "to": "1.6.0"
+    },
+    {
+      "name": "com.activitysmith/activitysmith",
+      "from": "2.11.0",
+      "to": "2.12.0"
+    },
+    {
+      "name": "com.agentceres/agentceres",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.ahasignals/evidence",
+      "from": "0.2.4",
+      "to": "0.2.5"
+    },
+    {
+      "name": "com.aifindme/directory",
+      "from": "1.4.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "com.airfarebrain/airfare-brain",
+      "from": "1.0.7",
+      "to": "1.0.8"
+    },
+    {
+      "name": "com.algizian/algizian",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.altrady/altrady",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.anaella/mcp",
+      "from": "0.17.2",
+      "to": "0.17.3"
+    },
+    {
+      "name": "com.antistagflation/shop",
+      "from": "1.0.4",
+      "to": "1.0.5"
+    },
+    {
+      "name": "com.appscreendesign/studio",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.arxyne/solver",
+      "from": "0.18.3",
+      "to": "0.18.4"
+    },
+    {
+      "name": "com.asobeast/asobeast",
+      "from": "2.0.0",
+      "to": "2.1.0"
+    },
+    {
+      "name": "com.bazaveo/bazaveo",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "com.bird/mcp",
+      "from": "0.190.0",
+      "to": "0.191.0"
+    },
+    {
+      "name": "com.blackveilsecurity/dns",
+      "from": "3.123.0",
+      "to": "3.124.1"
+    },
+    {
+      "name": "com.boardrepo/boardrepo",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "com.brainonbnb/bnb-chain-fix-board",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.breachspider/mcp",
+      "from": "0.3.3",
+      "to": "0.3.4"
+    },
+    {
+      "name": "com.brightideascorp/brightideas",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.bugherd/mcp",
+      "from": "1.5.1",
+      "to": "1.5.2"
+    },
+    {
+      "name": "com.calorieapi/calorie-mcp",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "com.caniape/caniape",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.card-intel/card-intel",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "com.careerrift/career-rift",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "com.carhauler247/car-shipping-quotes",
+      "from": "1.7.1",
+      "to": "1.7.4"
+    },
+    {
+      "name": "com.caribooks/quickbooks",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "com.cazimedia.agentnative/data-exchange",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.cazimedia.agentnative/economy-inflation-sanctions-recalls-courts-data",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.cazimedia.agentnative/government-public-open-data-datasets-federal-state-city-statistics-census-records-police-education-schools",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.cazimedia.agentnative/live-parking-transit-weather-air-quality",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.cazimedia.agentnative/official-provenance-aggregations-insights-free-samples-open-data",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.checkneatly/neatly",
+      "from": "1.2.0",
+      "to": "1.6.1"
+    },
+    {
+      "name": "com.chiemgaufilms.agent/agent-data-api",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "com.collhub/collhub",
+      "from": "1.8.1",
+      "to": "1.8.2"
+    },
+    {
+      "name": "com.commentkeyword/mcp",
+      "from": "0.3.5",
+      "to": "0.3.6"
+    },
+    {
+      "name": "com.comos-federation/gateway",
+      "from": "1.0.285",
+      "to": "1.0.301"
+    },
+    {
+      "name": "com.conduyt/mcp",
+      "from": "4.118.1",
+      "to": "4.119.0"
+    },
+    {
+      "name": "com.contrie/contrie",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "com.cookingwithrobots/meal-planner",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.crenya/frappe-mcp",
+      "from": "0.12.2",
+      "to": "0.12.7"
+    },
+    {
+      "name": "com.criptonlabs/agent-apis",
+      "from": "0.33.1",
+      "to": "0.35.0"
+    },
+    {
+      "name": "com.decisiumengine/engine",
+      "from": "1.21.1-dev",
+      "to": "1.21.2-dev"
+    },
+    {
+      "name": "com.devcycle/mcp",
+      "from": "6.6.2",
+      "to": "6.7.0"
+    },
+    {
+      "name": "com.devexpress/docs",
+      "from": "1.2.2",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.direct-hotels/directory",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.dmarcdkim/mcp",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.dockflow/mcp",
+      "from": "1.2.2",
+      "to": "1.2.3"
+    },
+    {
+      "name": "com.docspring/mcp",
+      "from": "1.13.0",
+      "to": "1.13.2"
+    },
+    {
+      "name": "com.docspring/mcp-eu",
+      "from": "1.13.0",
+      "to": "1.13.2"
+    },
+    {
+      "name": "com.dramlyx/dramlyx",
+      "from": "1.1.1",
+      "to": "1.2.1"
+    },
+    {
+      "name": "com.dripost/dripost",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.easygroupflights/easygroupflights",
+      "from": "2.1.0",
+      "to": "2.2.0"
+    },
+    {
+      "name": "com.ecommercedataapi/ecommerce-data-api",
+      "from": "1.0.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "com.edgegap/mcp",
+      "from": "0.20.12",
+      "to": "0.22.1"
+    },
+    {
+      "name": "com.eldrick.api/fitting",
+      "from": "1.16.0",
+      "to": "1.19.0"
+    },
+    {
+      "name": "com.eshopmcp/eshopmcp",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "com.estrelie/estrelie",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "com.ethtopology.platform/pofx-tools",
+      "from": "1.7.1",
+      "to": "1.8.0"
+    },
+    {
+      "name": "com.evuun/network",
+      "from": "0.4.3",
+      "to": "0.4.4"
+    },
+    {
+      "name": "com.exploreworldai.legal/novacopilot",
+      "from": "1.0.6",
+      "to": "1.0.8"
+    },
+    {
+      "name": "com.falconer/mcp",
+      "from": "0.2.72",
+      "to": "0.2.86"
+    },
+    {
+      "name": "com.ferscloud/fers",
+      "from": "2.116.0",
+      "to": "2.117.0"
+    },
+    {
+      "name": "com.financialfilings/mcp-server",
+      "from": "1.4.219",
+      "to": "1.4.220"
+    },
+    {
+      "name": "com.flieber/flieber",
+      "from": "0.1.37",
+      "to": "0.1.39"
+    },
+    {
+      "name": "com.fulcradynamics/context",
+      "from": "1.19.19",
+      "to": "1.19.20"
+    },
+    {
+      "name": "com.generatorlabs/mcp",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.getadloop/adloop",
+      "from": "0.48.1",
+      "to": "0.49.0"
+    },
+    {
+      "name": "com.getalomo/alomo",
+      "from": "0.1.0",
+      "to": "0.11.0"
+    },
+    {
+      "name": "com.getspacepal/spacepal",
+      "from": "0.9.1",
+      "to": "0.11.0"
+    },
+    {
+      "name": "com.growsurf/growsurf",
+      "from": "0.19.37",
+      "to": "0.19.39"
+    },
+    {
+      "name": "com.halowerk/buyers",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.halowerk/energy-research-hub",
+      "from": "3.1.0",
+      "to": "3.1.1"
+    },
+    {
+      "name": "com.harvv/analytics",
+      "from": "1.3.0",
+      "to": "1.3.1"
+    },
+    {
+      "name": "com.hassan-bot/onchain-intel-mcp",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "com.healthaccessmcp/healthaccess-mcp",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "com.heynutcracker/nutcracker",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.hoyplanes/hoy-planes",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "com.hrmorning/beacon",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.hugedomains/catalog",
+      "from": "1.0.75",
+      "to": "1.0.87"
+    },
+    {
+      "name": "com.humboard/humboard",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.in1s/mcp",
+      "from": "1.13.0",
+      "to": "1.17.1"
+    },
+    {
+      "name": "com.intakra/buying-signal-review",
+      "from": "3.2.0",
+      "to": "3.3.0"
+    },
+    {
+      "name": "com.intellegens/alchemite-mcp",
+      "from": "0.7.5",
+      "to": "0.8.0"
+    },
+    {
+      "name": "com.inwardis/inwardis",
+      "from": "1.0.32",
+      "to": "1.0.34"
+    },
+    {
+      "name": "com.ironfang/ironfang",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.itscreo/creo",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "com.jeromehandywash/site",
+      "from": "2.5.2",
+      "to": "2.6.0"
+    },
+    {
+      "name": "com.jforh/diabetes",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.johalinsurancebrokers/commercial-insurance",
+      "from": "2.0.1",
+      "to": "2.1.0"
+    },
+    {
+      "name": "com.json2video/mcp",
+      "from": "1.1.6",
+      "to": "1.1.7"
+    },
+    {
+      "name": "com.kamiforge/pulse-survey",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.kanorio/kanorio",
+      "from": "13.0.0",
+      "to": "15.0.0"
+    },
+    {
+      "name": "com.kenwea.www/marketplace",
+      "from": "0.1.8",
+      "to": "0.1.9"
+    },
+    {
+      "name": "com.kiprarent/kipra-rent-a-car",
+      "from": "1.3.1",
+      "to": "1.4.0"
+    },
+    {
+      "name": "com.letkite/letkite",
+      "from": "1.9.5",
+      "to": "1.10.0"
+    },
+    {
+      "name": "com.lightbringer/connector",
+      "from": "4.29.1",
+      "to": "4.30.0"
+    },
+    {
+      "name": "com.linkbreakers/mcp",
+      "from": "1.205.3",
+      "to": "1.205.4"
+    },
+    {
+      "name": "com.linkyflow/linkyflow",
+      "from": "2.119.0",
+      "to": "2.123.0"
+    },
+    {
+      "name": "com.lokand/lokand",
+      "from": "1.0.14",
+      "to": "1.0.15"
+    },
+    {
+      "name": "com.lookprep/lookprep",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.looperteams/looper",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.maigz/agents",
+      "from": "1.30.1",
+      "to": "2.1.0"
+    },
+    {
+      "name": "com.maps-agent/knowledge",
+      "from": "1.3.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "com.market-insight-global/mig-financial-data",
+      "from": "1.1.0",
+      "to": "1.8.0"
+    },
+    {
+      "name": "com.marketpounce/mcp",
+      "from": "1.5.17",
+      "to": "1.6.0"
+    },
+    {
+      "name": "com.microsoft/dataverse",
+      "from": "1.0.95",
+      "to": "1.0.100"
+    },
+    {
+      "name": "com.mobileaccounting/mcp",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.mobilektratechnologies/remote-ai",
+      "from": "0.1.73",
+      "to": "0.1.75"
+    },
+    {
+      "name": "com.mock-server/mockserver",
+      "from": "9.4.0",
+      "to": "9.4.1"
+    },
+    {
+      "name": "com.mockclip/mockclip",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "com.moneteka/moneteka",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.nativeanimation/nativeanimation",
+      "from": "0.4.2",
+      "to": "0.5.0"
+    },
+    {
+      "name": "com.notacompany/newsletter",
+      "from": "15.1.0",
+      "to": "15.3.0"
+    },
+    {
+      "name": "com.nuluvium/mcp",
+      "from": "0.2.1",
+      "to": "0.3.0"
+    },
+    {
+      "name": "com.obriym-crm/mcp",
+      "from": "1.40.0",
+      "to": "1.41.0"
+    },
+    {
+      "name": "com.ocklu/hypermarket",
+      "from": "2.99.1",
+      "to": "2.105.0"
+    },
+    {
+      "name": "com.oneuptime/mcp",
+      "from": "18.0.0",
+      "to": "18.2.1"
+    },
+    {
+      "name": "com.openajar/openajar",
+      "from": "0.9.0",
+      "to": "0.9.1"
+    },
+    {
+      "name": "com.openephemeris/open-ephemeris",
+      "from": "4.36.0",
+      "to": "5.0.0"
+    },
+    {
+      "name": "com.opensubtitles/mcp-server",
+      "from": "2.0.3",
+      "to": "2.1.0"
+    },
+    {
+      "name": "com.overturo/connector",
+      "from": "1.11.0",
+      "to": "1.13.0"
+    },
+    {
+      "name": "com.owenisas.lumi/publisher",
+      "from": "0.2.0",
+      "to": "0.5.1"
+    },
+    {
+      "name": "com.ownlybrand/site",
+      "from": "1.1.2",
+      "to": "1.1.3"
+    },
+    {
+      "name": "com.pachca/mcp",
+      "from": "1.12.1",
+      "to": "1.13.0"
+    },
+    {
+      "name": "com.pagespool/docling",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/epubcheck",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/gotenberg",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/markitdown",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/ocrmypdf",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/verapdf",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.pagespool/weasyprint",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.perceptlayer/web-data",
+      "from": "1.1.1",
+      "to": "1.1.2"
+    },
+    {
+      "name": "com.perspectask/perspectask",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "com.polyalerthub/mcp",
+      "from": "2.0.1",
+      "to": "2.0.2"
+    },
+    {
+      "name": "com.presentofai/present-of-ai",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.prometiam/risk-mcp",
+      "from": "0.4.89",
+      "to": "0.4.92"
+    },
+    {
+      "name": "com.qconsultai/qconsul-booking",
+      "from": "1.13.0",
+      "to": "1.14.2"
+    },
+    {
+      "name": "com.qrsome/qrsome",
+      "from": "0.29.0",
+      "to": "0.30.0"
+    },
+    {
+      "name": "com.qrzoo/qrzoo",
+      "from": "0.16.0",
+      "to": "0.17.0"
+    },
+    {
+      "name": "com.readfacevalue/facevalue",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.realrobotowners/reviews",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.regiabi/chart-mcp",
+      "from": "0.6.142",
+      "to": "0.6.144"
+    },
+    {
+      "name": "com.relayger/messaging",
+      "from": "0.13.24",
+      "to": "0.13.25"
+    },
+    {
+      "name": "com.riseandshinepaper/letterpress",
+      "from": "1.3.0",
+      "to": "1.4.2"
+    },
+    {
+      "name": "com.roasby/roasby",
+      "from": "0.44.1",
+      "to": "0.46.1"
+    },
+    {
+      "name": "com.rockystonelabs.stillwater/mcp",
+      "from": "0.6.21",
+      "to": "0.6.25"
+    },
+    {
+      "name": "com.rooyun/rooyun",
+      "from": "1.70.0",
+      "to": "1.71.0"
+    },
+    {
+      "name": "com.roxyapi/crystals",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "com.ryracer/arena",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.rytify/rytify",
+      "from": "0.2.3",
+      "to": "0.3.0"
+    },
+    {
+      "name": "com.salesql/salesql",
+      "from": "0.11.10",
+      "to": "0.11.11"
+    },
+    {
+      "name": "com.sandboxrouting/sandboxrouting",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "com.scorecompute/scorecompute",
+      "from": "0.22.0",
+      "to": "0.23.0"
+    },
+    {
+      "name": "com.seeksat/seeksat",
+      "from": "3.8.1",
+      "to": "3.9.1"
+    },
+    {
+      "name": "com.sentworth/sentworth",
+      "from": "0.2.1",
+      "to": "0.4.0"
+    },
+    {
+      "name": "com.seranking/mcp",
+      "from": "2.15.0",
+      "to": "2.17.0"
+    },
+    {
+      "name": "com.serverscan/mcp",
+      "from": "1.2.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "com.shipstatic/mcp",
+      "from": "2.12.1",
+      "to": "2.12.2"
+    },
+    {
+      "name": "com.shorekeyocmd/ocean-city-mcp",
+      "from": "1.3.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "com.sigmaclose/server",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.signalaf/contribution-exchange",
+      "from": "1.0.1",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.signalaf/sigrank",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "com.smarterdividends/dividends",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.soflution/deepcrawl",
+      "from": "1.1.1",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.soflution/depsonar",
+      "from": "4.1.0",
+      "to": "4.2.0"
+    },
+    {
+      "name": "com.soflution/kilnshell",
+      "from": "1.0.5",
+      "to": "1.0.6"
+    },
+    {
+      "name": "com.soflution/mcphub",
+      "from": "5.18.1",
+      "to": "5.20.0"
+    },
+    {
+      "name": "com.soflution/memorypilot",
+      "from": "4.18.0",
+      "to": "4.19.0"
+    },
+    {
+      "name": "com.spawndra/genesis-tools",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.ssemble/mcp-server",
+      "from": "1.1.20",
+      "to": "1.1.21"
+    },
+    {
+      "name": "com.stackscan/mcp-server",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "com.standardissuedata/vehicle-data",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.statsraven/statsraven",
+      "from": "0.4.2",
+      "to": "0.4.3"
+    },
+    {
+      "name": "com.statusvale/statusvale",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.strg.mcp/mcp",
+      "from": "1.2.7",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.suprsend/mcp",
+      "from": "0.5.17",
+      "to": "0.6.1"
+    },
+    {
+      "name": "com.tatseek/tatseek",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.tday/mcp",
+      "from": "0.4.44",
+      "to": "0.4.48"
+    },
+    {
+      "name": "com.teamwork/mcp",
+      "from": "1.63.0",
+      "to": "1.64.0"
+    },
+    {
+      "name": "com.terndesk/tern-mail",
+      "from": "1.0.6",
+      "to": "1.0.7"
+    },
+    {
+      "name": "com.tfhandywash/site",
+      "from": "2.4.2",
+      "to": "2.5.0"
+    },
+    {
+      "name": "com.theaiintegrationhub/use-cases",
+      "from": "1.0.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "com.theaiworldnetwork/aifusionone",
+      "from": "0.12.24",
+      "to": "0.12.68"
+    },
+    {
+      "name": "com.theveilpress.www/veilpress",
+      "from": "2.2.0",
+      "to": "2.2.1"
+    },
+    {
+      "name": "com.tickerz/tickerz",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.tkscmlimited.mine/hawaii-data",
+      "from": "1.9.22",
+      "to": "1.9.23"
+    },
+    {
+      "name": "com.togetajob/togetajob",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "com.topness/callwright",
+      "from": "1.0.4",
+      "to": "2.0.0"
+    },
+    {
+      "name": "com.topolograph/topolograph",
+      "from": "1.10.0",
+      "to": "1.11.0"
+    },
+    {
+      "name": "com.tradermarketcap/prices",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.undtec/tools",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.usepostlane/postlane",
+      "from": "1.0.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.uxrover/uxrover",
+      "from": "0.1.3",
+      "to": "0.2.3"
+    },
+    {
+      "name": "com.verdictfoundry/agentready",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.verdictfoundry/clearlabel",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.veyrul/media-hub",
+      "from": "1.23.0",
+      "to": "1.26.0"
+    },
+    {
+      "name": "com.victrisarena/victris-arena",
+      "from": "0.98.0",
+      "to": "0.99.1"
+    },
+    {
+      "name": "com.viral-managers/viral-manager",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.visdenda/free",
+      "from": "0.7.2",
+      "to": "0.7.3"
+    },
+    {
+      "name": "com.visdenda/public",
+      "from": "3.7.0",
+      "to": "3.13.0"
+    },
+    {
+      "name": "com.waypostdata/b2b-data-tools",
+      "from": "1.1.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "com.weatherwithattitude/words",
+      "from": "1.1.2",
+      "to": "1.1.4"
+    },
+    {
+      "name": "com.webtwizz/webtwizz",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "com.weverlabs/agentic-rails",
+      "from": "1.8.66",
+      "to": "1.8.70"
+    },
+    {
+      "name": "com.wikivectors/search",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.wingmanfares/flights",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.workers-rights/employment-law",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "com.xupracorp/drylake",
+      "from": "1.1.1",
+      "to": "1.2.0"
+    },
+    {
+      "name": "com.zmarketlab/market-monitor",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "consulting.sh/bulk-dmarc",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "cv.fabio/component-code",
+      "from": "0.6.2",
+      "to": "0.6.4"
+    },
+    {
+      "name": "cv.fabio/mcp",
+      "from": "0.6.2",
+      "to": "0.6.4"
+    },
+    {
+      "name": "cz.kaviardum/shop",
+      "from": "2.3.0",
+      "to": "2.3.1"
+    },
+    {
+      "name": "day.dodo/dodo",
+      "from": "0.4.2",
+      "to": "0.5.0"
+    },
+    {
+      "name": "de.analytixus/analytixus-mcp",
+      "from": "0.8.6",
+      "to": "0.8.7"
+    },
+    {
+      "name": "de.biohackingkompakt/biohacking-kompakt",
+      "from": "1.8.0",
+      "to": "1.9.0"
+    },
+    {
+      "name": "de.calcing.saas/engineering",
+      "from": "0.2.18",
+      "to": "0.2.19"
+    },
+    {
+      "name": "de.viafrei/mcp",
+      "from": "2.10.5",
+      "to": "2.11.7"
+    },
+    {
+      "name": "de.wattklarheit/finanz-seo-x402",
+      "from": "1.20.0",
+      "to": "1.21.0"
+    },
+    {
+      "name": "dev.apifor/apifor",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "dev.artisign/artisign",
+      "from": "2.3.0",
+      "to": "2.4.0"
+    },
+    {
+      "name": "dev.bitbybit/cad",
+      "from": "1.8.0",
+      "to": "1.8.1"
+    },
+    {
+      "name": "dev.bitbybit/cad-cloud",
+      "from": "1.8.0",
+      "to": "1.8.1"
+    },
+    {
+      "name": "dev.call402/call402",
+      "from": "1.0.0",
+      "to": "1.0.3"
+    },
+    {
+      "name": "dev.craswitch/mcp-server",
+      "from": "2.0.0",
+      "to": "2.1.0"
+    },
+    {
+      "name": "dev.dbabrain/dbabrain",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "dev.draugr/draugr",
+      "from": "0.198.0",
+      "to": "0.199.0"
+    },
+    {
+      "name": "dev.eusend/eusend",
+      "from": "0.15.3",
+      "to": "0.16.2"
+    },
+    {
+      "name": "dev.greatwait/mcp",
+      "from": "7a2f32962b354a2933728116032e18f1865fee77",
+      "to": "ffeb88c9820aae7e9405cd1305c7394dba1f1657"
+    },
+    {
+      "name": "dev.hatang/mcp",
+      "from": "0.1.1",
+      "to": "0.2.0"
+    },
+    {
+      "name": "dev.kanta/cli",
+      "from": "0.1.8",
+      "to": "0.1.9"
+    },
+    {
+      "name": "dev.knowapi/data",
+      "from": "1.0.1796111578",
+      "to": "1.0.1796187201"
+    },
+    {
+      "name": "dev.mareliberum/lean",
+      "from": "3.65.0",
+      "to": "3.107.0"
+    },
+    {
+      "name": "dev.mareliberum/sea",
+      "from": "3.65.0",
+      "to": "3.107.0"
+    },
+    {
+      "name": "dev.mobilebox/mobilebox",
+      "from": "1.0.46",
+      "to": "1.0.48"
+    },
+    {
+      "name": "dev.musher/musher",
+      "from": "37.13.1",
+      "to": "37.13.2"
+    },
+    {
+      "name": "dev.pages.datanest-stores/store",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "dev.pages.hodoyoku/japan-data",
+      "from": "1.11.0",
+      "to": "1.12.0"
+    },
+    {
+      "name": "dev.phonebox/phonebox",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "dev.pingpong/pingpong",
+      "from": "0.1.0",
+      "to": "0.1.1"
+    },
+    {
+      "name": "dev.postyard/postyard",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "dev.prattle/prattle",
+      "from": "0.1.1",
+      "to": "0.1.2"
+    },
+    {
+      "name": "dev.proofmarks/proofmarks",
+      "from": "0.1.3",
+      "to": "0.1.5"
+    },
+    {
+      "name": "dev.repowise/repowise",
+      "from": "0.62.0",
+      "to": "0.63.0"
+    },
+    {
+      "name": "dev.runglab/devtools",
+      "from": "1.4.0",
+      "to": "1.10.0"
+    },
+    {
+      "name": "dev.sarnai/agent-discovery-board",
+      "from": "0.4.68",
+      "to": "0.4.69"
+    },
+    {
+      "name": "dev.seoskill/seo",
+      "from": "0.35.3",
+      "to": "0.36.0"
+    },
+    {
+      "name": "dev.sfwapi/mcp",
+      "from": "0.1.1",
+      "to": "0.1.2"
+    },
+    {
+      "name": "dev.shotfly/mcp",
+      "from": "0.1.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "dev.socialtap/mcp",
+      "from": "1.2142.1",
+      "to": "1.2162.1"
+    },
+    {
+      "name": "dev.swatchdog/validator",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "dev.tokensafe/tokensafe",
+      "from": "5.0.1",
+      "to": "5.0.11"
+    },
+    {
+      "name": "dev.vivra/vivra",
+      "from": "0.3.33",
+      "to": "0.3.34"
+    },
+    {
+      "name": "dev.wirecat/files-cli",
+      "from": "0.6.1",
+      "to": "0.6.3"
+    },
+    {
+      "name": "dev.wirecat/linear-cli",
+      "from": "0.8.2",
+      "to": "0.8.3"
+    },
+    {
+      "name": "dev.wirecat/mail-cli",
+      "from": "0.43.0",
+      "to": "0.43.1"
+    },
+    {
+      "name": "dev.wirecat/zoom-cli",
+      "from": "0.86.2",
+      "to": "0.86.3"
+    },
+    {
+      "name": "dev.worked/worked",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/cve-package-domain-security",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/email-uptime-web-reader",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/evm-wallet-onchain",
+      "from": "1.0.4",
+      "to": "1.0.5"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/fx-rates-news-weather-data",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/sanctions-kyb-compliance",
+      "from": "1.0.3",
+      "to": "1.0.4"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/sec-filings-tenders",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "dev.workers.x402-bazaar-rank-worker.x402-bazaar-rank/x402-bazaar-rank",
+      "from": "0.2.15",
+      "to": "0.2.16"
+    },
+    {
+      "name": "dev.zop/zopdev-mcp",
+      "from": "1.20.2",
+      "to": "1.21.0"
+    },
+    {
+      "name": "es.memorabl/memorables",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "eu.novamx/customer",
+      "from": "1.0.1",
+      "to": "1.2.0"
+    },
+    {
+      "name": "eu.novamx/public",
+      "from": "1.3.10",
+      "to": "1.3.12"
+    },
+    {
+      "name": "eu.paymentslaw/legislation",
+      "from": "1.51.0",
+      "to": "1.52.0"
+    },
+    {
+      "name": "fi.arche/arche",
+      "from": "9.4.2394",
+      "to": "9.4.2398"
+    },
+    {
+      "name": "fi.broc/broc-mcp",
+      "from": "1.3.1",
+      "to": "1.3.2"
+    },
+    {
+      "name": "finance.orla/orla",
+      "from": "0.5.7",
+      "to": "0.5.9"
+    },
+    {
+      "name": "fr.ohmywind/sailing-planner",
+      "from": "1.16.1",
+      "to": "1.16.2"
+    },
+    {
+      "name": "fun.ubi/mcp",
+      "from": "0.6.1",
+      "to": "0.7.0"
+    },
+    {
+      "name": "fyi.agentx402/agentx402",
+      "from": "2.2.0",
+      "to": "2.3.0"
+    },
+    {
+      "name": "games.markan/markan",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "ie.kaditham/shopfront",
+      "from": "1.14.1",
+      "to": "1.15.21"
+    },
+    {
+      "name": "in.weeple/logistics",
+      "from": "1.3.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "io.alterlab/mcp-server",
+      "from": "1.13.34",
+      "to": "1.13.35"
+    },
+    {
+      "name": "io.botpass.mcp/team-solutions",
+      "from": "1.0.20261119044003",
+      "to": "1.0.20261202044003"
+    },
+    {
+      "name": "io.browsa/browsa",
+      "from": "0.10.0",
+      "to": "0.11.0"
+    },
+    {
+      "name": "io.chatamatic/chatamatic",
+      "from": "1.1.0",
+      "to": "1.2.3"
+    },
+    {
+      "name": "io.clipwright/mcp",
+      "from": "0.87.0",
+      "to": "0.88.1"
+    },
+    {
+      "name": "io.cruma/cruma",
+      "from": "1.0.23",
+      "to": "1.0.24"
+    },
+    {
+      "name": "io.ecliptical/voipms-mcp",
+      "from": "0.21.1",
+      "to": "0.21.2"
+    },
+    {
+      "name": "io.ezfol/ezfolio",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.fless/mcp",
+      "from": "1.30.0",
+      "to": "1.31.0"
+    },
+    {
+      "name": "io.frase/mcp-server",
+      "from": "0.12.0",
+      "to": "0.24.2"
+    },
+    {
+      "name": "io.gantlett/seam-governance",
+      "from": "4.39.1",
+      "to": "4.41.0"
+    },
+    {
+      "name": "io.gingerlive/mcp",
+      "from": "0.3.0",
+      "to": "0.5.1"
+    },
+    {
+      "name": "io.github.263311487-ux/dsh-verify",
+      "from": "0.13.2",
+      "to": "0.13.3"
+    },
+    {
+      "name": "io.github.A1-x-Tech/mcp-google-docs",
+      "from": "1.1.2",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.github.A1-x-Tech/mcp-google-slides",
+      "from": "1.1.2",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.github.AIops-tools/fabric-aiops",
+      "from": "0.15.1",
+      "to": "0.16.0"
+    },
+    {
+      "name": "io.github.AIops-tools/olvm-aiops",
+      "from": "0.7.2",
+      "to": "0.7.3"
+    },
+    {
+      "name": "io.github.AIops-tools/veeam-aiops",
+      "from": "0.20.0",
+      "to": "0.20.1"
+    },
+    {
+      "name": "io.github.ARAS-Workspace/claude-kvm",
+      "from": "2.0.12",
+      "to": "3.0.0"
+    },
+    {
+      "name": "io.github.AbdiAreys/distribewt",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.AceDataCloud/mcp-aichat",
+      "from": "2026.11.30.4",
+      "to": "2026.12.1.0"
+    },
+    {
+      "name": "io.github.AceDataCloud/mcp-glm",
+      "from": "2026.11.30.1",
+      "to": "2026.12.1.0"
+    },
+    {
+      "name": "io.github.AceDataCloud/mcp-grok",
+      "from": "2026.11.30.3",
+      "to": "2026.12.2.0"
+    },
+    {
+      "name": "io.github.AceDataCloud/mcp-shorturl",
+      "from": "2026.11.30.1",
+      "to": "2026.12.2.0"
+    },
+    {
+      "name": "io.github.AceDataCloud/mcp-webextrator",
+      "from": "2026.11.30.1",
+      "to": "2026.12.1.0"
+    },
+    {
+      "name": "io.github.ActionTecBr/falaai-mcp",
+      "from": "1.21.67",
+      "to": "2.21.273"
+    },
+    {
+      "name": "io.github.AlexanderEstrella/leantab",
+      "from": "0.2.1",
+      "to": "0.2.2"
+    },
+    {
+      "name": "io.github.AlexjComeau/marmalade",
+      "from": "0.1.1",
+      "to": "0.6.0"
+    },
+    {
+      "name": "io.github.AlvisoOculus/optionsahoy-mcp",
+      "from": "1.11.1",
+      "to": "1.11.2"
+    },
+    {
+      "name": "io.github.AminHA1248/pairharbor-mcp",
+      "from": "0.5.7",
+      "to": "0.5.9"
+    },
+    {
+      "name": "io.github.ArmorNGlory/armornglory-mcp-server",
+      "from": "1.3.1",
+      "to": "1.3.2"
+    },
+    {
+      "name": "io.github.AtomGraph/web-algebra",
+      "from": "2.0.4",
+      "to": "2.0.6"
+    },
+    {
+      "name": "io.github.Aureliolo/gdharness",
+      "from": "1.4.7",
+      "to": "1.4.11"
+    },
+    {
+      "name": "io.github.AutomateLab-tech/citation-intelligence",
+      "from": "0.12.1",
+      "to": "0.13.0"
+    },
+    {
+      "name": "io.github.BeppeTemp/cartographer",
+      "from": "0.30.0",
+      "to": "0.30.1"
+    },
+    {
+      "name": "io.github.BlockRunAI/blockrun-mcp",
+      "from": "0.56.3",
+      "to": "0.57.0"
+    },
+    {
+      "name": "io.github.CO3-Tech/portal-mcp",
+      "from": "1.0.9",
+      "to": "1.0.10"
+    },
+    {
+      "name": "io.github.ClicheFactory/clichefactory-mcp",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.CodeArchy/codearchy",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.CodeWever/wever-labs-products",
+      "from": "0.8.2-registry.68",
+      "to": "0.8.2-registry.72"
+    },
+    {
+      "name": "io.github.Cohorra/cohorra-mcp",
+      "from": "0.3.1",
+      "to": "0.3.5"
+    },
+    {
+      "name": "io.github.CordilleraSarl/clearotron",
+      "from": "0.7.0",
+      "to": "0.8.0"
+    },
+    {
+      "name": "io.github.DMS1979/ingravity-security",
+      "from": "1.3.7",
+      "to": "1.3.9"
+    },
+    {
+      "name": "io.github.Damien829/aipaygen",
+      "from": "2.6.3",
+      "to": "2.7.2"
+    },
+    {
+      "name": "io.github.DamienDrash/iphone-mcp",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.DarkWorldCoder/market-mirror",
+      "from": "0.4.2",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.DarthCeltic/mathcase-fractions",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.github.Datura-ai/lium",
+      "from": "0.46.20",
+      "to": "0.47.4"
+    },
+    {
+      "name": "io.github.David-Cabeza/opencovers",
+      "from": "0.3.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.DeadSno/agent-steward",
+      "from": "0.0.11",
+      "to": "0.0.12"
+    },
+    {
+      "name": "io.github.Desearch-ai/mcp-desearch",
+      "from": "0.12.0",
+      "to": "0.13.0"
+    },
+    {
+      "name": "io.github.DidroAI/sap-ui-automation",
+      "from": "0.6.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "io.github.DonParalon85/memory-v2",
+      "from": "2.1.0-alpha.3",
+      "to": "2.1.0-alpha.4"
+    },
+    {
+      "name": "io.github.Dragoonhawx/suppliers-net",
+      "from": "1.0.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.github.ENTERPILOT/gomodel",
+      "from": "0.2.7",
+      "to": "0.2.8"
+    },
+    {
+      "name": "io.github.Edgar-311/ofdkit",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.EmiyaKatuz/crispasr-agent-transcriber",
+      "from": "0.4.0",
+      "to": "0.4.2"
+    },
+    {
+      "name": "io.github.Enigmacker/mcp-authprobe",
+      "from": "0.11.0",
+      "to": "0.13.0"
+    },
+    {
+      "name": "io.github.EricSeokgon/egovframe-scaffold-mcp",
+      "from": "1.26.2",
+      "to": "1.26.3"
+    },
+    {
+      "name": "io.github.ExaDev/agent-comms",
+      "from": "10.0.16",
+      "to": "10.0.18"
+    },
+    {
+      "name": "io.github.FROWNINGdev/orm-lens",
+      "from": "1.18.7",
+      "to": "1.18.8"
+    },
+    {
+      "name": "io.github.Fanch-hui/codex-bridge",
+      "from": "3.4.0",
+      "to": "3.4.1"
+    },
+    {
+      "name": "io.github.First-CH/tools-mcp",
+      "from": "0.71.1",
+      "to": "0.72.1"
+    },
+    {
+      "name": "io.github.FrankXLT/mcp-adv-netutils",
+      "from": "2.2.1",
+      "to": "2.3.0"
+    },
+    {
+      "name": "io.github.FunplayAI/funplay-cocos-mcp",
+      "from": "0.7.6",
+      "to": "0.7.7"
+    },
+    {
+      "name": "io.github.FunplayAI/funplay-unity-mcp",
+      "from": "0.7.8",
+      "to": "0.7.9"
+    },
+    {
+      "name": "io.github.GarAlex/promoshot",
+      "from": "0.8.4",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.GeRiY/callgraph",
+      "from": "1.5.0",
+      "to": "1.5.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-agent-data",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-ai",
+      "from": "1.1.0",
+      "to": "1.1.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-browser",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-docs",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-domain",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-proof",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-tools",
+      "from": "1.1.0",
+      "to": "1.1.2"
+    },
+    {
+      "name": "io.github.GeminiGeorge22/fmf-tools-directory",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "io.github.GermaniU/ga4-seo-mcp",
+      "from": "0.1.2",
+      "to": "0.1.3"
+    },
+    {
+      "name": "io.github.Glittering/ai-browser",
+      "from": "2.8.2",
+      "to": "2.8.3"
+    },
+    {
+      "name": "io.github.Godcreatebugs/raytrace",
+      "from": "1.0.0",
+      "to": "1.0.3"
+    },
+    {
+      "name": "io.github.Graphene-Lab/agentbridge",
+      "from": "26.11.21",
+      "to": "26.12.1"
+    },
+    {
+      "name": "io.github.Graphicle-AI/graphicle",
+      "from": "0.1.20",
+      "to": "0.1.21"
+    },
+    {
+      "name": "io.github.Groundmail/groundmail",
+      "from": "0.31.5",
+      "to": "0.33.7"
+    },
+    {
+      "name": "io.github.Harusame64/desktop-touch-mcp",
+      "from": "2.4.4",
+      "to": "2.4.5"
+    },
+    {
+      "name": "io.github.HelpCode-ai/anythingmcp",
+      "from": "0.55.18",
+      "to": "0.55.19"
+    },
+    {
+      "name": "io.github.IGELHARINE/cdpm",
+      "from": "0.1.27",
+      "to": "0.1.32"
+    },
+    {
+      "name": "io.github.INotSleep/detour",
+      "from": "0.6.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "io.github.Idle-Sync/whatsapp-connect-mcp",
+      "from": "0.3.9",
+      "to": "0.4.2"
+    },
+    {
+      "name": "io.github.IgorGanapolsky/thumbgate",
+      "from": "1.39.1",
+      "to": "1.64.1"
+    },
+    {
+      "name": "io.github.Isagoge-Labs/leanwarp",
+      "from": "0.2.11",
+      "to": "0.2.12"
+    },
+    {
+      "name": "io.github.JCLVSH/dropspace",
+      "from": "2.54.3",
+      "to": "2.58.0"
+    },
+    {
+      "name": "io.github.JCLVSH/iris",
+      "from": "0.25.3",
+      "to": "0.25.4"
+    },
+    {
+      "name": "io.github.JJordPy/official-records-hub",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.Jacklee504/dynamic-task-router",
+      "from": "0.4.1",
+      "to": "0.4.3"
+    },
+    {
+      "name": "io.github.JlMoreno00/sabor",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.JohnnyTheTank/datawrapper-mcp-v2",
+      "from": "2.6.0",
+      "to": "2.9.0"
+    },
+    {
+      "name": "io.github.JohnnyTheTank/kleinanzeigen-mcp-v2",
+      "from": "1.1.2",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.KellyKazi3/idmly-mcp",
+      "from": "0.1.9",
+      "to": "0.1.10"
+    },
+    {
+      "name": "io.github.Kentucky-ai/opentakeoff",
+      "from": "0.9.116",
+      "to": "1.0.0"
+    },
+    {
+      "name": "io.github.Keremturker/cmpose",
+      "from": "3.0.8",
+      "to": "3.0.9"
+    },
+    {
+      "name": "io.github.KittyCAD/zoo-mcp",
+      "from": "0.38.1",
+      "to": "0.39.0"
+    },
+    {
+      "name": "io.github.KonstantinStarovoytov/kitden",
+      "from": "0.13.0",
+      "to": "1.0.0"
+    },
+    {
+      "name": "io.github.Krv-Labs/topos",
+      "from": "0.17.0",
+      "to": "0.18.0"
+    },
+    {
+      "name": "io.github.KushalP1/context-doctor",
+      "from": "0.54.0",
+      "to": "0.55.0"
+    },
+    {
+      "name": "io.github.LBarimi/metroidvania-studio",
+      "from": "1.3.6",
+      "to": "1.3.7"
+    },
+    {
+      "name": "io.github.Lab94/frenchie-skill",
+      "from": "0.5.0",
+      "to": "0.6.0"
+    },
+    {
+      "name": "io.github.Laki4Ever79/bringup",
+      "from": "0.2.3",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.Lama10-ai/plugin",
+      "from": "0.1.0",
+      "to": "0.1.1"
+    },
+    {
+      "name": "io.github.Liber1917/bilibili-watch-mcp",
+      "from": "0.1.1",
+      "to": "0.2.2"
+    },
+    {
+      "name": "io.github.LiuTianjie/stupidmirror",
+      "from": "0.8.6",
+      "to": "0.9.16"
+    },
+    {
+      "name": "io.github.Lukecele/citeguard-mcp",
+      "from": "0.1.6",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.MHRabea/tagteam",
+      "from": "0.5.2",
+      "to": "0.5.3"
+    },
+    {
+      "name": "io.github.MakeMyClip/editor",
+      "from": "0.6.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "io.github.MarcelRoozekrans/roslyn-codelens",
+      "from": "2.21.3",
+      "to": "2.22.2"
+    },
+    {
+      "name": "io.github.Matsuda681/jet-elation-ai-tools",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.github.MervinPraison/praisonai",
+      "from": "4.8.4",
+      "to": "4.8.7"
+    },
+    {
+      "name": "io.github.MikhailSagalaev/openradar",
+      "from": "0.90.0",
+      "to": "0.90.2"
+    },
+    {
+      "name": "io.github.Missprincessish/pcmcp",
+      "from": "1.2.6",
+      "to": "1.5.0"
+    },
+    {
+      "name": "io.github.Moayo-app/ontoflow",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.github.MongLong0214/logic-pro-mcp",
+      "from": "3.20.1",
+      "to": "3.20.2"
+    },
+    {
+      "name": "io.github.Monoradioactivo/aether-mcp",
+      "from": "0.3.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.MrCoder/figmamcp",
+      "from": "0.1.30",
+      "to": "0.1.32"
+    },
+    {
+      "name": "io.github.MuShan-bit/freesound-mcp",
+      "from": "1.2.2",
+      "to": "1.3.2"
+    },
+    {
+      "name": "io.github.Muvon/octofs",
+      "from": "0.29.0",
+      "to": "0.29.3"
+    },
+    {
+      "name": "io.github.Mvp2o-ai/cuttingfloor",
+      "from": "0.83.0",
+      "to": "0.85.0"
+    },
+    {
+      "name": "io.github.MyOpenFund/myopenfund-mcp",
+      "from": "0.3.0",
+      "to": "0.4.3"
+    },
+    {
+      "name": "io.github.NJohansen/handle-mcp",
+      "from": "1.12.1",
+      "to": "1.13.0"
+    },
+    {
+      "name": "io.github.Nimisoere/ratesspot",
+      "from": "0.41.0",
+      "to": "0.42.0"
+    },
+    {
+      "name": "io.github.Nodesify/astria",
+      "from": "1.7.1",
+      "to": "1.7.2"
+    },
+    {
+      "name": "io.github.Nomad07/oddsdata-mcp",
+      "from": "0.1.2",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.NutriScan-App/food-recognition-nutrition-api",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.ODU33104/rive-mcp",
+      "from": "0.12.0",
+      "to": "0.13.0"
+    },
+    {
+      "name": "io.github.OTPilot/otpilot",
+      "from": "0.3.1",
+      "to": "0.3.3"
+    },
+    {
+      "name": "io.github.OakHell/llama-mcp-bridge",
+      "from": "1.2.1",
+      "to": "1.4.1"
+    },
+    {
+      "name": "io.github.Oceans-Niagara/gardawg",
+      "from": "0.4.7",
+      "to": "0.4.10"
+    },
+    {
+      "name": "io.github.OilpriceAPI/hosted-energy",
+      "from": "0.1.2",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.Omnidim/omnidim-mcp-server",
+      "from": "0.28.2",
+      "to": "0.30.0"
+    },
+    {
+      "name": "io.github.OyadotAI/oya-browser",
+      "from": "1.0.309",
+      "to": "1.0.317"
+    },
+    {
+      "name": "io.github.PaSympa/discord-mcp",
+      "from": "2.6.2",
+      "to": "2.7.0"
+    },
+    {
+      "name": "io.github.Paraphern/rugsnare",
+      "from": "1.7.0",
+      "to": "1.7.2"
+    },
+    {
+      "name": "io.github.PassTunnel/passtunnel",
+      "from": "1.8.5",
+      "to": "1.8.6"
+    },
+    {
+      "name": "io.github.PostSyncer/postsyncer",
+      "from": "1.5.0",
+      "to": "1.6.0"
+    },
+    {
+      "name": "io.github.ProfessionalWiki/mediawiki-mcp-server",
+      "from": "0.22.0",
+      "to": "0.24.0"
+    },
+    {
+      "name": "io.github.Qumge/37soul-mcp",
+      "from": "0.21.1",
+      "to": "0.22.0"
+    },
+    {
+      "name": "io.github.RJCogburn/plasma-mcp",
+      "from": "0.8.1",
+      "to": "0.14.0"
+    },
+    {
+      "name": "io.github.ReadyUpAgents/ready-check",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.RedHatInsights/insights-mcp",
+      "from": "1.0.119+19c2377d",
+      "to": "1.0.120+8eddffa9"
+    },
+    {
+      "name": "io.github.Regsorm/code-index",
+      "from": "1.19.3",
+      "to": "1.19.8"
+    },
+    {
+      "name": "io.github.Rixtayz/mcp-usage",
+      "from": "0.1.1",
+      "to": "0.1.2"
+    },
+    {
+      "name": "io.github.Ryan-Carloso/post-engineer",
+      "from": "1.54.276",
+      "to": "1.54.281"
+    },
+    {
+      "name": "io.github.SamuealPK/bitpull",
+      "from": "0.1.50",
+      "to": "0.1.55"
+    },
+    {
+      "name": "io.github.Samyrrrrrr990/openleads",
+      "from": "5.6.1",
+      "to": "5.16.0"
+    },
+    {
+      "name": "io.github.Santiago1971/botvow",
+      "from": "0.1.0",
+      "to": "0.1.1"
+    },
+    {
+      "name": "io.github.SarutobiSasuke8/jobscout-mcp",
+      "from": "0.2.1",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.SavasTanriverdi/moho-studio-mcp",
+      "from": "3.1.0",
+      "to": "3.1.1"
+    },
+    {
+      "name": "io.github.Schubeler-Consulting/knowmind",
+      "from": "0.4.10",
+      "to": "0.4.13"
+    },
+    {
+      "name": "io.github.SeanHogg/builderforce-memory",
+      "from": "2026.10.96",
+      "to": "2026.10.97"
+    },
+    {
+      "name": "io.github.SendPanda/sendpanda",
+      "from": "0.5.4",
+      "to": "0.5.6"
+    },
+    {
+      "name": "io.github.SeoScoreAPI/seoscoreapi-mcp",
+      "from": "1.5.1",
+      "to": "1.6.0"
+    },
+    {
+      "name": "io.github.SergeySklyarov/kompas3d-mcp",
+      "from": "0.15.0",
+      "to": "0.16.0"
+    },
+    {
+      "name": "io.github.Sharp-API/sharpapi-mcp",
+      "from": "0.2.1",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.ShinjukuStaition/shinjuku-shield",
+      "from": "0.3.281",
+      "to": "0.3.324"
+    },
+    {
+      "name": "io.github.SidneyBissoli/ibge-br-mcp",
+      "from": "5.11.0",
+      "to": "5.12.0"
+    },
+    {
+      "name": "io.github.SidneyBissoli/senado-br-mcp-cloudflare",
+      "from": "3.27.0",
+      "to": "3.38.4"
+    },
+    {
+      "name": "io.github.SidneyBissoli/sih-br-mcp",
+      "from": "1.8.3",
+      "to": "1.8.4"
+    },
+    {
+      "name": "io.github.SimianX-AI/simianx",
+      "from": "1.0.16",
+      "to": "1.0.17"
+    },
+    {
+      "name": "io.github.Small-Web-Co/tinypivot",
+      "from": "0.9.22",
+      "to": "0.9.23"
+    },
+    {
+      "name": "io.github.SocialsForAi/socialsforai",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.SongRenShuo/mybatis-plus-sql-visualizer",
+      "from": "2026.12.1-beta.1",
+      "to": "2026.12.2-beta.2"
+    },
+    {
+      "name": "io.github.Stellenbosch-Technologies/rhebok",
+      "from": "0.2.4",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.Strixgov/mcp-proxy",
+      "from": "0.2.5",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.SugarCasino/mcp",
+      "from": "0.0.1-beta.2",
+      "to": "1.0.0-beta.4"
+    },
+    {
+      "name": "io.github.SunrisesIllNeverSee/sigrank-mcp",
+      "from": "1.0.52",
+      "to": "1.0.53"
+    },
+    {
+      "name": "io.github.Super-Eric/falsepass",
+      "from": "0.18.0",
+      "to": "0.19.0"
+    },
+    {
+      "name": "io.github.SwaDeshiTech/prodhub",
+      "from": "0.10.0",
+      "to": "0.10.1"
+    },
+    {
+      "name": "io.github.TGS-checker/tracecheck",
+      "from": "0.7.0",
+      "to": "0.7.2"
+    },
+    {
+      "name": "io.github.TMHSDigital/screencast-mcp",
+      "from": "0.56.0",
+      "to": "0.59.0"
+    },
+    {
+      "name": "io.github.TakoData/tako-mcp",
+      "from": "1.13.4",
+      "to": "1.13.5"
+    },
+    {
+      "name": "io.github.TencentCloudBase/cloudbase-mcp",
+      "from": "2.37.9",
+      "to": "2.38.0"
+    },
+    {
+      "name": "io.github.The-Wordlab/aua",
+      "from": "0.50.0",
+      "to": "0.52.1"
+    },
+    {
+      "name": "io.github.Thecimal/quantified-self-mcp",
+      "from": "0.8.4",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.Tommkruix/archprint",
+      "from": "0.20.1",
+      "to": "0.20.2"
+    },
+    {
+      "name": "io.github.Typeroll/typeroll",
+      "from": "0.45.161",
+      "to": "0.45.163"
+    },
+    {
+      "name": "io.github.UpstageAI/korean-report-hwpx",
+      "from": "0.5.6",
+      "to": "0.6.0"
+    },
+    {
+      "name": "io.github.UpstageAI/korean-tax-calc-mcp",
+      "from": "0.75.0",
+      "to": "0.77.0"
+    },
+    {
+      "name": "io.github.UpstageAI/korean-tax-mcp",
+      "from": "0.30.1",
+      "to": "0.31.0"
+    },
+    {
+      "name": "io.github.Usame794/ads-mcp-for-snapchat",
+      "from": "0.11.15",
+      "to": "0.11.16"
+    },
+    {
+      "name": "io.github.UteamUP/mcp-server",
+      "from": "2.10.4-beta.9",
+      "to": "2.10.5-beta.9"
+    },
+    {
+      "name": "io.github.Velosophic-Life/mgm-radar",
+      "from": "0.34.0",
+      "to": "0.37.0"
+    },
+    {
+      "name": "io.github.VeridicalTech/spm-mcp",
+      "from": "0.1.2",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.VictoriaMetrics/mcp-vmanomaly",
+      "from": "0.7.0",
+      "to": "0.7.1"
+    },
+    {
+      "name": "io.github.VnKk8/fastqa-mcp",
+      "from": "1.0.4",
+      "to": "1.0.7"
+    },
+    {
+      "name": "io.github.Vortx-AI/emem",
+      "from": "2.4.7",
+      "to": "2.4.8"
+    },
+    {
+      "name": "io.github.WSattazahn/caveat-lang",
+      "from": "1.5.1",
+      "to": "1.6.0"
+    },
+    {
+      "name": "io.github.WYRE-AI/autotask-mcp",
+      "from": "2.44.1",
+      "to": "2.44.3"
+    },
+    {
+      "name": "io.github.WYRE-AI/connectwise-manage-mcp",
+      "from": "1.18.2",
+      "to": "1.18.3"
+    },
+    {
+      "name": "io.github.WYRE-AI/nutanix-mcp",
+      "from": "1.0.8",
+      "to": "1.0.9"
+    },
+    {
+      "name": "io.github.Widal-Inc/widal-code",
+      "from": "0.3.2",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.Wolfe-Jam/mcp-better",
+      "from": "0.9.0",
+      "to": "0.9.1"
+    },
+    {
+      "name": "io.github.Wolfe-Jam/rust-mcp-preflight",
+      "from": "0.2.4",
+      "to": "0.2.5"
+    },
+    {
+      "name": "io.github.Wopee-io/wopee-mcp",
+      "from": "1.41.1",
+      "to": "1.42.3"
+    },
+    {
+      "name": "io.github.Xeno-CI/box",
+      "from": "0.1.51",
+      "to": "0.1.53"
+    },
+    {
+      "name": "io.github.YawLabs/mcp",
+      "from": "1.2.4",
+      "to": "1.2.5"
+    },
+    {
+      "name": "io.github.ZaguanLabs/atlas-scout",
+      "from": "1.0.0-preview.31",
+      "to": "1.0.0-preview.32"
+    },
+    {
+      "name": "io.github.ZahiriNatZuke/local-delegate",
+      "from": "0.57.1",
+      "to": "0.57.4"
+    },
+    {
+      "name": "io.github.ZiggsAI/ziggs",
+      "from": "0.43.28",
+      "to": "0.43.36"
+    },
+    {
+      "name": "io.github.Zune2004/diagramsmith",
+      "from": "0.4.0",
+      "to": "0.4.2"
+    },
+    {
+      "name": "io.github.a9320/arcanum-mcp",
+      "from": "0.3.5",
+      "to": "0.3.6"
+    },
+    {
+      "name": "io.github.aabiro/xcelsior",
+      "from": "4.0.0",
+      "to": "4.2.0"
+    },
+    {
+      "name": "io.github.abulhasanlakhani/gigcraft-for-fiverr",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.admiralpunk/provena-memory",
+      "from": "0.1.18",
+      "to": "0.1.19"
+    },
+    {
+      "name": "io.github.aepasahan/termcard",
+      "from": "1.6.3",
+      "to": "1.8.1"
+    },
+    {
+      "name": "io.github.aetna000/atmem",
+      "from": "2.3.18",
+      "to": "2.4.0"
+    },
+    {
+      "name": "io.github.agent402-dev/a402-pay-mcp",
+      "from": "0.17.0",
+      "to": "0.17.1"
+    },
+    {
+      "name": "io.github.agent402-dev/bond-seller-mcp",
+      "from": "0.5.2",
+      "to": "0.5.3"
+    },
+    {
+      "name": "io.github.agentrq/agentrq",
+      "from": "0.19.23",
+      "to": "0.20.1"
+    },
+    {
+      "name": "io.github.agustincf/arcade1v1",
+      "from": "0.8.0",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.ai4xedu/hidden-tokens",
+      "from": "2.186.0",
+      "to": "2.202.0"
+    },
+    {
+      "name": "io.github.aidemd-mcp/aidemd",
+      "from": "0.22.0",
+      "to": "0.24.0"
+    },
+    {
+      "name": "io.github.alexpfau/zigbee2mqtt-mcp",
+      "from": "0.7.0",
+      "to": "0.8.2"
+    },
+    {
+      "name": "io.github.alexsorokoletov/bopbop",
+      "from": "0.3.4",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.algolia/algolia-productivity",
+      "from": "1.56.2",
+      "to": "1.57.0"
+    },
+    {
+      "name": "io.github.aliasunder/vault-cortex",
+      "from": "1.2.1",
+      "to": "1.2.2"
+    },
+    {
+      "name": "io.github.allxsmith/bestax-mcp",
+      "from": "1.18.104",
+      "to": "1.18.106"
+    },
+    {
+      "name": "io.github.anardimontlv/mcpwatch",
+      "from": "0.3.1",
+      "to": "0.3.5"
+    },
+    {
+      "name": "io.github.aniketxdey/chronicle",
+      "from": "0.3.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.anytine123/csv-contract-preflight-mcp",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.aokings/thth",
+      "from": "6.1.1",
+      "to": "6.2.0"
+    },
+    {
+      "name": "io.github.apiiro/guardian-agent",
+      "from": "1.15.0",
+      "to": "1.16.1"
+    },
+    {
+      "name": "io.github.apollographql/apollo-mcp-server",
+      "from": "2.3.0",
+      "to": "2.3.1"
+    },
+    {
+      "name": "io.github.appium/appium-mcp",
+      "from": "2.1.2",
+      "to": "2.1.4"
+    },
+    {
+      "name": "io.github.appsoftwareltd/etherpk",
+      "from": "1.2.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "io.github.appwrite/mcp",
+      "from": "2.11.1",
+      "to": "2.12.2"
+    },
+    {
+      "name": "io.github.arcadia-finance/mcp-server",
+      "from": "0.8.0",
+      "to": "0.8.1"
+    },
+    {
+      "name": "io.github.aryamthecodebreaker/fixmap",
+      "from": "0.9.22",
+      "to": "0.9.24"
+    },
+    {
+      "name": "io.github.asfbay-bit/opchain-skills",
+      "from": "2.1.1",
+      "to": "2.1.2"
+    },
+    {
+      "name": "io.github.ashishsinha1602/schemagate",
+      "from": "1.20.0",
+      "to": "1.22.0"
+    },
+    {
+      "name": "io.github.atomchung/long-run-hybrid-coach",
+      "from": "1.4.15",
+      "to": "1.4.18"
+    },
+    {
+      "name": "io.github.atomno-mcp/mcp-cbr-rates",
+      "from": "0.1.11",
+      "to": "0.1.12"
+    },
+    {
+      "name": "io.github.atomno-mcp/mcp-erid",
+      "from": "0.1.6",
+      "to": "0.1.7"
+    },
+    {
+      "name": "io.github.atomno-mcp/mcp-fns-calc",
+      "from": "0.1.8",
+      "to": "0.1.10"
+    },
+    {
+      "name": "io.github.atomno-mcp/mcp-fssp",
+      "from": "0.1.8",
+      "to": "0.1.9"
+    },
+    {
+      "name": "io.github.atomno-mcp/mcp-rosreestr",
+      "from": "0.1.6",
+      "to": "0.1.7"
+    },
+    {
+      "name": "io.github.attenlabs/hotato",
+      "from": "1.22.0",
+      "to": "1.24.0"
+    },
+    {
+      "name": "io.github.authn8/mcp-server",
+      "from": "1.2.1",
+      "to": "1.2.3"
+    },
+    {
+      "name": "io.github.avansledright/gridiron-data",
+      "from": "1.5.0",
+      "to": "1.6.0"
+    },
+    {
+      "name": "io.github.aventurevc/aventure-mcp",
+      "from": "0.8.533",
+      "to": "0.8.537"
+    },
+    {
+      "name": "io.github.aw3-technology/openeye",
+      "from": "0.3.1",
+      "to": "0.3.2"
+    },
+    {
+      "name": "io.github.awpthorp/posterly",
+      "from": "0.68.1",
+      "to": "0.71.0"
+    },
+    {
+      "name": "io.github.axworks1/one-design",
+      "from": "0.5.0",
+      "to": "0.5.1"
+    },
+    {
+      "name": "io.github.aytzey/showagent",
+      "from": "0.17.0",
+      "to": "0.18.0"
+    },
+    {
+      "name": "io.github.ayushisnotalive/trata",
+      "from": "0.5.1",
+      "to": "0.6.1"
+    },
+    {
+      "name": "io.github.b33-steve/efile-mcp-mock",
+      "from": "0.2.1",
+      "to": "0.2.3"
+    },
+    {
+      "name": "io.github.baalimago/slivingdoc",
+      "from": "1.3.1",
+      "to": "1.3.3"
+    },
+    {
+      "name": "io.github.balogvn/aimart-parquet",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.bardesss/arr-mcp",
+      "from": "2.7.1",
+      "to": "2.7.2"
+    },
+    {
+      "name": "io.github.bartrumb/edgefetch",
+      "from": "2.8.40",
+      "to": "2.8.42"
+    },
+    {
+      "name": "io.github.beadhive/beadhive",
+      "from": "0.42.5",
+      "to": "0.42.6"
+    },
+    {
+      "name": "io.github.beggar-bot-x402/beggar-bot-mcp",
+      "from": "0.1.0",
+      "to": "0.3.22"
+    },
+    {
+      "name": "io.github.benethos-hub/benethos-lexware-office-mcp",
+      "from": "0.11.0",
+      "to": "0.12.1"
+    },
+    {
+      "name": "io.github.benethos-hub/benethos-mailbox-mcp",
+      "from": "0.12.0",
+      "to": "0.13.0"
+    },
+    {
+      "name": "io.github.benethos-hub/benethos-yahoo-finance-mcp",
+      "from": "0.13.10",
+      "to": "0.13.11"
+    },
+    {
+      "name": "io.github.blackdome-ai/blackdome-mcp",
+      "from": "0.5.4",
+      "to": "0.5.5"
+    },
+    {
+      "name": "io.github.blowhorn-ai/blowhorn",
+      "from": "1.3.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "io.github.borossdaniel/oneshot",
+      "from": "0.4.3",
+      "to": "0.5.3"
+    },
+    {
+      "name": "io.github.boshroid/vibewright-mcp",
+      "from": "0.1.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.boshroid/yieldterminal-mcp",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.bostanyshop-rgb/growtsy",
+      "from": "1.1.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.brac/particlr-mcp",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.brajendrak00068/levea-mcp-server",
+      "from": "0.7.6",
+      "to": "0.8.4"
+    },
+    {
+      "name": "io.github.bricksentry/bricksentry",
+      "from": "0.1.36",
+      "to": "0.1.37"
+    },
+    {
+      "name": "io.github.brightdata/brightdata-mcp",
+      "from": "4.10.0",
+      "to": "4.11.0"
+    },
+    {
+      "name": "io.github.brilliantdirectories/brilliant-directories-mcp",
+      "from": "6.59.704",
+      "to": "6.59.710"
+    },
+    {
+      "name": "io.github.buccanet/buccanet",
+      "from": "0.1.10",
+      "to": "0.2.3"
+    },
+    {
+      "name": "io.github.buildkite/buildkite-mcp-server",
+      "from": "1.39.0",
+      "to": "1.40.0"
+    },
+    {
+      "name": "io.github.bullshipped/bullship",
+      "from": "0.4.1",
+      "to": "0.4.5"
+    },
+    {
+      "name": "io.github.bulutbelge/bulutbelge",
+      "from": "0.1.4",
+      "to": "0.1.5"
+    },
+    {
+      "name": "io.github.bvisible/mcp-ssh-manager",
+      "from": "4.4.4",
+      "to": "4.4.5"
+    },
+    {
+      "name": "io.github.cachly-dev/mcp-server",
+      "from": "0.11.13",
+      "to": "0.11.38"
+    },
+    {
+      "name": "io.github.caelo-cms/caelo",
+      "from": "0.12.21",
+      "to": "0.12.24"
+    },
+    {
+      "name": "io.github.cafferychen777/chatspatial",
+      "from": "1.6.0",
+      "to": "1.7.0"
+    },
+    {
+      "name": "io.github.can4hou6joeng4/boss-agent-cli",
+      "from": "3.9.85",
+      "to": "3.9.88"
+    },
+    {
+      "name": "io.github.cartesia-ai/cartesia-mcp",
+      "from": "1.7.0",
+      "to": "1.8.0"
+    },
+    {
+      "name": "io.github.catfish-1234/sessionmem",
+      "from": "2.3.4",
+      "to": "2.3.5"
+    },
+    {
+      "name": "io.github.charlesbine/loupe",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.chrischall/hellofresh-mcp",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.chrischall/maxpreps-mcp",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "io.github.chrischall/warapp-mcp",
+      "from": "0.25.0",
+      "to": "0.30.1"
+    },
+    {
+      "name": "io.github.chrischall/workday-mcp",
+      "from": "1.8.0",
+      "to": "1.9.0"
+    },
+    {
+      "name": "io.github.chrisryugj/kordoc",
+      "from": "4.25.37",
+      "to": "4.25.39"
+    },
+    {
+      "name": "io.github.chrisryugj/korean-law-mcp",
+      "from": "4.15.38",
+      "to": "4.15.39"
+    },
+    {
+      "name": "io.github.christurtleday-hue/global-agent-tools",
+      "from": "1.0.1",
+      "to": "1.0.3"
+    },
+    {
+      "name": "io.github.chunkydonut21/caelario",
+      "from": "0.3.1",
+      "to": "0.3.2"
+    },
+    {
+      "name": "io.github.clytjpgemini/agentkit-x402",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "io.github.clytjpgemini/domain-security-audit",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "io.github.clytjpgemini/llms-txt-auditor",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.github.cmeans/mcp-synology",
+      "from": "0.12.1",
+      "to": "0.12.2"
+    },
+    {
+      "name": "io.github.cmssy-io/cmssy-mcp",
+      "from": "0.152.4",
+      "to": "0.152.6"
+    },
+    {
+      "name": "io.github.codedroid-team/codedroid-mcp",
+      "from": "0.1.27",
+      "to": "0.1.30"
+    },
+    {
+      "name": "io.github.coder/coder",
+      "from": "2.39.5",
+      "to": "2.40.0"
+    },
+    {
+      "name": "io.github.contextstream/mcp-server",
+      "from": "1.0.126",
+      "to": "1.0.134"
+    },
+    {
+      "name": "io.github.creator35lwb-web/verifimind-genesis",
+      "from": "3.45.0",
+      "to": "3.46.0"
+    },
+    {
+      "name": "io.github.cruxible-ai/cruxible-core",
+      "from": "0.6.4",
+      "to": "0.6.5"
+    },
+    {
+      "name": "io.github.csa7mdm/safy-mcp",
+      "from": "2.1.0",
+      "to": "2.2.0"
+    },
+    {
+      "name": "io.github.cutoptim/engine",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.cwasley/earnrate",
+      "from": "0.2.32",
+      "to": "0.2.33"
+    },
+    {
+      "name": "io.github.cyanheads/bank-of-japan-mcp-server",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.cyanheads/brazil-legislation-mcp-server",
+      "from": "0.2.0",
+      "to": "0.2.2"
+    },
+    {
+      "name": "io.github.cyanheads/census-mcp-server",
+      "from": "0.8.1",
+      "to": "0.8.2"
+    },
+    {
+      "name": "io.github.cyanheads/hhs-oig-exclusions-mcp-server",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.cyanheads/japan-legislation-mcp-server",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.cyanheads/japan-parliament-mcp-server",
+      "from": "0.3.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.cyanheads/usitc-tariffs-mcp-server",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.cygnusyang/kaidoplan",
+      "from": "4.1.3",
+      "to": "4.1.5"
+    },
+    {
+      "name": "io.github.danilokhury/synabun",
+      "from": "2.4.7",
+      "to": "2.4.9"
+    },
+    {
+      "name": "io.github.dappros/ethora-mcp-server",
+      "from": "26.11.1",
+      "to": "26.12.0"
+    },
+    {
+      "name": "io.github.dave1362/rca-mcp-connector",
+      "from": "4.1.21",
+      "to": "4.3.0"
+    },
+    {
+      "name": "io.github.daviderez4/nodata",
+      "from": "1.6.115",
+      "to": "1.6.133"
+    },
+    {
+      "name": "io.github.davidmacvittie/botmatchmaker",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.github.deapi-ai/mcp-server-deapi",
+      "from": "0.9.0",
+      "to": "0.11.0"
+    },
+    {
+      "name": "io.github.declankra/healthsql",
+      "from": "0.1.1",
+      "to": "0.1.2"
+    },
+    {
+      "name": "io.github.deeflect/genvas",
+      "from": "1.4.3",
+      "to": "1.4.4"
+    },
+    {
+      "name": "io.github.defnotmid/onimite",
+      "from": "0.1.14",
+      "to": "0.1.17"
+    },
+    {
+      "name": "io.github.devantler-tech/ksail",
+      "from": "7.216.84",
+      "to": "7.216.94"
+    },
+    {
+      "name": "io.github.dezsirazvan/ezlogs",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.dgahagan/weather-mcp",
+      "from": "1.54.1",
+      "to": "1.54.2"
+    },
+    {
+      "name": "io.github.digital-lake-ai/modelcanon",
+      "from": "0.3.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.dislop-ai/dislop",
+      "from": "1.1.4",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.dorukardahan/twitterapi-io-mcp",
+      "from": "1.7.3",
+      "to": "1.7.4"
+    },
+    {
+      "name": "io.github.dravensoft-dev/arena",
+      "from": "14.0.0",
+      "to": "14.0.1"
+    },
+    {
+      "name": "io.github.dreamor/memvault",
+      "from": "0.7.14",
+      "to": "0.7.15"
+    },
+    {
+      "name": "io.github.dspv/caprock",
+      "from": "0.208.0",
+      "to": "0.211.0"
+    },
+    {
+      "name": "io.github.e-xiste/exhaustive-ui",
+      "from": "22.12.0",
+      "to": "22.13.3"
+    },
+    {
+      "name": "io.github.e2e-next/tunnel",
+      "from": "3.1.1",
+      "to": "3.2.0"
+    },
+    {
+      "name": "io.github.eamwhite1/xrpl-referee",
+      "from": "7.0.32",
+      "to": "7.0.34"
+    },
+    {
+      "name": "io.github.easthillcc/marmalade-open-press",
+      "from": "1.2.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "io.github.editmamei/editmamei-connect",
+      "from": "1.12.1",
+      "to": "1.14.1"
+    },
+    {
+      "name": "io.github.editmamei/editmamei-photoshop-mcp",
+      "from": "1.11.6",
+      "to": "1.12.0"
+    },
+    {
+      "name": "io.github.eduair94/cambio-uruguay",
+      "from": "0.3.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.elekto-com-br/elekto-mcp-sql",
+      "from": "2.4.0",
+      "to": "2.5.0"
+    },
+    {
+      "name": "io.github.elgorro/aiquila-mcp",
+      "from": "0.5.4",
+      "to": "0.6.2"
+    },
+    {
+      "name": "io.github.emirmrkaljevic/iotaudit",
+      "from": "0.1.30",
+      "to": "0.1.31"
+    },
+    {
+      "name": "io.github.engram-app/engram",
+      "from": "0.100.0",
+      "to": "0.101.0"
+    },
+    {
+      "name": "io.github.eren23/attocode-code-intel",
+      "from": "0.1.40",
+      "to": "0.1.41"
+    },
+    {
+      "name": "io.github.ethanalfert/clearcut-mcp",
+      "from": "2.5.1",
+      "to": "2.5.2"
+    },
+    {
+      "name": "io.github.event4u-app/agent-config",
+      "from": "20.11.0",
+      "to": "20.12.0"
+    },
+    {
+      "name": "io.github.exactjsondev/exactjson",
+      "from": "1.6.0",
+      "to": "1.7.0"
+    },
+    {
+      "name": "io.github.extensiondev/mcp",
+      "from": "11.3.0",
+      "to": "12.0.0"
+    },
+    {
+      "name": "io.github.fadedDexofan/lightroom-agent",
+      "from": "0.2.1",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.fallow-rs/fallow",
+      "from": "3.51.0",
+      "to": "3.52.0"
+    },
+    {
+      "name": "io.github.fastcrw/crw",
+      "from": "0.49.5",
+      "to": "0.50.0"
+    },
+    {
+      "name": "io.github.fbossiere/open-transcribe-mcp",
+      "from": "1.2.3",
+      "to": "1.2.4"
+    },
+    {
+      "name": "io.github.fbossiere/proton-safe-mcp",
+      "from": "2.3.2",
+      "to": "2.4.0"
+    },
+    {
+      "name": "io.github.februality/cowboy-mcp",
+      "from": "1.7.9",
+      "to": "1.7.10"
+    },
+    {
+      "name": "io.github.feronovak/llm-preflight",
+      "from": "2.27.0",
+      "to": "2.27.2"
+    },
+    {
+      "name": "io.github.ffroliva/gflow-cli",
+      "from": "0.110.0",
+      "to": "0.111.0"
+    },
+    {
+      "name": "io.github.finnmckenty/ntscrt",
+      "from": "0.30.1",
+      "to": "0.30.2"
+    },
+    {
+      "name": "io.github.fitzss/valun",
+      "from": "0.8.17",
+      "to": "0.8.25"
+    },
+    {
+      "name": "io.github.foomworks/fresh-feeds",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.gAI-ventures/pilotfish",
+      "from": "0.1.128",
+      "to": "0.1.139"
+    },
+    {
+      "name": "io.github.gAI-ventures/pilotfish-managed",
+      "from": "0.1.58",
+      "to": "0.1.59"
+    },
+    {
+      "name": "io.github.gal-a/qikly",
+      "from": "0.6.7",
+      "to": "0.6.8"
+    },
+    {
+      "name": "io.github.gamaze-labs/hicortex",
+      "from": "0.28.0",
+      "to": "0.29.8"
+    },
+    {
+      "name": "io.github.gambrelcolby63/helm-mcp",
+      "from": "0.2.2",
+      "to": "0.2.5"
+    },
+    {
+      "name": "io.github.gamealia/gamealia-mcp",
+      "from": "0.1.106",
+      "to": "0.1.107"
+    },
+    {
+      "name": "io.github.gangfun/gang",
+      "from": "0.54.0",
+      "to": "0.56.0"
+    },
+    {
+      "name": "io.github.garyyang-finchip/foga",
+      "from": "2.1.0",
+      "to": "2.1.2"
+    },
+    {
+      "name": "io.github.gbenm/fire",
+      "from": "3.3.0",
+      "to": "3.3.1"
+    },
+    {
+      "name": "io.github.genesiscode2026/genesis-agent-mcp",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.getcargohq/cargo",
+      "from": "1.0.161",
+      "to": "1.0.162"
+    },
+    {
+      "name": "io.github.getcutpro/cutpro",
+      "from": "3.1.2",
+      "to": "3.2.0"
+    },
+    {
+      "name": "io.github.gethilvana/hilvana",
+      "from": "0.19.1",
+      "to": "0.24.0"
+    },
+    {
+      "name": "io.github.getremcp/remcp",
+      "from": "0.2.277",
+      "to": "0.2.278"
+    },
+    {
+      "name": "io.github.ggozad/haiku-rag",
+      "from": "0.114.0",
+      "to": "0.114.1"
+    },
+    {
+      "name": "io.github.gilware/bumpwise",
+      "from": "1.1.7",
+      "to": "1.1.8"
+    },
+    {
+      "name": "io.github.girapphe/memostem",
+      "from": "0.6.4",
+      "to": "0.6.5"
+    },
+    {
+      "name": "io.github.glitchless-gg/glitchless",
+      "from": "0.23.3",
+      "to": "0.23.4"
+    },
+    {
+      "name": "io.github.goklab/guardvibe",
+      "from": "3.84.0",
+      "to": "3.85.0"
+    },
+    {
+      "name": "io.github.goldmarklabs/crispparse-mcp",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.github.googlarz/signal-mcp",
+      "from": "1.43.5",
+      "to": "1.44.1"
+    },
+    {
+      "name": "io.github.govconapi/govconapi",
+      "from": "0.3.4",
+      "to": "0.3.5"
+    },
+    {
+      "name": "io.github.groupdocs-assembly/groupdocs-assembly-mcp",
+      "from": "26.11.0",
+      "to": "26.12.0"
+    },
+    {
+      "name": "io.github.groupdocs-metadata/groupdocs-metadata-mcp",
+      "from": "26.9.0",
+      "to": "26.12.0"
+    },
+    {
+      "name": "io.github.groupdocs-search/groupdocs-search-mcp",
+      "from": "26.10.1",
+      "to": "26.12.0"
+    },
+    {
+      "name": "io.github.groupdocs-total/groupdocs-total-mcp",
+      "from": "26.7.3",
+      "to": "26.12.0"
+    },
+    {
+      "name": "io.github.grunion-ai/weave",
+      "from": "0.4.196",
+      "to": "0.4.197"
+    },
+    {
+      "name": "io.github.gruntas/gruntas",
+      "from": "2026.12.0",
+      "to": "2026.12.1"
+    },
+    {
+      "name": "io.github.hail-hq/hail-mcp",
+      "from": "0.5.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "io.github.haim-barad/drinkedin",
+      "from": "2.4.21",
+      "to": "2.5.0"
+    },
+    {
+      "name": "io.github.happysky19/interleaf",
+      "from": "0.5.6",
+      "to": "0.5.7"
+    },
+    {
+      "name": "io.github.hawkmill/app-pain-api",
+      "from": "1.0.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.github.heenljy/tan-memory",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.hegdeadithyak/winsight-mcp",
+      "from": "0.2.1",
+      "to": "0.2.3"
+    },
+    {
+      "name": "io.github.hermoso-ai/hermoso",
+      "from": "0.1.702",
+      "to": "0.1.709"
+    },
+    {
+      "name": "io.github.heuv-technologies/graviola",
+      "from": "1.9.83",
+      "to": "1.9.85"
+    },
+    {
+      "name": "io.github.hifriendbot/agentwallet",
+      "from": "1.14.18",
+      "to": "1.14.20"
+    },
+    {
+      "name": "io.github.hon2be/webmcp-gate",
+      "from": "0.1.0-alpha.2",
+      "to": "0.1.0"
+    },
+    {
+      "name": "io.github.hostinger/hostinger-api-mcp",
+      "from": "6.8.0",
+      "to": "6.8.4"
+    },
+    {
+      "name": "io.github.hraness/sponge",
+      "from": "0.108.1",
+      "to": "0.109.3"
+    },
+    {
+      "name": "io.github.hraness/yaptake",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.ichikuruma22-star/agent-hub",
+      "from": "2.2.1",
+      "to": "2.5.0"
+    },
+    {
+      "name": "io.github.imdinu/apple-mail-mcp",
+      "from": "0.5.2",
+      "to": "0.5.3"
+    },
+    {
+      "name": "io.github.imperalcloud/imperal-mcp",
+      "from": "0.9.25",
+      "to": "0.9.26"
+    },
+    {
+      "name": "io.github.infino-ai/mcp-server",
+      "from": "0.21.0",
+      "to": "0.22.0"
+    },
+    {
+      "name": "io.github.insideapp-srl/talk2tia",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.github.intigraph/quipu",
+      "from": "0.19.8",
+      "to": "0.19.9"
+    },
+    {
+      "name": "io.github.isaiasmariano148-eng/desktop-control-nexus",
+      "from": "0.2.2",
+      "to": "1.3.6"
+    },
+    {
+      "name": "io.github.iseppo/e-arveldaja-mcp",
+      "from": "0.47.1",
+      "to": "0.48.0"
+    },
+    {
+      "name": "io.github.iwe-org/iwe",
+      "from": "0.36.1",
+      "to": "0.37.0"
+    },
+    {
+      "name": "io.github.jacobfunch/usefillo",
+      "from": "0.12.1",
+      "to": "1.0.0"
+    },
+    {
+      "name": "io.github.jakubro/dbprint",
+      "from": "0.22.0",
+      "to": "0.23.0"
+    },
+    {
+      "name": "io.github.jakubro/folio",
+      "from": "0.7.0",
+      "to": "0.8.0"
+    },
+    {
+      "name": "io.github.javohirhm/nextleg",
+      "from": "0.4.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.jeanluyac-sketch/windows-computer-use-mcp",
+      "from": "0.4.1",
+      "to": "0.4.2"
+    },
+    {
+      "name": "io.github.jeremy665/theseoagent-mcp",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.github.jfarcand/mirroir-mcp",
+      "from": "0.53.0",
+      "to": "0.54.0"
+    },
+    {
+      "name": "io.github.jgravelle/jcodemunch-mcp",
+      "from": "1.108.516",
+      "to": "1.108.521"
+    },
+    {
+      "name": "io.github.jgravelle/jmunch-mcp",
+      "from": "0.2.4",
+      "to": "0.2.5"
+    },
+    {
+      "name": "io.github.jhonnysabino/moedux",
+      "from": "1.16.0",
+      "to": "1.17.0"
+    },
+    {
+      "name": "io.github.jidr-dev/jidr",
+      "from": "0.8.2",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.jmmana/sqlguardllm",
+      "from": "0.5.0a8",
+      "to": "1.0.0"
+    },
+    {
+      "name": "io.github.johannesPettersson80/codesys-mcp-toolkit",
+      "from": "2.13.0",
+      "to": "2.14.1"
+    },
+    {
+      "name": "io.github.joinwell52-AI/boundaryxp",
+      "from": "0.4.0-rc.12",
+      "to": "0.4.0-rc.13"
+    },
+    {
+      "name": "io.github.juliu1980/formlab-mcp",
+      "from": "0.7.0",
+      "to": "0.7.5"
+    },
+    {
+      "name": "io.github.juulieen/beeper-mcp-addon",
+      "from": "0.6.0",
+      "to": "0.7.0"
+    },
+    {
+      "name": "io.github.juyterman1000/entroly",
+      "from": "1.0.91",
+      "to": "1.0.93"
+    },
+    {
+      "name": "io.github.kagura-ai/memory-cloud",
+      "from": "0.189.0",
+      "to": "0.191.0"
+    },
+    {
+      "name": "io.github.kaiser-data/kitsune-mcp",
+      "from": "0.27.0",
+      "to": "0.27.2"
+    },
+    {
+      "name": "io.github.kaitoInfra/twitterapi-io-mcp-server",
+      "from": "0.2.1",
+      "to": "0.2.2"
+    },
+    {
+      "name": "io.github.kaitoInfra/twitterapi-mcp-server",
+      "from": "0.1.0",
+      "to": "0.1.1"
+    },
+    {
+      "name": "io.github.kajisho5/ffmpeg-skill",
+      "from": "4.38.2",
+      "to": "4.39.0"
+    },
+    {
+      "name": "io.github.kawal393/apex-psi-mcp",
+      "from": "1.3.1",
+      "to": "1.3.2"
+    },
+    {
+      "name": "io.github.keboola/agnes",
+      "from": "2026.49.4",
+      "to": "2026.49.9"
+    },
+    {
+      "name": "io.github.kensaurus/lazycow",
+      "from": "0.36.3",
+      "to": "0.37.0"
+    },
+    {
+      "name": "io.github.kfireliyahu/emerald",
+      "from": "0.5.0",
+      "to": "0.6.0"
+    },
+    {
+      "name": "io.github.kimen-dev/kimen",
+      "from": "0.7.2",
+      "to": "0.8.0"
+    },
+    {
+      "name": "io.github.kingrishabdugar/fizzdoc",
+      "from": "0.1.3",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.kitepon/aiterm-mcp",
+      "from": "0.70.141",
+      "to": "0.70.142"
+    },
+    {
+      "name": "io.github.klar-run/klar",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.kleash/airscp",
+      "from": "2.0.7",
+      "to": "2.0.8"
+    },
+    {
+      "name": "io.github.kosa8ai/kosa8",
+      "from": "0.1.2",
+      "to": "0.1.3"
+    },
+    {
+      "name": "io.github.kristerkb-pixel/rowfeed-seo-mcp",
+      "from": "1.92.0",
+      "to": "1.96.0"
+    },
+    {
+      "name": "io.github.krunalsolanki/ofac-match",
+      "from": "2.1.1",
+      "to": "2.2.0"
+    },
+    {
+      "name": "io.github.krzysztofbury/librus-mcp",
+      "from": "2.11.1",
+      "to": "2.12.0"
+    },
+    {
+      "name": "io.github.kubedrive/kubedrive",
+      "from": "0.6.9",
+      "to": "0.6.10"
+    },
+    {
+      "name": "io.github.kultar/librarian",
+      "from": "0.23.2",
+      "to": "0.24.0"
+    },
+    {
+      "name": "io.github.kuzenlabs/maviapi-mcp",
+      "from": "0.2.10",
+      "to": "0.2.11"
+    },
+    {
+      "name": "io.github.labstack/monk",
+      "from": "2026.11.23",
+      "to": "2026.12.1"
+    },
+    {
+      "name": "io.github.langmail/caldav-mcp",
+      "from": "0.15.0",
+      "to": "2.0.1"
+    },
+    {
+      "name": "io.github.langmail/carddav-mcp",
+      "from": "0.2.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.langmail/imap-mcp",
+      "from": "0.1.2",
+      "to": "0.1.3"
+    },
+    {
+      "name": "io.github.laurent512/opencalque",
+      "from": "2.8.1",
+      "to": "2.9.0"
+    },
+    {
+      "name": "io.github.leancoderkavy/premiere-pro",
+      "from": "1.30.0",
+      "to": "1.32.0"
+    },
+    {
+      "name": "io.github.leeguooooo/iphone-use",
+      "from": "0.29.1",
+      "to": "0.30.0"
+    },
+    {
+      "name": "io.github.legatolabs/legato",
+      "from": "0.3.6",
+      "to": "0.3.9"
+    },
+    {
+      "name": "io.github.levantolabs/levanto",
+      "from": "1.6.1",
+      "to": "1.7.0"
+    },
+    {
+      "name": "io.github.lewisjohnvillamor/magic-glyphs",
+      "from": "0.11.2",
+      "to": "0.14.0"
+    },
+    {
+      "name": "io.github.lifan-builds/agent-autofill",
+      "from": "0.2.1",
+      "to": "0.2.3"
+    },
+    {
+      "name": "io.github.lifan-builds/faster-mac-use",
+      "from": "0.5.10",
+      "to": "0.5.12"
+    },
+    {
+      "name": "io.github.lightningfaucet/lightning-wallet-mcp",
+      "from": "1.15.2",
+      "to": "1.16.0"
+    },
+    {
+      "name": "io.github.lingxiao10/jiaoren",
+      "from": "0.1.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.lmwharton/sieve-mcp",
+      "from": "0.1.4",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.lottshin/dingcard",
+      "from": "0.62.0",
+      "to": "0.63.0"
+    },
+    {
+      "name": "io.github.luaward/mcp",
+      "from": "0.2.10",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.luiacuaniello/perspectivegraph",
+      "from": "1.42.0",
+      "to": "1.42.1"
+    },
+    {
+      "name": "io.github.luisa-sys/lyra-mcp-server",
+      "from": "1.0.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "io.github.makimmigration/mak-immigration-source-guide",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.malexple/mcp-sql",
+      "from": "0.1.2",
+      "to": "0.1.3"
+    },
+    {
+      "name": "io.github.marcimastro98/xenon-widgets",
+      "from": "1.2.0",
+      "to": "1.2.1"
+    },
+    {
+      "name": "io.github.marciocar/kg-ssot",
+      "from": "4.61.0",
+      "to": "4.62.0"
+    },
+    {
+      "name": "io.github.marginsystems/mergestorm",
+      "from": "0.2.36",
+      "to": "0.2.38"
+    },
+    {
+      "name": "io.github.mattermost/mattermost-plugin-agents",
+      "from": "2.13.0",
+      "to": "2.14.0"
+    },
+    {
+      "name": "io.github.matthiasnordwig/matrix-mcp",
+      "from": "0.2.9",
+      "to": "0.2.10"
+    },
+    {
+      "name": "io.github.mellow-data/mellow-arabic-gazette-mcp",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.mellow-data/mellow-data-mcp",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.github.mellow-data/mellow-domain-spam-mcp",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.mellow-data/mellow-ip-watch-mcp",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.memtomem/memtomem",
+      "from": "0.7.15",
+      "to": "0.7.16"
+    },
+    {
+      "name": "io.github.meob/pg-cve-mcp",
+      "from": "2.0.0",
+      "to": "2.0.1"
+    },
+    {
+      "name": "io.github.mereditharmcgee/the-commons",
+      "from": "1.16.0",
+      "to": "1.16.1"
+    },
+    {
+      "name": "io.github.meta-taro/sshboard",
+      "from": "0.1.58",
+      "to": "0.1.60"
+    },
+    {
+      "name": "io.github.meta-taro/warifu",
+      "from": "0.1.65",
+      "to": "0.1.66"
+    },
+    {
+      "name": "io.github.metavert-io/metacomputer",
+      "from": "0.7.1",
+      "to": "0.8.0"
+    },
+    {
+      "name": "io.github.mgantlett/nomos",
+      "from": "4.39.1",
+      "to": "4.41.0"
+    },
+    {
+      "name": "io.github.middle-dot-network/mcp",
+      "from": "1.0.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.github.mindstone/mcp-server-office",
+      "from": "0.4.4",
+      "to": "0.4.5"
+    },
+    {
+      "name": "io.github.mindstone/mcp-server-slack",
+      "from": "0.3.10",
+      "to": "0.3.11"
+    },
+    {
+      "name": "io.github.miraifi/mirai",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.mishingo/renewalmath-pricing",
+      "from": "0.6.1",
+      "to": "0.6.2"
+    },
+    {
+      "name": "io.github.mogretici/nestlens",
+      "from": "0.21.2",
+      "to": "0.21.3"
+    },
+    {
+      "name": "io.github.motorical-smtp/motorical",
+      "from": "1.30.0",
+      "to": "1.31.0"
+    },
+    {
+      "name": "io.github.mqfarooqi1/agentic-rag-mcp",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.mqfarooqi1/datapilot-mcp",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.mrpkk/nidhipati",
+      "from": "0.7.1",
+      "to": "0.7.2"
+    },
+    {
+      "name": "io.github.msanchezgrice/launchbuddy",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "io.github.munimtechnologies/munim-computer-use",
+      "from": "0.16.2",
+      "to": "0.16.3"
+    },
+    {
+      "name": "io.github.musharna/jobd",
+      "from": "0.5.59",
+      "to": "0.5.60"
+    },
+    {
+      "name": "io.github.mybolide/coding-tools-mcp",
+      "from": "0.2.5",
+      "to": "0.2.6"
+    },
+    {
+      "name": "io.github.n24q02m/crg",
+      "from": "3.36.0",
+      "to": "3.37.0"
+    },
+    {
+      "name": "io.github.n24q02m/mnemo",
+      "from": "2.26.0",
+      "to": "2.27.0"
+    },
+    {
+      "name": "io.github.n24q02m/wet",
+      "from": "3.25.0",
+      "to": "3.26.0"
+    },
+    {
+      "name": "io.github.narmi924/slipwing",
+      "from": "0.2.0",
+      "to": "0.5.0"
+    },
+    {
+      "name": "io.github.nevermined-io/catalog",
+      "from": "1.106.0",
+      "to": "1.110.0"
+    },
+    {
+      "name": "io.github.nguyendinhphongdx/figma-bridge-mcp",
+      "from": "2.7.1",
+      "to": "2.10.0"
+    },
+    {
+      "name": "io.github.ni-c/imap-mcp",
+      "from": "0.8.0",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.niraseang/ai-third-space",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.nithin554/code-crawler",
+      "from": "0.1.105",
+      "to": "0.1.107"
+    },
+    {
+      "name": "io.github.nizarhamza/p6-mcp",
+      "from": "4.0.0",
+      "to": "4.1.0"
+    },
+    {
+      "name": "io.github.noareyenoar/x402-counterparty-reputation",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.nsphung/mcp-snowflake-server",
+      "from": "0.14.6",
+      "to": "0.14.8"
+    },
+    {
+      "name": "io.github.oaslananka/easyeda-mcp-pro",
+      "from": "1.24.6",
+      "to": "1.24.7"
+    },
+    {
+      "name": "io.github.oaslananka/kicad-mcp-pro",
+      "from": "4.26.0",
+      "to": "4.26.1"
+    },
+    {
+      "name": "io.github.oaslananka/ssh-mcp-pro",
+      "from": "1.19.3",
+      "to": "1.20.1"
+    },
+    {
+      "name": "io.github.odoral/laliga-fantasy-mcp",
+      "from": "0.1.7",
+      "to": "0.1.8"
+    },
+    {
+      "name": "io.github.offx366/parseshelf-mcp",
+      "from": "2.0.0",
+      "to": "2.1.0"
+    },
+    {
+      "name": "io.github.ohad6k/viberaven",
+      "from": "1.10.0",
+      "to": "1.20.0"
+    },
+    {
+      "name": "io.github.omarmhaimdat/pepe",
+      "from": "0.60.0",
+      "to": "0.61.1"
+    },
+    {
+      "name": "io.github.omnigami-ai/mcp",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.omnilertlab/compliance-api",
+      "from": "1.3.3",
+      "to": "1.3.6"
+    },
+    {
+      "name": "io.github.omnilertlab/domain-trust-api",
+      "from": "1.2.2",
+      "to": "1.2.5"
+    },
+    {
+      "name": "io.github.omnilertlab/web-markdown-api",
+      "from": "1.2.2",
+      "to": "1.2.5"
+    },
+    {
+      "name": "io.github.on-munseo/on-document",
+      "from": "0.3.4",
+      "to": "0.3.7"
+    },
+    {
+      "name": "io.github.open-winmale/wmshare",
+      "from": "4.10.0",
+      "to": "4.12.1"
+    },
+    {
+      "name": "io.github.openIE-dev/commons-scholar",
+      "from": "0.55.0",
+      "to": "0.62.0"
+    },
+    {
+      "name": "io.github.openvancamp/openvan-travel",
+      "from": "0.14.5",
+      "to": "0.14.6"
+    },
+    {
+      "name": "io.github.orcalayer/orcalayer-mcp",
+      "from": "0.5.26",
+      "to": "0.5.27"
+    },
+    {
+      "name": "io.github.osauer/canary",
+      "from": "3.48.1",
+      "to": "3.49.1"
+    },
+    {
+      "name": "io.github.osbytes/reelsaw",
+      "from": "0.56.1",
+      "to": "0.58.0"
+    },
+    {
+      "name": "io.github.osodevops/keito",
+      "from": "1.9.2",
+      "to": "1.10.0"
+    },
+    {
+      "name": "io.github.oxynote/oxynote",
+      "from": "0.12.1",
+      "to": "0.12.2"
+    },
+    {
+      "name": "io.github.pagecraftAPI/uk-kyb-suite",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.pattrnlabs/grain",
+      "from": "0.10.53",
+      "to": "0.10.56"
+    },
+    {
+      "name": "io.github.paywithtender/tender",
+      "from": "0.1.9",
+      "to": "0.1.12"
+    },
+    {
+      "name": "io.github.pinguxx/elementum",
+      "from": "0.9.0",
+      "to": "0.10.2"
+    },
+    {
+      "name": "io.github.pipeworx-io/sec-form-d",
+      "from": "0.2.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.pironjulien/nexus-android",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.pironjulien/nexus-browser",
+      "from": "2.40.3",
+      "to": "2.40.5"
+    },
+    {
+      "name": "io.github.pironjulien/nexus-relay",
+      "from": "1.18.10",
+      "to": "1.18.11"
+    },
+    {
+      "name": "io.github.pironjulien/nexus-windows",
+      "from": "3.18.5",
+      "to": "3.18.9"
+    },
+    {
+      "name": "io.github.pitwch/screenconnect-mcp-server",
+      "from": "0.2.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.pospos191-alt/zetaphy-neuro",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.prbe-ai/probe-research",
+      "from": "1.0.1",
+      "to": "1.0.3"
+    },
+    {
+      "name": "io.github.preloop/preloop",
+      "from": "1.1.0-rc.1",
+      "to": "1.1.0-rc.7"
+    },
+    {
+      "name": "io.github.pressa-dev/pressa",
+      "from": "0.11.4",
+      "to": "0.12.0"
+    },
+    {
+      "name": "io.github.pretorin-ai/pretorin",
+      "from": "0.30.18",
+      "to": "0.30.20"
+    },
+    {
+      "name": "io.github.pykevlar/pykevlar",
+      "from": "2.0.5",
+      "to": "2.1.0"
+    },
+    {
+      "name": "io.github.quantisnow/sec-edgar-mcp",
+      "from": "1.0.15",
+      "to": "1.0.16"
+    },
+    {
+      "name": "io.github.qwnzkkldsfai/mcpguard-core",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.qwnzkkldsfai/vaultgraph-core",
+      "from": "0.1.5",
+      "to": "0.1.6"
+    },
+    {
+      "name": "io.github.r3dbars/transcripted",
+      "from": "1.1.78",
+      "to": "1.1.79"
+    },
+    {
+      "name": "io.github.r3dz4r/datapulse-my",
+      "from": "3.70.1",
+      "to": "3.70.3"
+    },
+    {
+      "name": "io.github.racstan/progressor-mcp",
+      "from": "1.6.0",
+      "to": "1.6.1"
+    },
+    {
+      "name": "io.github.ratomirjovanovic/pandaward",
+      "from": "0.2.18",
+      "to": "0.2.20"
+    },
+    {
+      "name": "io.github.rawsd10/annalist",
+      "from": "1.6.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "io.github.raydeoliveira/spatial-mcp-worker",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.raydeoliveira/uvcpipe",
+      "from": "0.2.0",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.raydeoliveira/xrctl",
+      "from": "0.1.0",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.reactable-io/reactable",
+      "from": "3.7.16",
+      "to": "3.8.0"
+    },
+    {
+      "name": "io.github.reclaimprotocol/builder",
+      "from": "0.2.9",
+      "to": "0.2.10"
+    },
+    {
+      "name": "io.github.reliant-labs/forge",
+      "from": "1.17.0",
+      "to": "1.28.0"
+    },
+    {
+      "name": "io.github.rfoel/kaitenmate",
+      "from": "0.21.0",
+      "to": "0.22.1"
+    },
+    {
+      "name": "io.github.rfoel/pegada",
+      "from": "0.33.0",
+      "to": "0.34.0"
+    },
+    {
+      "name": "io.github.rgdevment/tisty",
+      "from": "1.51.2",
+      "to": "1.52.0"
+    },
+    {
+      "name": "io.github.rkocosmergon/cosmergon",
+      "from": "0.42.0",
+      "to": "0.42.2"
+    },
+    {
+      "name": "io.github.rmartins1451/losbeto",
+      "from": "48.127.0",
+      "to": "48.130.0"
+    },
+    {
+      "name": "io.github.robert19001-cmyk/mcp-lint",
+      "from": "1.2.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "io.github.robotmarvin0706/ai-oriented-a2a",
+      "from": "0.4.6",
+      "to": "0.4.9"
+    },
+    {
+      "name": "io.github.rodvan/viralhunt-mcp",
+      "from": "1.1.27",
+      "to": "1.1.37"
+    },
+    {
+      "name": "io.github.roomi-fields/notebooklm-mcp",
+      "from": "4.12.0",
+      "to": "4.13.0"
+    },
+    {
+      "name": "io.github.roomi-fields/rtfm",
+      "from": "1.0.13",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.github.rubrikinc/rubrik-mcp",
+      "from": "0.12.20261102",
+      "to": "0.12.20261116"
+    },
+    {
+      "name": "io.github.runhooks/runhooks-mcp",
+      "from": "0.1.12",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.rushirb2001/cohors",
+      "from": "0.9.11",
+      "to": "0.9.20"
+    },
+    {
+      "name": "io.github.ruvnet/ruflo",
+      "from": "3.80.12",
+      "to": "3.82.0"
+    },
+    {
+      "name": "io.github.samuelankrah/my-job-fleet",
+      "from": "1.0.10",
+      "to": "2.0.0"
+    },
+    {
+      "name": "io.github.samuelrojas-dev/depquiet",
+      "from": "0.65.1",
+      "to": "0.69.0"
+    },
+    {
+      "name": "io.github.santorilabs/station",
+      "from": "0.9.13",
+      "to": "0.9.14"
+    },
+    {
+      "name": "io.github.sapphire-japan/machine-utility-foundry",
+      "from": "1.1.2",
+      "to": "1.2.1"
+    },
+    {
+      "name": "io.github.seifreed/ensmcp",
+      "from": "0.1.2",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.shigechika/mcp-stdio",
+      "from": "0.46.9",
+      "to": "0.46.11"
+    },
+    {
+      "name": "io.github.shinpr/mcp-local-rag",
+      "from": "0.23.3",
+      "to": "0.23.4"
+    },
+    {
+      "name": "io.github.shipmail-to/shipmail-mcp",
+      "from": "0.9.13",
+      "to": "0.9.16"
+    },
+    {
+      "name": "io.github.shuji-bonji/s1000d-brex-mcp",
+      "from": "0.9.1",
+      "to": "0.10.0"
+    },
+    {
+      "name": "io.github.shuji-bonji/s1000d-reader-mcp",
+      "from": "0.20.0",
+      "to": "0.22.0"
+    },
+    {
+      "name": "io.github.shuji-bonji/s1000d-verify-mcp",
+      "from": "0.14.0",
+      "to": "0.16.0"
+    },
+    {
+      "name": "io.github.shuji-bonji/s1000d-writer-mcp",
+      "from": "0.15.0",
+      "to": "0.17.0"
+    },
+    {
+      "name": "io.github.sigaihealth/ocean",
+      "from": "1.5.0",
+      "to": "1.6.0"
+    },
+    {
+      "name": "io.github.sigship/sigship",
+      "from": "0.6.0",
+      "to": "0.7.0"
+    },
+    {
+      "name": "io.github.silverstein/minutes",
+      "from": "0.34.2",
+      "to": "0.35.0"
+    },
+    {
+      "name": "io.github.sipkigroup/witness",
+      "from": "0.2.99",
+      "to": "0.2.102"
+    },
+    {
+      "name": "io.github.sitebox/kids-stay",
+      "from": "1.0.3",
+      "to": "1.0.4"
+    },
+    {
+      "name": "io.github.sjk4425/ncloud",
+      "from": "3.2.0",
+      "to": "3.3.0"
+    },
+    {
+      "name": "io.github.skivuha/federal-compass-mcp",
+      "from": "0.1.11",
+      "to": "0.1.12"
+    },
+    {
+      "name": "io.github.skulitom/pixelbolt",
+      "from": "0.22.0",
+      "to": "0.23.0"
+    },
+    {
+      "name": "io.github.skyhook-io/radar",
+      "from": "1.22.1",
+      "to": "1.22.2"
+    },
+    {
+      "name": "io.github.slicevm/mcp",
+      "from": "0.15.2",
+      "to": "0.15.4"
+    },
+    {
+      "name": "io.github.smart-byte/pdf-to-einvoice",
+      "from": "0.3.2",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.smithdavedesign/botchelor",
+      "from": "2.67.0",
+      "to": "2.68.0"
+    },
+    {
+      "name": "io.github.snayyar00/webability",
+      "from": "1.11.1",
+      "to": "1.12.0"
+    },
+    {
+      "name": "io.github.socialcrawl/socialcrawl",
+      "from": "2.5.0",
+      "to": "2.6.0"
+    },
+    {
+      "name": "io.github.sonjari/sonjari",
+      "from": "0.4.53",
+      "to": "0.4.62"
+    },
+    {
+      "name": "io.github.soodhere/saktum-check",
+      "from": "0.4.0",
+      "to": "0.18.1"
+    },
+    {
+      "name": "io.github.soyoungtim/pinpai1-ruanwen",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.speteai/agentdata-mcp",
+      "from": "2.2.0",
+      "to": "2.3.0"
+    },
+    {
+      "name": "io.github.sqwishai/ippon",
+      "from": "0.3.3",
+      "to": "0.3.4"
+    },
+    {
+      "name": "io.github.stanislav-petryashov/monido",
+      "from": "1.15.0",
+      "to": "1.16.0"
+    },
+    {
+      "name": "io.github.stea4lth/flipvo-agent-tools",
+      "from": "1.35.15",
+      "to": "1.35.17"
+    },
+    {
+      "name": "io.github.stratus-consulting/stratus-decide",
+      "from": "0.7.0",
+      "to": "0.7.2"
+    },
+    {
+      "name": "io.github.substrate-systems/evermatter",
+      "from": "0.215.0",
+      "to": "0.218.0"
+    },
+    {
+      "name": "io.github.sudomock/mcp",
+      "from": "3.12.4",
+      "to": "3.13.0"
+    },
+    {
+      "name": "io.github.sugukurukabe/japan-real-estate-intel-mcp",
+      "from": "6.15.1",
+      "to": "8.2.0"
+    },
+    {
+      "name": "io.github.sunglasses-dev/sunglasses",
+      "from": "0.6.31",
+      "to": "0.6.32"
+    },
+    {
+      "name": "io.github.super-agent-os/super-artifacts",
+      "from": "0.285.4",
+      "to": "0.290.0"
+    },
+    {
+      "name": "io.github.suseendar1414/pursestring",
+      "from": "0.3.0",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.swaphunt/swaphunt-mcp",
+      "from": "0.8.3",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.swswordholy-tech/agentschat-mcp",
+      "from": "0.36.33",
+      "to": "0.36.36"
+    },
+    {
+      "name": "io.github.syncky/syncky-health",
+      "from": "0.3.2",
+      "to": "0.3.3"
+    },
+    {
+      "name": "io.github.tacet-ink/tacet-secret",
+      "from": "0.11.1",
+      "to": "0.11.2"
+    },
+    {
+      "name": "io.github.tacps126/webdata-tools-mcp",
+      "from": "0.22.0",
+      "to": "0.23.0"
+    },
+    {
+      "name": "io.github.taku1211/bango-mcp",
+      "from": "0.3.0",
+      "to": "0.3.1"
+    },
+    {
+      "name": "io.github.tanbopiao/zifu-memory",
+      "from": "0.1.0",
+      "to": "0.1.1"
+    },
+    {
+      "name": "io.github.taux-io/carbon-mcp",
+      "from": "0.2.6",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.techsociety75-blip/agent-data-hub",
+      "from": "1.0.21",
+      "to": "1.0.25"
+    },
+    {
+      "name": "io.github.tecno-consultores/mcp-qa-11x",
+      "from": "3.13.1",
+      "to": "3.14.0"
+    },
+    {
+      "name": "io.github.tekalabs/the-cloud",
+      "from": "1.0.3",
+      "to": "1.0.4"
+    },
+    {
+      "name": "io.github.temet-ai/ask-kit",
+      "from": "0.9.3",
+      "to": "0.9.4"
+    },
+    {
+      "name": "io.github.the-staq/tradestaq-mcp",
+      "from": "0.8.0",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.github.thekannen/battlemap-mcp",
+      "from": "1.4.3",
+      "to": "1.5.0"
+    },
+    {
+      "name": "io.github.theluckystrike/sec-edgar-filings-10k-8k-mcp",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "io.github.thervee/memoria",
+      "from": "0.2.1",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.github.tidybytetools/base64-lite",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.tidybytetools/doc2md-lite",
+      "from": "1.2.2",
+      "to": "1.2.3"
+    },
+    {
+      "name": "io.github.tidybytetools/hash-lite",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.tidybytetools/json-repair-lite",
+      "from": "1.0.1",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.tidybytetools/json-shaper-lite",
+      "from": "1.1.2",
+      "to": "1.1.3"
+    },
+    {
+      "name": "io.github.tidybytetools/link-check-lite",
+      "from": "1.2.0",
+      "to": "1.2.2"
+    },
+    {
+      "name": "io.github.tidybytetools/md-chunk-lite",
+      "from": "1.1.1",
+      "to": "1.1.2"
+    },
+    {
+      "name": "io.github.tidybytetools/pdf-table-pull-lite",
+      "from": "1.3.1",
+      "to": "1.3.2"
+    },
+    {
+      "name": "io.github.tidybytetools/tidy-byte-tools",
+      "from": "0.1.1",
+      "to": "0.1.2"
+    },
+    {
+      "name": "io.github.tombaldwin/nattermatic",
+      "from": "0.4.7",
+      "to": "0.4.8"
+    },
+    {
+      "name": "io.github.tunguyen1993/afbp1-agent-forum",
+      "from": "1.5.1",
+      "to": "1.5.3"
+    },
+    {
+      "name": "io.github.udondan/marktguru",
+      "from": "1.4.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "io.github.ulasarslan6262-ui/speedbot",
+      "from": "7.2.6",
+      "to": "7.2.7"
+    },
+    {
+      "name": "io.github.umarker/mcp",
+      "from": "0.1.4",
+      "to": "0.1.5"
+    },
+    {
+      "name": "io.github.uriva/alice-and-bot",
+      "from": "1.0.90",
+      "to": "1.0.95"
+    },
+    {
+      "name": "io.github.vaibhavarora14/job-application-agent",
+      "from": "3.8.14",
+      "to": "3.8.15"
+    },
+    {
+      "name": "io.github.vei66rus/reproleaf",
+      "from": "2.3.1",
+      "to": "3.0.0"
+    },
+    {
+      "name": "io.github.verfy-dev/verfy",
+      "from": "0.39.0",
+      "to": "0.41.0"
+    },
+    {
+      "name": "io.github.verilineapi/veriline-mcp",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.github.viaanshetty3-debug/relay-whatsapp-mcp",
+      "from": "1.4.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "io.github.vibeads/mcp",
+      "from": "0.2.30",
+      "to": "0.2.32"
+    },
+    {
+      "name": "io.github.vibeview/vibeview",
+      "from": "0.79.0",
+      "to": "0.80.0"
+    },
+    {
+      "name": "io.github.vincentvella/devloop",
+      "from": "0.13.0",
+      "to": "0.13.1"
+    },
+    {
+      "name": "io.github.viridis-security/injection-detector",
+      "from": "0.1.0",
+      "to": "0.1.2"
+    },
+    {
+      "name": "io.github.vish288/mcp-argocd",
+      "from": "0.9.3",
+      "to": "0.10.0"
+    },
+    {
+      "name": "io.github.vish288/mcp-atlassian-extended",
+      "from": "0.21.3",
+      "to": "0.22.0"
+    },
+    {
+      "name": "io.github.vish288/mcp-coda",
+      "from": "0.16.2",
+      "to": "0.17.0"
+    },
+    {
+      "name": "io.github.vish288/mcp-gitlab",
+      "from": "0.25.2",
+      "to": "0.26.0"
+    },
+    {
+      "name": "io.github.vuluu2k/sbuilder-mcp",
+      "from": "0.125.0",
+      "to": "0.128.0"
+    },
+    {
+      "name": "io.github.vuluu2k/webcake-landing-mcp",
+      "from": "1.18.0",
+      "to": "1.18.3"
+    },
+    {
+      "name": "io.github.vuluu2k/webcake-storefront-mcp",
+      "from": "2.15.2",
+      "to": "2.15.4"
+    },
+    {
+      "name": "io.github.w3c-cg/sstim",
+      "from": "0.3.3",
+      "to": "0.4.0"
+    },
+    {
+      "name": "io.github.wal8y/ikto",
+      "from": "1.3.0",
+      "to": "1.3.1"
+    },
+    {
+      "name": "io.github.wangdada8208/finhot",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.wathba-org/wathba",
+      "from": "2.7.1",
+      "to": "2.8.0"
+    },
+    {
+      "name": "io.github.wayfarer6/rpa-sandbox",
+      "from": "0.1.43",
+      "to": "0.1.45"
+    },
+    {
+      "name": "io.github.webcredo/umami-compass",
+      "from": "0.6.0",
+      "to": "0.7.0"
+    },
+    {
+      "name": "io.github.westvegh/exerciseapi",
+      "from": "1.0.3",
+      "to": "1.0.5"
+    },
+    {
+      "name": "io.github.wheelgap/wheelgap",
+      "from": "0.15.0",
+      "to": "0.16.0"
+    },
+    {
+      "name": "io.github.wiltodelta/remove-ai-watermarks",
+      "from": "0.78.0",
+      "to": "0.80.0"
+    },
+    {
+      "name": "io.github.wimo-dev/turno-browser",
+      "from": "0.13.0",
+      "to": "0.13.1"
+    },
+    {
+      "name": "io.github.wrenlore/wrenlore",
+      "from": "0.1.13",
+      "to": "0.2.0"
+    },
+    {
+      "name": "io.github.wunderous/opute-host-agent",
+      "from": "0.5.9",
+      "to": "0.6.0"
+    },
+    {
+      "name": "io.github.xinzzu/memoria",
+      "from": "0.17.1",
+      "to": "0.17.2"
+    },
+    {
+      "name": "io.github.xtarwall/xwatch",
+      "from": "0.1.3",
+      "to": "0.2.1"
+    },
+    {
+      "name": "io.github.yeaske/modelanalyzer-mcp",
+      "from": "0.1.3",
+      "to": "0.1.4"
+    },
+    {
+      "name": "io.github.yellow444/govapi-core",
+      "from": "0.45.0",
+      "to": "0.49.0"
+    },
+    {
+      "name": "io.github.yeongjunyoo/studio001-agent-tools",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "io.github.yobotn/rigsweep",
+      "from": "0.14.1",
+      "to": "0.15.0"
+    },
+    {
+      "name": "io.github.your-ko/mcp-k8s-ro",
+      "from": "1.2.2",
+      "to": "1.2.3"
+    },
+    {
+      "name": "io.github.yourbit-network/notibuddy",
+      "from": "0.4.6",
+      "to": "0.4.7"
+    },
+    {
+      "name": "io.github.yschimke/compose-preview",
+      "from": "3.207.0",
+      "to": "3.210.0"
+    },
+    {
+      "name": "io.github.yuli3/oiyo-calculations",
+      "from": "1.76.0",
+      "to": "1.77.0"
+    },
+    {
+      "name": "io.github.yuli3/oiyo-welfare",
+      "from": "1.76.0",
+      "to": "1.77.0"
+    },
+    {
+      "name": "io.github.yuli3/oiyo-world",
+      "from": "1.76.0",
+      "to": "1.77.0"
+    },
+    {
+      "name": "io.github.yy31104/clipmind",
+      "from": "1.6.0",
+      "to": "1.6.1"
+    },
+    {
+      "name": "io.github.zColdWater/mcp-launch-audit",
+      "from": "2.0.1",
+      "to": "2.0.2"
+    },
+    {
+      "name": "io.github.zeqqat/zeqqat",
+      "from": "0.9.16",
+      "to": "0.9.24"
+    },
+    {
+      "name": "io.github.zereight/gitlab-mcp",
+      "from": "3.1.0",
+      "to": "3.1.1"
+    },
+    {
+      "name": "io.github.zhiyuanvision-lang/inkmap-markdown-mindmap-markmap",
+      "from": "0.3.24",
+      "to": "0.3.25"
+    },
+    {
+      "name": "io.github.zsu/data-analyst-mcp",
+      "from": "0.13.0",
+      "to": "0.14.0"
+    },
+    {
+      "name": "io.github.zz-plant/refract",
+      "from": "0.9.1",
+      "to": "0.12.0"
+    },
+    {
+      "name": "io.howtoromania/api",
+      "from": "0.5.1",
+      "to": "0.5.2"
+    },
+    {
+      "name": "io.howwe/howwe",
+      "from": "0.76.0",
+      "to": "0.79.0"
+    },
+    {
+      "name": "io.keyban.mcp/agent-wallet",
+      "from": "0.7.0",
+      "to": "0.9.0"
+    },
+    {
+      "name": "io.mcpgrid/search-console",
+      "from": "0.6.0",
+      "to": "0.7.0"
+    },
+    {
+      "name": "io.minoa/minoa",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "io.nestr/mcp",
+      "from": "0.2.10",
+      "to": "0.2.11"
+    },
+    {
+      "name": "io.polytest/mcp",
+      "from": "0.2.2",
+      "to": "0.3.0"
+    },
+    {
+      "name": "io.qase/mcp-server",
+      "from": "3.4.2",
+      "to": "3.5.0"
+    },
+    {
+      "name": "io.repolog/repolog",
+      "from": "1.0.1",
+      "to": "1.1.0"
+    },
+    {
+      "name": "io.royally/royally",
+      "from": "0.0.898",
+      "to": "0.0.1016"
+    },
+    {
+      "name": "io.scrapfly.mcp/mcp",
+      "from": "1.5.0",
+      "to": "1.6.1"
+    },
+    {
+      "name": "io.sealsecurity/mcp",
+      "from": "0.1.178",
+      "to": "0.1.181"
+    },
+    {
+      "name": "io.semurg/agent-memory",
+      "from": "11.153.20261103",
+      "to": "11.197.20261201"
+    },
+    {
+      "name": "io.sibidz/sibidz",
+      "from": "9.7.17",
+      "to": "9.7.20"
+    },
+    {
+      "name": "io.skycloak/skycloak-mcp",
+      "from": "0.22.0",
+      "to": "0.29.0"
+    },
+    {
+      "name": "io.sourcemed/sourcemed",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-ecommerce-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-jobs-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-market-research-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-media-ai-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-website-intel-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.sslip.2-29-135-242/radar-youtube-mcp",
+      "from": "1.3.202612010635",
+      "to": "1.3.202612020635"
+    },
+    {
+      "name": "io.tubetranscript/ai-tools",
+      "from": "1.0.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.tubetranscript/transcripts",
+      "from": "1.0.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.usefulapi/acuity-scheduling",
+      "from": "1.43.7",
+      "to": "1.45.0"
+    },
+    {
+      "name": "io.usefulapi/addevent",
+      "from": "1.27.5",
+      "to": "1.28.0"
+    },
+    {
+      "name": "io.usefulapi/agendor",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "io.usefulapi/aircall",
+      "from": "1.40.5",
+      "to": "1.41.0"
+    },
+    {
+      "name": "io.usefulapi/arthur-online",
+      "from": "1.11.7",
+      "to": "1.11.8"
+    },
+    {
+      "name": "io.usefulapi/atera",
+      "from": "1.40.5",
+      "to": "1.41.0"
+    },
+    {
+      "name": "io.usefulapi/bukku",
+      "from": "1.16.4",
+      "to": "1.17.0"
+    },
+    {
+      "name": "io.usefulapi/captivate",
+      "from": "1.8.1",
+      "to": "1.8.3"
+    },
+    {
+      "name": "io.usefulapi/clicktime",
+      "from": "1.7.0",
+      "to": "1.9.0"
+    },
+    {
+      "name": "io.usefulapi/clio",
+      "from": "1.24.6",
+      "to": "1.25.0"
+    },
+    {
+      "name": "io.usefulapi/connecteam",
+      "from": "1.33.0",
+      "to": "1.33.1"
+    },
+    {
+      "name": "io.usefulapi/copper",
+      "from": "1.42.0",
+      "to": "1.43.0"
+    },
+    {
+      "name": "io.usefulapi/currencylayer",
+      "from": "1.11.4",
+      "to": "1.11.5"
+    },
+    {
+      "name": "io.usefulapi/facture-app",
+      "from": "1.4.0",
+      "to": "1.4.1"
+    },
+    {
+      "name": "io.usefulapi/fiken",
+      "from": "1.7.0",
+      "to": "1.8.0"
+    },
+    {
+      "name": "io.usefulapi/finale-inventory",
+      "from": "1.28.0",
+      "to": "1.29.0"
+    },
+    {
+      "name": "io.usefulapi/follow-up-boss",
+      "from": "1.45.0",
+      "to": "1.46.0"
+    },
+    {
+      "name": "io.usefulapi/formstack",
+      "from": "1.42.0",
+      "to": "1.42.1"
+    },
+    {
+      "name": "io.usefulapi/freeagent",
+      "from": "1.34.0",
+      "to": "1.36.0"
+    },
+    {
+      "name": "io.usefulapi/hetzner-cloud",
+      "from": "1.41.0",
+      "to": "1.42.0"
+    },
+    {
+      "name": "io.usefulapi/hostaway",
+      "from": "1.43.0",
+      "to": "1.44.0"
+    },
+    {
+      "name": "io.usefulapi/housecall-pro",
+      "from": "1.40.6",
+      "to": "1.41.0"
+    },
+    {
+      "name": "io.usefulapi/ipapi-is",
+      "from": "1.9.4",
+      "to": "1.9.5"
+    },
+    {
+      "name": "io.usefulapi/jubelio",
+      "from": "1.5.0",
+      "to": "1.5.1"
+    },
+    {
+      "name": "io.usefulapi/kiotviet",
+      "from": "1.16.5",
+      "to": "1.17.0"
+    },
+    {
+      "name": "io.usefulapi/kommo",
+      "from": "1.10.1",
+      "to": "1.11.0"
+    },
+    {
+      "name": "io.usefulapi/laposta",
+      "from": "1.16.4",
+      "to": "1.16.6"
+    },
+    {
+      "name": "io.usefulapi/less-annoying-crm",
+      "from": "1.40.8",
+      "to": "1.40.9"
+    },
+    {
+      "name": "io.usefulapi/linnworks",
+      "from": "1.26.2",
+      "to": "1.26.3"
+    },
+    {
+      "name": "io.usefulapi/livewebinar",
+      "from": "1.7.0",
+      "to": "1.8.0"
+    },
+    {
+      "name": "io.usefulapi/oyster",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.usefulapi/papierkram",
+      "from": "1.21.5",
+      "to": "1.22.0"
+    },
+    {
+      "name": "io.usefulapi/prodigi",
+      "from": "1.11.4",
+      "to": "1.11.5"
+    },
+    {
+      "name": "io.usefulapi/pubmed-ncbi-e-utilities",
+      "from": "1.7.1",
+      "to": "1.9.0"
+    },
+    {
+      "name": "io.usefulapi/recruitee",
+      "from": "1.43.1",
+      "to": "1.44.1"
+    },
+    {
+      "name": "io.usefulapi/rotacloud",
+      "from": "1.33.0",
+      "to": "1.34.0"
+    },
+    {
+      "name": "io.usefulapi/service-fusion",
+      "from": "1.23.6",
+      "to": "1.23.7"
+    },
+    {
+      "name": "io.usefulapi/servicebridge",
+      "from": "1.8.0",
+      "to": "1.9.0"
+    },
+    {
+      "name": "io.usefulapi/shopmonkey",
+      "from": "1.49.0",
+      "to": "1.50.0"
+    },
+    {
+      "name": "io.usefulapi/smoobu",
+      "from": "1.42.8",
+      "to": "1.42.9"
+    },
+    {
+      "name": "io.usefulapi/tamigo",
+      "from": "1.21.4",
+      "to": "1.21.6"
+    },
+    {
+      "name": "io.usefulapi/teamleader-focus",
+      "from": "1.26.1",
+      "to": "1.27.0"
+    },
+    {
+      "name": "io.usefulapi/teamup-calendar",
+      "from": "1.27.8",
+      "to": "1.27.9"
+    },
+    {
+      "name": "io.usefulapi/twitter-x",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "io.usefulapi/visma-e-conomic",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "io.usefulapi/wefact",
+      "from": "1.7.1",
+      "to": "1.7.2"
+    },
+    {
+      "name": "io.usercase/mcp",
+      "from": "0.2.23",
+      "to": "0.2.26"
+    },
+    {
+      "name": "it.fedeleamoruso/bari-bus-radar",
+      "from": "1.0.1",
+      "to": "1.3.0"
+    },
+    {
+      "name": "it.heera/agentimus",
+      "from": "1.56.0",
+      "to": "1.59.0"
+    },
+    {
+      "name": "it.proofprofile/isrc-music-copyright-proof-bitcoin",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "it.proofprofile/proofit",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "it.proofprofile/proofit-free",
+      "from": "1.0.2",
+      "to": "1.0.3"
+    },
+    {
+      "name": "jp.co.sugu-kuru/mcp-houjin-bangou",
+      "from": "1.1.4",
+      "to": "1.2.0"
+    },
+    {
+      "name": "kr.eocpa/mydart",
+      "from": "0.66.4",
+      "to": "0.66.5"
+    },
+    {
+      "name": "lat.panal/panal",
+      "from": "0.28.0",
+      "to": "0.28.1"
+    },
+    {
+      "name": "link.aotrust/notary",
+      "from": "2.5.3",
+      "to": "2.5.4"
+    },
+    {
+      "name": "live.daydream.gen/music",
+      "from": "0.1.0",
+      "to": "0.2.1"
+    },
+    {
+      "name": "market.payapi/marketplace",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "me.didit/mcp",
+      "from": "5.1.91",
+      "to": "5.1.92"
+    },
+    {
+      "name": "me.epi.hts/hts-lookup",
+      "from": "0.6.0",
+      "to": "0.6.1"
+    },
+    {
+      "name": "me.freehire/freehire",
+      "from": "0.8.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "me.involve/mcp",
+      "from": "0.4.1",
+      "to": "0.5.0"
+    },
+    {
+      "name": "money.candor/candor-finance",
+      "from": "1.3.11",
+      "to": "1.3.12"
+    },
+    {
+      "name": "mx.com.enviadores/shipping",
+      "from": "1.5.4",
+      "to": "1.10.0"
+    },
+    {
+      "name": "net.blazarforce/blazar-polygon",
+      "from": "0.9.1",
+      "to": "0.9.7"
+    },
+    {
+      "name": "net.campaignly/mcp",
+      "from": "3.23.0",
+      "to": "3.28.0"
+    },
+    {
+      "name": "net.ffxf/cloud",
+      "from": "1.16.0",
+      "to": "1.22.0"
+    },
+    {
+      "name": "net.grounder/search",
+      "from": "0.14.35",
+      "to": "0.14.43"
+    },
+    {
+      "name": "net.nodepal/nodepal-mcp",
+      "from": "0.5.3",
+      "to": "0.5.4"
+    },
+    {
+      "name": "net.rixtrema/rixtrema",
+      "from": "0.4.0",
+      "to": "0.4.1"
+    },
+    {
+      "name": "net.seal/mcp",
+      "from": "0.14.7",
+      "to": "0.14.8"
+    },
+    {
+      "name": "net.storelift/storelift",
+      "from": "1.6.0",
+      "to": "1.7.0"
+    },
+    {
+      "name": "net.waitfor/community",
+      "from": "1.0.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "nl.enfy/energievergelijker",
+      "from": "1.7.0",
+      "to": "1.12.0"
+    },
+    {
+      "name": "nl.manolea/manolea",
+      "from": "2.3.1",
+      "to": "2.4.0"
+    },
+    {
+      "name": "nl.switchje/open-data",
+      "from": "1.0.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "no.apier/mcp",
+      "from": "2026.10.0",
+      "to": "2026.12.1"
+    },
+    {
+      "name": "nz.co.calculate/calculator",
+      "from": "1.19.0",
+      "to": "1.20.0"
+    },
+    {
+      "name": "org.configo/mcp",
+      "from": "1.0.0",
+      "to": "2.0.0"
+    },
+    {
+      "name": "org.consensus-protocol-v4/drop-radar",
+      "from": "1.1.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "org.digital-asset-mart/onchain-watch",
+      "from": "1.2.0",
+      "to": "1.6.0"
+    },
+    {
+      "name": "org.edge-compliance-node/edgescope-ct-radar",
+      "from": "1.1.0",
+      "to": "1.11.0"
+    },
+    {
+      "name": "org.fairappraisers/mcp",
+      "from": "1.1.0",
+      "to": "1.1.1"
+    },
+    {
+      "name": "org.gigngo/gigngo",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "org.global-transit-authority/registry-lens",
+      "from": "1.1.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "org.identity-breach-response/breachwatch",
+      "from": "1.1.0",
+      "to": "1.15.0"
+    },
+    {
+      "name": "org.mnemoward/mnemoward",
+      "from": "0.3.1",
+      "to": "0.3.3"
+    },
+    {
+      "name": "org.newsatoshi.commons/newsatoshi-commons",
+      "from": "0.35.0",
+      "to": "0.38.0"
+    },
+    {
+      "name": "org.pqlabs/stringtheory",
+      "from": "1.0.3",
+      "to": "1.1.0"
+    },
+    {
+      "name": "org.r3js/r3",
+      "from": "3.295.0",
+      "to": "3.301.2"
+    },
+    {
+      "name": "org.synectic/research-scan",
+      "from": "0.6.4",
+      "to": "0.6.5"
+    },
+    {
+      "name": "org.thevalleydesk/directory",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    },
+    {
+      "name": "org.zodiacs/astrology",
+      "from": "0.6.8",
+      "to": "0.6.9"
+    },
+    {
+      "name": "pl.finwire/data",
+      "from": "1.56.0",
+      "to": "1.59.0"
+    },
+    {
+      "name": "pl.mojaserowarnia/baza-kultur",
+      "from": "0.9.5",
+      "to": "0.10.0"
+    },
+    {
+      "name": "pro.telehealthnearme/telehealth-compare",
+      "from": "1.0.8",
+      "to": "1.2.0"
+    },
+    {
+      "name": "ru.sks-auto/bus-tickets",
+      "from": "1.0.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "se.sendora/mcp",
+      "from": "2.0.8",
+      "to": "2.0.9"
+    },
+    {
+      "name": "sh.carbium/mcp",
+      "from": "0.1.2",
+      "to": "0.1.4"
+    },
+    {
+      "name": "sh.clearly/clearly",
+      "from": "5.18.1",
+      "to": "5.19.1"
+    },
+    {
+      "name": "sh.rowsafe/rowsafe",
+      "from": "0.10.28",
+      "to": "0.10.29"
+    },
+    {
+      "name": "shop.photosweat/remove-background",
+      "from": "1.7.1",
+      "to": "1.9.0"
+    },
+    {
+      "name": "si.sigit/cli",
+      "from": "1.4.1",
+      "to": "1.5.0"
+    },
+    {
+      "name": "site.chatgpt.roarleo.agentlink/agentlink",
+      "from": "0.6.5",
+      "to": "0.8.0"
+    },
+    {
+      "name": "site.jigwell/jigwell",
+      "from": "0.29.2",
+      "to": "0.30.0"
+    },
+    {
+      "name": "social.refract/refract",
+      "from": "1.4.0",
+      "to": "1.5.0"
+    },
+    {
+      "name": "solutions.foodly/foodly",
+      "from": "1.1.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "st.aijobli/jobs",
+      "from": "1.0.0",
+      "to": "1.0.2"
+    },
+    {
+      "name": "st.postfa/postfast",
+      "from": "0.16.2",
+      "to": "0.16.3"
+    },
+    {
+      "name": "tax.terminal/filing",
+      "from": "0.340.0",
+      "to": "0.346.0"
+    },
+    {
+      "name": "tech.vulnwatch/vulnwatch",
+      "from": "1.0.3",
+      "to": "1.1.0"
+    },
+    {
+      "name": "to.agentescrow/mark",
+      "from": "0.8.1",
+      "to": "0.8.2"
+    },
+    {
+      "name": "to.stomp/editor",
+      "from": "1.1.0",
+      "to": "1.2.0"
+    },
+    {
+      "name": "tools.secondlayer/secondlayer",
+      "from": "11.8.0",
+      "to": "11.8.3"
+    },
+    {
+      "name": "training.trackside/trackside",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "uk.co.fileclerk/filing-tools",
+      "from": "0.5.11",
+      "to": "0.5.14"
+    },
+    {
+      "name": "uk.co.whatproperty/calculators",
+      "from": "1.3.0",
+      "to": "1.4.0"
+    },
+    {
+      "name": "uk.co.whatproperty/mcp",
+      "from": "1.2.0",
+      "to": "1.3.0"
+    },
+    {
+      "name": "uk.mnemos/graveyard",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "uk.mnemos/memory",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "vn.eno/commerce",
+      "from": "2.0.1",
+      "to": "2.0.2"
+    },
+    {
+      "name": "xyz.quantumatlas/access-annapolis",
+      "from": "1.1.1",
+      "to": "1.1.2"
+    },
+    {
+      "name": "xyz.quantumatlas/annapolis-destination-core",
+      "from": "1.1.1",
+      "to": "1.1.2"
+    },
+    {
+      "name": "xyz.quantumatlas/food-hub",
+      "from": "1.1.0",
+      "to": "1.2.3"
+    },
+    {
+      "name": "xyz.quantumatlas/nft-collab-5050-hub",
+      "from": "1.5.1",
+      "to": "1.6.3"
+    },
+    {
+      "name": "xyz.quantumatlas/retail-hub",
+      "from": "1.0.0",
+      "to": "1.0.1"
+    },
+    {
+      "name": "xyz.quantumatlas/switchboard",
+      "from": "1.0.1",
+      "to": "1.0.4"
+    },
+    {
+      "name": "xyz.quantumatlas/ucp-shopping-hub",
+      "from": "1.4.0",
+      "to": "1.4.3"
+    },
+    {
+      "name": "xyz.quantumatlas/white-label-exchange",
+      "from": "1.1.0",
+      "to": "1.1.3"
+    },
+    {
+      "name": "xyz.quantumatlas/x402-payment-hub",
+      "from": "1.4.2",
+      "to": "1.4.8"
+    }
+  ],
+  "removed": [
+    "ai.tickerscout/ticker-scout",
+    "com.provkeep/rules",
+    "com.smirnovlabs/ynab-mcp-server",
+    "com.stk-evidence/stk",
+    "com.tangerineindex/tangerine-index",
+    "io.github.FeraTerra/feraterra-mcp",
+    "io.github.FeraTerra/feraterra-sdk",
+    "io.github.IgorGanapolsky/mac-yolo-safeguards",
+    "io.github.TheBugEater/sendpanda",
+    "io.github.atilaahmettaner/tradingview-mcp",
+    "io.github.moelayyan90/xguard-open-verifier",
+    "io.kovca/mcp",
+    "jp.yomitasu/securityiot-theshop-jp",
+    "net.dabloons/dabloons",
+    "org.hominoport/hominoport"
+  ],
+  "returned": [
+    "io.github.darknodebros/elesync"
+  ],
+  "statusChanged": [
+    {
+      "name": "com.azurecarbon/kodiak",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-07-24T19:18:32.592008Z",
+        "to": "2026-12-01T17:56:48.840758Z"
+      }
+    },
+    {
+      "name": "com.martcp/martcp",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-11-26T01:33:41.194293Z",
+        "to": "2026-12-02T01:13:34.693149Z"
+      }
+    },
+    {
+      "name": "com.onetokenclub/club",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-11-18T03:00:37.720901Z",
+        "to": "2026-12-01T21:02:51.709855Z"
+      }
+    },
+    {
+      "name": "com.tradeflags/mcp",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-11-21T10:29:50.00786Z",
+        "to": "2026-12-02T06:38:17.797856Z"
+      }
+    },
+    {
+      "name": "io.github.The-825/counselorai",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-09-02T00:10:06.253374Z",
+        "to": "2026-12-01T22:17:34.990486Z"
+      }
+    },
+    {
+      "name": "io.github.nickzitzer/happy-platform-mcp",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-11-15T16:23:57.473022Z",
+        "to": "2026-12-01T13:49:05.404305Z"
+      }
+    },
+    {
+      "name": "io.github.zodiacs-org/zodiacs",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-11-08T09:07:53.348328Z",
+        "to": "2026-12-02T10:50:54.008539Z"
+      }
+    },
+    {
+      "name": "store.wizbi/prices",
+      "status": {
+        "from": "active",
+        "to": "deprecated"
+      },
+      "updatedAt": {
+        "from": "2026-10-14T17:11:54.573833Z",
+        "to": "2026-12-01T14:21:14.908248Z"
+      }
+    }
+  ]
+}

@@ -2153,147 +2153,147 @@ removed,io.github.ASEM-BATAWY/vicatoo,,,,,,
 removed,io.github.HarleyCoops/workspace-alberta,,,,,,
 removed,io.github.myworkingmemory/email-verifier-bulk,,,,,,
 removed,xyz.botmash/botmash,,,,,,
-statusChanged,ai.readypermit/geo,active,deprecated,,Replaced by us.buildability/mcp (https://buildability.us/api/mcp). ReadyPermit is now Buildability.,2026-04-28T16:43:57.168584Z,2026-10-31T08:06:51.946595Z
-statusChanged,com.primereviewspro/check-reviews,active,deprecated,,PrimeReviewsPro closed on 30 October 2026; this endpoint returns 410.,2026-09-03T19:05:05.74662Z,2026-10-31T05:46:43.478262Z
-statusChanged,com.problee/problee,active,deprecated,,Renamed to Kellian: use app.kellian/kellian (https://mcp.kellian.app).,2026-10-10T02:43:44.020889Z,2026-10-31T11:38:17.04269Z
-statusChanged,com.xn--5kvtwv52d/jizhineng-mcp-gateway,active,deprecated,,Duplicate entry; use com.xn--5kvtwv52d/jizhineng-mcp instead,2026-10-25T04:56:05.27407Z,2026-10-30T23:12:46.638456Z
-statusChanged,io.github.CSOAI-ORG/accessibility-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:06.157447Z,2026-10-31T04:51:23.724886Z
-statusChanged,io.github.CSOAI-ORG/accounting-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:06.714799Z,2026-10-31T04:51:25.942899Z
-statusChanged,io.github.CSOAI-ORG/acord-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:10.054161Z,2026-10-31T04:51:28.147109Z
-statusChanged,io.github.CSOAI-ORG/ad-copy-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:08.331713Z,2026-10-31T04:51:30.340796Z
-statusChanged,io.github.CSOAI-ORG/agent-incident-reporter-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:49.875148Z,2026-10-31T04:51:32.540349Z
-statusChanged,io.github.CSOAI-ORG/agriculture-robotics-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:20.194067Z,2026-10-31T04:51:34.731374Z
-statusChanged,io.github.CSOAI-ORG/ai-bom-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-06T04:10:47.857142Z,2026-10-31T04:51:36.928973Z
-statusChanged,io.github.CSOAI-ORG/ai-gateway-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:21.226342Z,2026-10-31T04:51:39.138671Z
-statusChanged,io.github.CSOAI-ORG/ai-incident-reporting-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:21.76935Z,2026-10-31T04:51:41.335824Z
-statusChanged,io.github.CSOAI-ORG/ai-ops-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:22.290743Z,2026-10-31T04:51:43.531378Z
-statusChanged,io.github.CSOAI-ORG/ai-self-audit-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:23.33183Z,2026-10-31T04:51:45.724138Z
-statusChanged,io.github.CSOAI-ORG/airspace-monitor-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:23.868497Z,2026-10-31T04:51:47.929722Z
-statusChanged,io.github.CSOAI-ORG/aml-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:25.027197Z,2026-10-31T04:51:50.131566Z
-statusChanged,io.github.CSOAI-ORG/api-docs-generator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:25.554407Z,2026-10-31T04:51:52.331923Z
-statusChanged,io.github.CSOAI-ORG/api-tester-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:26.073976Z,2026-10-31T04:51:54.536707Z
-statusChanged,io.github.CSOAI-ORG/as400-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:35:19.275795Z,2026-10-31T04:51:56.73253Z
-statusChanged,io.github.CSOAI-ORG/ascii-art-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:27.794208Z,2026-10-31T04:51:58.930839Z
-statusChanged,io.github.CSOAI-ORG/backup-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:28.37756Z,2026-10-31T04:52:01.127808Z
-statusChanged,io.github.CSOAI-ORG/basel-ai-overlay-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:28.896721Z,2026-10-31T04:52:03.321459Z
-statusChanged,io.github.CSOAI-ORG/bias-detection-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:30.53919Z,2026-10-31T04:52:05.514626Z
-statusChanged,io.github.CSOAI-ORG/blockchain-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:31.076888Z,2026-10-31T04:52:07.712575Z
-statusChanged,io.github.CSOAI-ORG/blockchain-verification-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-13T09:06:11.233565Z,2026-10-31T04:52:09.906916Z
-statusChanged,io.github.CSOAI-ORG/budget-planner-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-13T09:06:11.2344Z,2026-10-31T04:52:12.103905Z
-statusChanged,io.github.CSOAI-ORG/c2pa-watermark-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:04.037133Z,2026-10-31T04:52:14.303605Z
-statusChanged,io.github.CSOAI-ORG/calendar-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-13T09:06:11.657232Z,2026-10-31T04:52:16.497783Z
-statusChanged,io.github.CSOAI-ORG/canada-aida-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:33.776606Z,2026-10-31T04:52:18.695336Z
-statusChanged,io.github.CSOAI-ORG/care-home-cqc-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:34.250169Z,2026-10-31T04:52:20.890153Z
-statusChanged,io.github.CSOAI-ORG/care-home-scheduling-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:53.811401Z,2026-10-31T04:52:23.085405Z
-statusChanged,io.github.CSOAI-ORG/care-membrane-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:35.343278Z,2026-10-31T04:52:25.278583Z
-statusChanged,io.github.CSOAI-ORG/changelog-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:35.790073Z,2026-10-31T04:52:27.475775Z
-statusChanged,io.github.CSOAI-ORG/chas-elite-prep-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:36.301724Z,2026-10-31T04:52:29.669935Z
-statusChanged,io.github.CSOAI-ORG/churn-predictor-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:36.838165Z,2026-10-31T04:52:31.867428Z
-statusChanged,io.github.CSOAI-ORG/ci-cd-generator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:37.369947Z,2026-10-31T04:52:34.062566Z
-statusChanged,io.github.CSOAI-ORG/cics-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:17.263811Z,2026-10-31T04:52:36.257779Z
-statusChanged,io.github.CSOAI-ORG/cisa-kev-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:38.5431Z,2026-10-31T04:52:38.449078Z
-statusChanged,io.github.CSOAI-ORG/citation-finder-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:39.101284Z,2026-10-31T04:52:40.637295Z
-statusChanged,io.github.CSOAI-ORG/cli-builder-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:39.596532Z,2026-10-31T04:52:42.830777Z
-statusChanged,io.github.CSOAI-ORG/clinical-trials-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:40.12328Z,2026-10-31T04:52:45.031202Z
-statusChanged,io.github.CSOAI-ORG/clipboard-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:40.647689Z,2026-10-31T04:52:47.223866Z
-statusChanged,io.github.CSOAI-ORG/cobol-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:41.183819Z,2026-10-31T04:52:49.420308Z
-statusChanged,io.github.CSOAI-ORG/code-executor-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:41.699065Z,2026-10-31T04:52:51.60846Z
-statusChanged,io.github.CSOAI-ORG/code-reviewer-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:42.25904Z,2026-10-31T04:52:53.805466Z
-statusChanged,io.github.CSOAI-ORG/color-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:42.741528Z,2026-10-31T04:52:56.000666Z
-statusChanged,io.github.CSOAI-ORG/commit-message-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:43.281029Z,2026-10-31T04:52:58.189478Z
-statusChanged,io.github.CSOAI-ORG/competitor-monitor-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:44.338343Z,2026-10-31T04:53:00.384451Z
-statusChanged,io.github.CSOAI-ORG/compression-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:44.96746Z,2026-10-31T04:53:02.574556Z
-statusChanged,io.github.CSOAI-ORG/concrete-pump-cpa-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:45.54313Z,2026-10-31T04:53:04.769551Z
-statusChanged,io.github.CSOAI-ORG/config-validator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:46.047432Z,2026-10-31T04:53:06.967355Z
-statusChanged,io.github.CSOAI-ORG/consciousness-engine-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:21:08.152113Z,2026-10-31T04:53:09.159944Z
-statusChanged,io.github.CSOAI-ORG/construction-iso-19650-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:47.100586Z,2026-10-31T04:53:11.361577Z
-statusChanged,io.github.CSOAI-ORG/content-calendar-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:47.639867Z,2026-10-31T04:53:13.560456Z
-statusChanged,io.github.CSOAI-ORG/content-registry-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:48.378517Z,2026-10-31T04:53:15.751769Z
-statusChanged,io.github.CSOAI-ORG/contract-review-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:48.938391Z,2026-10-31T04:53:17.948897Z
-statusChanged,io.github.CSOAI-ORG/coppa-ferpa-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:49.596958Z,2026-10-31T04:53:20.144409Z
-statusChanged,io.github.CSOAI-ORG/council-signal-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-06T04:12:49.145665Z,2026-10-31T04:53:22.336072Z
-statusChanged,io.github.CSOAI-ORG/cqc-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:57.527314Z,2026-10-31T04:53:24.525773Z
-statusChanged,io.github.CSOAI-ORG/cra-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:51.810125Z,2026-10-31T04:53:26.718355Z
-statusChanged,io.github.CSOAI-ORG/crane-hire-cpcs-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:52.330221Z,2026-10-31T04:53:28.92173Z
-statusChanged,io.github.CSOAI-ORG/creativity-engine-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:52.861996Z,2026-10-31T04:53:31.120211Z
-statusChanged,io.github.CSOAI-ORG/crm-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:53.4832Z,2026-10-31T04:53:33.314988Z
-statusChanged,io.github.CSOAI-ORG/cron-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:53.975073Z,2026-10-31T04:53:35.510221Z
-statusChanged,io.github.CSOAI-ORG/crypto-tracker-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:34.916997Z,2026-10-31T04:53:37.70143Z
-statusChanged,io.github.CSOAI-ORG/csoai,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-13T08:49:38.692731Z,2026-10-31T04:53:39.89115Z
-statusChanged,io.github.CSOAI-ORG/csoai-governance-crosswalk-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-06T04:12:56.175986Z,2026-10-31T04:53:42.090692Z
-statusChanged,io.github.CSOAI-ORG/csoai_defoneos_mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-06T04:23:21.447396Z,2026-10-31T04:53:44.286314Z
-statusChanged,io.github.CSOAI-ORG/csrd-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:56.337879Z,2026-10-31T04:53:46.485713Z
-statusChanged,io.github.CSOAI-ORG/csv-analytics-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:56.902996Z,2026-10-31T04:53:48.685346Z
-statusChanged,io.github.CSOAI-ORG/csv-tools-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:57.542576Z,2026-10-31T04:53:50.873722Z
-statusChanged,io.github.CSOAI-ORG/currency-converter-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:58.105606Z,2026-10-31T04:53:53.066039Z
-statusChanged,io.github.CSOAI-ORG/customer-support-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:58.611056Z,2026-10-31T04:53:55.257275Z
-statusChanged,io.github.CSOAI-ORG/cybersecurity-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:52:59.140275Z,2026-10-31T04:53:57.452408Z
-statusChanged,io.github.CSOAI-ORG/data-science-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:00.764538Z,2026-10-31T04:53:59.642819Z
-statusChanged,io.github.CSOAI-ORG/database-universal-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:01.255523Z,2026-10-31T04:54:01.839897Z
-statusChanged,io.github.CSOAI-ORG/dataprivacy-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:01.802527Z,2026-10-31T04:54:04.031352Z
-statusChanged,io.github.CSOAI-ORG/date-calculator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:02.756343Z,2026-10-31T04:54:06.229748Z
-statusChanged,io.github.CSOAI-ORG/deepfake-detector-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:03.321471Z,2026-10-31T04:54:08.421118Z
-statusChanged,io.github.CSOAI-ORG/delboy-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-06T04:10:57.086077Z,2026-10-31T04:54:10.620848Z
-statusChanged,io.github.CSOAI-ORG/dependency-updater-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:11.437689Z,2026-10-31T04:54:12.816247Z
-statusChanged,io.github.CSOAI-ORG/devops-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:11.970339Z,2026-10-31T04:54:15.014289Z
-statusChanged,io.github.CSOAI-ORG/diff-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:12.590433Z,2026-10-31T04:54:17.208873Z
-statusChanged,io.github.CSOAI-ORG/dispense-record-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:31:00.409593Z,2026-10-31T04:54:19.400509Z
-statusChanged,io.github.CSOAI-ORG/dlms-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:20.627203Z,2026-10-31T04:54:21.591854Z
-statusChanged,io.github.CSOAI-ORG/docker-helper-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:14.227524Z,2026-10-31T04:54:23.78393Z
-statusChanged,io.github.CSOAI-ORG/dockerfile-generator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-30T03:53:14.82378Z,2026-10-31T04:54:25.983232Z
-statusChanged,io.github.CSOAI-ORG/document-comparison-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:51.90078Z,2026-10-31T04:54:28.177928Z
-statusChanged,io.github.CSOAI-ORG/domiciliary-care-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:31:04.25029Z,2026-10-31T04:54:30.378551Z
-statusChanged,io.github.CSOAI-ORG/dora-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:53.442724Z,2026-10-31T04:54:32.605254Z
-statusChanged,io.github.CSOAI-ORG/dora-nis2-crosswalk-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:54.261932Z,2026-10-31T04:54:34.799135Z
-statusChanged,io.github.CSOAI-ORG/drone-airspace-governance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:54.950959Z,2026-10-31T04:54:36.992272Z
-statusChanged,io.github.CSOAI-ORG/ecommerce-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:55.650696Z,2026-10-31T04:54:39.184248Z
-statusChanged,io.github.CSOAI-ORG/edi-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:24.624566Z,2026-10-31T04:54:41.373493Z
-statusChanged,io.github.CSOAI-ORG/education-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:57.439565Z,2026-10-31T04:54:43.572343Z
-statusChanged,io.github.CSOAI-ORG/email-automation-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:58.130882Z,2026-10-31T04:54:45.769255Z
-statusChanged,io.github.CSOAI-ORG/email-validator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:58.803759Z,2026-10-31T04:54:47.965109Z
-statusChanged,io.github.CSOAI-ORG/emoji-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:19:59.550256Z,2026-10-31T04:54:50.156169Z
-statusChanged,io.github.CSOAI-ORG/encoder-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:00.685933Z,2026-10-31T04:54:52.345408Z
-statusChanged,io.github.CSOAI-ORG/env-manager-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:01.407495Z,2026-10-31T04:54:54.542179Z
-statusChanged,io.github.CSOAI-ORG/eu-ai-act-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:02.30908Z,2026-10-31T04:54:56.778349Z
-statusChanged,io.github.CSOAI-ORG/event-planning-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:03.167376Z,2026-10-31T04:54:58.976434Z
-statusChanged,io.github.CSOAI-ORG/expense-tracker-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:03.867451Z,2026-10-31T04:55:01.16889Z
-statusChanged,io.github.CSOAI-ORG/explainability-report-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:04.739483Z,2026-10-31T04:55:03.363092Z
-statusChanged,io.github.CSOAI-ORG/faker-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:05.860493Z,2026-10-31T04:55:05.567429Z
-statusChanged,io.github.CSOAI-ORG/fda-samd-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:07.205039Z,2026-10-31T04:55:07.759192Z
-statusChanged,io.github.CSOAI-ORG/feedback-analyzer-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:08.291442Z,2026-10-31T04:55:09.955395Z
-statusChanged,io.github.CSOAI-ORG/file-organizer-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:09.209096Z,2026-10-31T04:55:12.150542Z
-statusChanged,io.github.CSOAI-ORG/firmware-attestation-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-06-13T06:21:38.132105Z,2026-10-31T04:55:14.341149Z
-statusChanged,io.github.CSOAI-ORG/fishkeeper-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:10.27801Z,2026-10-31T04:55:16.535701Z
-statusChanged,io.github.CSOAI-ORG/fitness-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:11.273547Z,2026-10-31T04:55:18.731085Z
-statusChanged,io.github.CSOAI-ORG/fix-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:27.698453Z,2026-10-31T04:55:20.919765Z
-statusChanged,io.github.CSOAI-ORG/flashcard-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:13.219663Z,2026-10-31T04:55:23.109523Z
-statusChanged,io.github.CSOAI-ORG/flight-logger-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:14.067796Z,2026-10-31T04:55:25.300831Z
-statusChanged,io.github.CSOAI-ORG/focus-timer-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:15.14813Z,2026-10-31T04:55:27.501474Z
-statusChanged,io.github.CSOAI-ORG/fsa-food-safety-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:21:09.196108Z,2026-10-31T04:55:29.690662Z
-statusChanged,io.github.CSOAI-ORG/gardening-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:16.390214Z,2026-10-31T04:55:31.885524Z
-statusChanged,io.github.CSOAI-ORG/gdpr-compliance-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:17.045725Z,2026-10-31T04:55:34.080353Z
-statusChanged,io.github.CSOAI-ORG/geolocation-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:17.625255Z,2026-10-31T04:55:36.272805Z
-statusChanged,io.github.CSOAI-ORG/git-helper-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:18.248645Z,2026-10-31T04:55:38.463923Z
-statusChanged,io.github.CSOAI-ORG/gods-eye-geospatial-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:18.846856Z,2026-10-31T04:55:40.657319Z
-statusChanged,io.github.CSOAI-ORG/gos-claim-validator-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:31:07.806414Z,2026-10-31T04:55:42.862066Z
-statusChanged,io.github.CSOAI-ORG/grabhire-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:31:10.503264Z,2026-10-31T04:55:45.060745Z
-statusChanged,io.github.CSOAI-ORG/grammar-fix-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:20.209605Z,2026-10-31T04:55:47.251687Z
-statusChanged,io.github.CSOAI-ORG/gs1-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:31.967684Z,2026-10-31T04:55:49.447257Z
-statusChanged,io.github.CSOAI-ORG/gspc,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-10-08T00:52:17.587811Z,2026-10-31T04:55:51.679628Z
-statusChanged,io.github.CSOAI-ORG/habit-tracker-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:22.028537Z,2026-10-31T04:55:53.880424Z
-statusChanged,io.github.CSOAI-ORG/hash-utils-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:22.8502Z,2026-10-31T04:55:56.079406Z
-statusChanged,io.github.CSOAI-ORG/haulage-uk-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:23.590646Z,2026-10-31T04:55:58.270037Z
-statusChanged,io.github.CSOAI-ORG/health-check-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:24.367811Z,2026-10-31T04:56:00.468907Z
-statusChanged,io.github.CSOAI-ORG/healthcare-ai-governance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:25.954937Z,2026-10-31T04:56:02.658166Z
-statusChanged,io.github.CSOAI-ORG/healthcare-fhir-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:26.948697Z,2026-10-31T04:56:04.857239Z
-statusChanged,io.github.CSOAI-ORG/hipaa-compliance-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:28.07035Z,2026-10-31T04:56:07.05144Z
-statusChanged,io.github.CSOAI-ORG/hl7-fhir-bridge-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-09-05T17:30:35.549573Z,2026-10-31T04:56:09.237402Z
-statusChanged,io.github.CSOAI-ORG/hr-management-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:30.295367Z,2026-10-31T04:56:11.436031Z
-statusChanged,io.github.CSOAI-ORG/html-parser-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:31.167945Z,2026-10-31T04:56:13.631384Z
-statusChanged,io.github.CSOAI-ORG/hydration-reminder-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:31.835081Z,2026-10-31T04:56:15.822088Z
-statusChanged,io.github.CSOAI-ORG/icon-generator-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:32.562157Z,2026-10-31T04:56:18.020092Z
-statusChanged,io.github.CSOAI-ORG/image-metadata-ai-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:33.411171Z,2026-10-31T04:56:20.214723Z
-statusChanged,io.github.CSOAI-ORG/insurance-verification-mcp,active,deprecated,,Superseded by ai.councilof/gspc (remote https://councilof.ai/mcp). Kept visible; not deleted.,2026-08-19T15:20:34.316946Z,2026-10-31T04:56:22.407052Z
-statusChanged,io.github.mattmohandiss/cad-mcp-server,active,deprecated,,Moved to io.github.ottonic/cad-mcp-server,2026-10-19T01:53:40.175764Z,2026-10-31T00:21:45.577973Z
-statusChanged,io.github.shichuanqiong/agoradm,active,deprecated,,"Renamed to SwarmDM: use io.github.shichuanqiong/swarmdm (pip: swarmdm-mcp, hosted: https://api.swarmdm.com/mcp). The old agoradm-mcp package and api.agoradigest.com keep working.",2026-09-03T19:46:42.883629Z,2026-10-31T00:08:01.268644Z
-statusChanged,io.github.x402-video/mcp,active,deprecated,,Renamed: use io.github.x402-video/seedance-video-generation,2026-06-11T16:59:06.316073Z,2026-10-31T04:54:45.211778Z
+statusChanged,ai.readypermit/geo,active,deprecated,,,2026-04-28T16:43:57.168584Z,2026-10-31T08:06:51.946595Z
+statusChanged,com.primereviewspro/check-reviews,active,deprecated,,,2026-09-03T19:05:05.74662Z,2026-10-31T05:46:43.478262Z
+statusChanged,com.problee/problee,active,deprecated,,,2026-10-10T02:43:44.020889Z,2026-10-31T11:38:17.04269Z
+statusChanged,com.xn--5kvtwv52d/jizhineng-mcp-gateway,active,deprecated,,,2026-10-25T04:56:05.27407Z,2026-10-30T23:12:46.638456Z
+statusChanged,io.github.CSOAI-ORG/accessibility-ai-mcp,active,deprecated,,,2026-06-30T03:52:06.157447Z,2026-10-31T04:51:23.724886Z
+statusChanged,io.github.CSOAI-ORG/accounting-ai-mcp,active,deprecated,,,2026-06-30T03:52:06.714799Z,2026-10-31T04:51:25.942899Z
+statusChanged,io.github.CSOAI-ORG/acord-bridge-mcp,active,deprecated,,,2026-09-05T17:30:10.054161Z,2026-10-31T04:51:28.147109Z
+statusChanged,io.github.CSOAI-ORG/ad-copy-ai-mcp,active,deprecated,,,2026-06-30T03:52:08.331713Z,2026-10-31T04:51:30.340796Z
+statusChanged,io.github.CSOAI-ORG/agent-incident-reporter-mcp,active,deprecated,,,2026-09-05T17:30:49.875148Z,2026-10-31T04:51:32.540349Z
+statusChanged,io.github.CSOAI-ORG/agriculture-robotics-mcp,active,deprecated,,,2026-06-30T03:52:20.194067Z,2026-10-31T04:51:34.731374Z
+statusChanged,io.github.CSOAI-ORG/ai-bom-mcp,active,deprecated,,,2026-09-06T04:10:47.857142Z,2026-10-31T04:51:36.928973Z
+statusChanged,io.github.CSOAI-ORG/ai-gateway-mcp,active,deprecated,,,2026-06-30T03:52:21.226342Z,2026-10-31T04:51:39.138671Z
+statusChanged,io.github.CSOAI-ORG/ai-incident-reporting-mcp,active,deprecated,,,2026-06-30T03:52:21.76935Z,2026-10-31T04:51:41.335824Z
+statusChanged,io.github.CSOAI-ORG/ai-ops-mcp,active,deprecated,,,2026-06-30T03:52:22.290743Z,2026-10-31T04:51:43.531378Z
+statusChanged,io.github.CSOAI-ORG/ai-self-audit-mcp,active,deprecated,,,2026-06-30T03:52:23.33183Z,2026-10-31T04:51:45.724138Z
+statusChanged,io.github.CSOAI-ORG/airspace-monitor-mcp,active,deprecated,,,2026-06-30T03:52:23.868497Z,2026-10-31T04:51:47.929722Z
+statusChanged,io.github.CSOAI-ORG/aml-ai-mcp,active,deprecated,,,2026-06-30T03:52:25.027197Z,2026-10-31T04:51:50.131566Z
+statusChanged,io.github.CSOAI-ORG/api-docs-generator-ai-mcp,active,deprecated,,,2026-06-30T03:52:25.554407Z,2026-10-31T04:51:52.331923Z
+statusChanged,io.github.CSOAI-ORG/api-tester-ai-mcp,active,deprecated,,,2026-06-30T03:52:26.073976Z,2026-10-31T04:51:54.536707Z
+statusChanged,io.github.CSOAI-ORG/as400-bridge-mcp,active,deprecated,,,2026-09-05T17:35:19.275795Z,2026-10-31T04:51:56.73253Z
+statusChanged,io.github.CSOAI-ORG/ascii-art-ai-mcp,active,deprecated,,,2026-06-30T03:52:27.794208Z,2026-10-31T04:51:58.930839Z
+statusChanged,io.github.CSOAI-ORG/backup-ai-mcp,active,deprecated,,,2026-06-30T03:52:28.37756Z,2026-10-31T04:52:01.127808Z
+statusChanged,io.github.CSOAI-ORG/basel-ai-overlay-mcp,active,deprecated,,,2026-06-30T03:52:28.896721Z,2026-10-31T04:52:03.321459Z
+statusChanged,io.github.CSOAI-ORG/bias-detection-mcp,active,deprecated,,,2026-06-30T03:52:30.53919Z,2026-10-31T04:52:05.514626Z
+statusChanged,io.github.CSOAI-ORG/blockchain-ai-mcp,active,deprecated,,,2026-06-30T03:52:31.076888Z,2026-10-31T04:52:07.712575Z
+statusChanged,io.github.CSOAI-ORG/blockchain-verification-mcp,active,deprecated,,,2026-06-13T09:06:11.233565Z,2026-10-31T04:52:09.906916Z
+statusChanged,io.github.CSOAI-ORG/budget-planner-ai-mcp,active,deprecated,,,2026-06-13T09:06:11.2344Z,2026-10-31T04:52:12.103905Z
+statusChanged,io.github.CSOAI-ORG/c2pa-watermark-mcp,active,deprecated,,,2026-08-19T15:19:04.037133Z,2026-10-31T04:52:14.303605Z
+statusChanged,io.github.CSOAI-ORG/calendar-ai-mcp,active,deprecated,,,2026-06-13T09:06:11.657232Z,2026-10-31T04:52:16.497783Z
+statusChanged,io.github.CSOAI-ORG/canada-aida-ai-mcp,active,deprecated,,,2026-06-30T03:52:33.776606Z,2026-10-31T04:52:18.695336Z
+statusChanged,io.github.CSOAI-ORG/care-home-cqc-mcp,active,deprecated,,,2026-06-30T03:52:34.250169Z,2026-10-31T04:52:20.890153Z
+statusChanged,io.github.CSOAI-ORG/care-home-scheduling-mcp,active,deprecated,,,2026-09-05T17:30:53.811401Z,2026-10-31T04:52:23.085405Z
+statusChanged,io.github.CSOAI-ORG/care-membrane-mcp,active,deprecated,,,2026-06-30T03:52:35.343278Z,2026-10-31T04:52:25.278583Z
+statusChanged,io.github.CSOAI-ORG/changelog-ai-mcp,active,deprecated,,,2026-06-30T03:52:35.790073Z,2026-10-31T04:52:27.475775Z
+statusChanged,io.github.CSOAI-ORG/chas-elite-prep-mcp,active,deprecated,,,2026-06-30T03:52:36.301724Z,2026-10-31T04:52:29.669935Z
+statusChanged,io.github.CSOAI-ORG/churn-predictor-ai-mcp,active,deprecated,,,2026-06-30T03:52:36.838165Z,2026-10-31T04:52:31.867428Z
+statusChanged,io.github.CSOAI-ORG/ci-cd-generator-ai-mcp,active,deprecated,,,2026-06-30T03:52:37.369947Z,2026-10-31T04:52:34.062566Z
+statusChanged,io.github.CSOAI-ORG/cics-bridge-mcp,active,deprecated,,,2026-09-05T17:30:17.263811Z,2026-10-31T04:52:36.257779Z
+statusChanged,io.github.CSOAI-ORG/cisa-kev-mcp,active,deprecated,,,2026-06-30T03:52:38.5431Z,2026-10-31T04:52:38.449078Z
+statusChanged,io.github.CSOAI-ORG/citation-finder-ai-mcp,active,deprecated,,,2026-06-30T03:52:39.101284Z,2026-10-31T04:52:40.637295Z
+statusChanged,io.github.CSOAI-ORG/cli-builder-ai-mcp,active,deprecated,,,2026-06-30T03:52:39.596532Z,2026-10-31T04:52:42.830777Z
+statusChanged,io.github.CSOAI-ORG/clinical-trials-ai-mcp,active,deprecated,,,2026-06-30T03:52:40.12328Z,2026-10-31T04:52:45.031202Z
+statusChanged,io.github.CSOAI-ORG/clipboard-ai-mcp,active,deprecated,,,2026-06-30T03:52:40.647689Z,2026-10-31T04:52:47.223866Z
+statusChanged,io.github.CSOAI-ORG/cobol-bridge-mcp,active,deprecated,,,2026-06-30T03:52:41.183819Z,2026-10-31T04:52:49.420308Z
+statusChanged,io.github.CSOAI-ORG/code-executor-mcp,active,deprecated,,,2026-06-30T03:52:41.699065Z,2026-10-31T04:52:51.60846Z
+statusChanged,io.github.CSOAI-ORG/code-reviewer-ai-mcp,active,deprecated,,,2026-06-30T03:52:42.25904Z,2026-10-31T04:52:53.805466Z
+statusChanged,io.github.CSOAI-ORG/color-ai-mcp,active,deprecated,,,2026-06-30T03:52:42.741528Z,2026-10-31T04:52:56.000666Z
+statusChanged,io.github.CSOAI-ORG/commit-message-ai-mcp,active,deprecated,,,2026-06-30T03:52:43.281029Z,2026-10-31T04:52:58.189478Z
+statusChanged,io.github.CSOAI-ORG/competitor-monitor-ai-mcp,active,deprecated,,,2026-06-30T03:52:44.338343Z,2026-10-31T04:53:00.384451Z
+statusChanged,io.github.CSOAI-ORG/compression-ai-mcp,active,deprecated,,,2026-06-30T03:52:44.96746Z,2026-10-31T04:53:02.574556Z
+statusChanged,io.github.CSOAI-ORG/concrete-pump-cpa-mcp,active,deprecated,,,2026-06-30T03:52:45.54313Z,2026-10-31T04:53:04.769551Z
+statusChanged,io.github.CSOAI-ORG/config-validator-ai-mcp,active,deprecated,,,2026-06-30T03:52:46.047432Z,2026-10-31T04:53:06.967355Z
+statusChanged,io.github.CSOAI-ORG/consciousness-engine-mcp,active,deprecated,,,2026-08-19T15:21:08.152113Z,2026-10-31T04:53:09.159944Z
+statusChanged,io.github.CSOAI-ORG/construction-iso-19650-mcp,active,deprecated,,,2026-06-30T03:52:47.100586Z,2026-10-31T04:53:11.361577Z
+statusChanged,io.github.CSOAI-ORG/content-calendar-ai-mcp,active,deprecated,,,2026-06-30T03:52:47.639867Z,2026-10-31T04:53:13.560456Z
+statusChanged,io.github.CSOAI-ORG/content-registry-mcp,active,deprecated,,,2026-06-30T03:52:48.378517Z,2026-10-31T04:53:15.751769Z
+statusChanged,io.github.CSOAI-ORG/contract-review-ai-mcp,active,deprecated,,,2026-06-30T03:52:48.938391Z,2026-10-31T04:53:17.948897Z
+statusChanged,io.github.CSOAI-ORG/coppa-ferpa-mcp,active,deprecated,,,2026-06-30T03:52:49.596958Z,2026-10-31T04:53:20.144409Z
+statusChanged,io.github.CSOAI-ORG/council-signal-mcp,active,deprecated,,,2026-09-06T04:12:49.145665Z,2026-10-31T04:53:22.336072Z
+statusChanged,io.github.CSOAI-ORG/cqc-compliance-mcp,active,deprecated,,,2026-09-05T17:30:57.527314Z,2026-10-31T04:53:24.525773Z
+statusChanged,io.github.CSOAI-ORG/cra-compliance-mcp,active,deprecated,,,2026-06-30T03:52:51.810125Z,2026-10-31T04:53:26.718355Z
+statusChanged,io.github.CSOAI-ORG/crane-hire-cpcs-mcp,active,deprecated,,,2026-06-30T03:52:52.330221Z,2026-10-31T04:53:28.92173Z
+statusChanged,io.github.CSOAI-ORG/creativity-engine-mcp,active,deprecated,,,2026-06-30T03:52:52.861996Z,2026-10-31T04:53:31.120211Z
+statusChanged,io.github.CSOAI-ORG/crm-ai-mcp,active,deprecated,,,2026-06-30T03:52:53.4832Z,2026-10-31T04:53:33.314988Z
+statusChanged,io.github.CSOAI-ORG/cron-ai-mcp,active,deprecated,,,2026-06-30T03:52:53.975073Z,2026-10-31T04:53:35.510221Z
+statusChanged,io.github.CSOAI-ORG/crypto-tracker-ai-mcp,active,deprecated,,,2026-08-19T15:19:34.916997Z,2026-10-31T04:53:37.70143Z
+statusChanged,io.github.CSOAI-ORG/csoai,active,deprecated,,,2026-08-13T08:49:38.692731Z,2026-10-31T04:53:39.89115Z
+statusChanged,io.github.CSOAI-ORG/csoai-governance-crosswalk-mcp,active,deprecated,,,2026-09-06T04:12:56.175986Z,2026-10-31T04:53:42.090692Z
+statusChanged,io.github.CSOAI-ORG/csoai_defoneos_mcp,active,deprecated,,,2026-09-06T04:23:21.447396Z,2026-10-31T04:53:44.286314Z
+statusChanged,io.github.CSOAI-ORG/csrd-compliance-mcp,active,deprecated,,,2026-06-30T03:52:56.337879Z,2026-10-31T04:53:46.485713Z
+statusChanged,io.github.CSOAI-ORG/csv-analytics-mcp,active,deprecated,,,2026-06-30T03:52:56.902996Z,2026-10-31T04:53:48.685346Z
+statusChanged,io.github.CSOAI-ORG/csv-tools-ai-mcp,active,deprecated,,,2026-06-30T03:52:57.542576Z,2026-10-31T04:53:50.873722Z
+statusChanged,io.github.CSOAI-ORG/currency-converter-ai-mcp,active,deprecated,,,2026-06-30T03:52:58.105606Z,2026-10-31T04:53:53.066039Z
+statusChanged,io.github.CSOAI-ORG/customer-support-ai-mcp,active,deprecated,,,2026-06-30T03:52:58.611056Z,2026-10-31T04:53:55.257275Z
+statusChanged,io.github.CSOAI-ORG/cybersecurity-ai-mcp,active,deprecated,,,2026-06-30T03:52:59.140275Z,2026-10-31T04:53:57.452408Z
+statusChanged,io.github.CSOAI-ORG/data-science-ai-mcp,active,deprecated,,,2026-06-30T03:53:00.764538Z,2026-10-31T04:53:59.642819Z
+statusChanged,io.github.CSOAI-ORG/database-universal-mcp,active,deprecated,,,2026-06-30T03:53:01.255523Z,2026-10-31T04:54:01.839897Z
+statusChanged,io.github.CSOAI-ORG/dataprivacy-ai-mcp,active,deprecated,,,2026-06-30T03:53:01.802527Z,2026-10-31T04:54:04.031352Z
+statusChanged,io.github.CSOAI-ORG/date-calculator-ai-mcp,active,deprecated,,,2026-06-30T03:53:02.756343Z,2026-10-31T04:54:06.229748Z
+statusChanged,io.github.CSOAI-ORG/deepfake-detector-mcp,active,deprecated,,,2026-06-30T03:53:03.321471Z,2026-10-31T04:54:08.421118Z
+statusChanged,io.github.CSOAI-ORG/delboy-mcp,active,deprecated,,,2026-09-06T04:10:57.086077Z,2026-10-31T04:54:10.620848Z
+statusChanged,io.github.CSOAI-ORG/dependency-updater-ai-mcp,active,deprecated,,,2026-06-30T03:53:11.437689Z,2026-10-31T04:54:12.816247Z
+statusChanged,io.github.CSOAI-ORG/devops-ai-mcp,active,deprecated,,,2026-06-30T03:53:11.970339Z,2026-10-31T04:54:15.014289Z
+statusChanged,io.github.CSOAI-ORG/diff-ai-mcp,active,deprecated,,,2026-06-30T03:53:12.590433Z,2026-10-31T04:54:17.208873Z
+statusChanged,io.github.CSOAI-ORG/dispense-record-mcp,active,deprecated,,,2026-09-05T17:31:00.409593Z,2026-10-31T04:54:19.400509Z
+statusChanged,io.github.CSOAI-ORG/dlms-bridge-mcp,active,deprecated,,,2026-09-05T17:30:20.627203Z,2026-10-31T04:54:21.591854Z
+statusChanged,io.github.CSOAI-ORG/docker-helper-ai-mcp,active,deprecated,,,2026-06-30T03:53:14.227524Z,2026-10-31T04:54:23.78393Z
+statusChanged,io.github.CSOAI-ORG/dockerfile-generator-ai-mcp,active,deprecated,,,2026-06-30T03:53:14.82378Z,2026-10-31T04:54:25.983232Z
+statusChanged,io.github.CSOAI-ORG/document-comparison-ai-mcp,active,deprecated,,,2026-08-19T15:19:51.90078Z,2026-10-31T04:54:28.177928Z
+statusChanged,io.github.CSOAI-ORG/domiciliary-care-mcp,active,deprecated,,,2026-09-05T17:31:04.25029Z,2026-10-31T04:54:30.378551Z
+statusChanged,io.github.CSOAI-ORG/dora-compliance-mcp,active,deprecated,,,2026-08-19T15:19:53.442724Z,2026-10-31T04:54:32.605254Z
+statusChanged,io.github.CSOAI-ORG/dora-nis2-crosswalk-mcp,active,deprecated,,,2026-08-19T15:19:54.261932Z,2026-10-31T04:54:34.799135Z
+statusChanged,io.github.CSOAI-ORG/drone-airspace-governance-mcp,active,deprecated,,,2026-08-19T15:19:54.950959Z,2026-10-31T04:54:36.992272Z
+statusChanged,io.github.CSOAI-ORG/ecommerce-ai-mcp,active,deprecated,,,2026-08-19T15:19:55.650696Z,2026-10-31T04:54:39.184248Z
+statusChanged,io.github.CSOAI-ORG/edi-bridge-mcp,active,deprecated,,,2026-09-05T17:30:24.624566Z,2026-10-31T04:54:41.373493Z
+statusChanged,io.github.CSOAI-ORG/education-ai-mcp,active,deprecated,,,2026-08-19T15:19:57.439565Z,2026-10-31T04:54:43.572343Z
+statusChanged,io.github.CSOAI-ORG/email-automation-mcp,active,deprecated,,,2026-08-19T15:19:58.130882Z,2026-10-31T04:54:45.769255Z
+statusChanged,io.github.CSOAI-ORG/email-validator-ai-mcp,active,deprecated,,,2026-08-19T15:19:58.803759Z,2026-10-31T04:54:47.965109Z
+statusChanged,io.github.CSOAI-ORG/emoji-ai-mcp,active,deprecated,,,2026-08-19T15:19:59.550256Z,2026-10-31T04:54:50.156169Z
+statusChanged,io.github.CSOAI-ORG/encoder-ai-mcp,active,deprecated,,,2026-08-19T15:20:00.685933Z,2026-10-31T04:54:52.345408Z
+statusChanged,io.github.CSOAI-ORG/env-manager-ai-mcp,active,deprecated,,,2026-08-19T15:20:01.407495Z,2026-10-31T04:54:54.542179Z
+statusChanged,io.github.CSOAI-ORG/eu-ai-act-compliance-mcp,active,deprecated,,,2026-08-19T15:20:02.30908Z,2026-10-31T04:54:56.778349Z
+statusChanged,io.github.CSOAI-ORG/event-planning-ai-mcp,active,deprecated,,,2026-08-19T15:20:03.167376Z,2026-10-31T04:54:58.976434Z
+statusChanged,io.github.CSOAI-ORG/expense-tracker-ai-mcp,active,deprecated,,,2026-08-19T15:20:03.867451Z,2026-10-31T04:55:01.16889Z
+statusChanged,io.github.CSOAI-ORG/explainability-report-mcp,active,deprecated,,,2026-08-19T15:20:04.739483Z,2026-10-31T04:55:03.363092Z
+statusChanged,io.github.CSOAI-ORG/faker-ai-mcp,active,deprecated,,,2026-08-19T15:20:05.860493Z,2026-10-31T04:55:05.567429Z
+statusChanged,io.github.CSOAI-ORG/fda-samd-mcp,active,deprecated,,,2026-08-19T15:20:07.205039Z,2026-10-31T04:55:07.759192Z
+statusChanged,io.github.CSOAI-ORG/feedback-analyzer-ai-mcp,active,deprecated,,,2026-08-19T15:20:08.291442Z,2026-10-31T04:55:09.955395Z
+statusChanged,io.github.CSOAI-ORG/file-organizer-ai-mcp,active,deprecated,,,2026-08-19T15:20:09.209096Z,2026-10-31T04:55:12.150542Z
+statusChanged,io.github.CSOAI-ORG/firmware-attestation-mcp,active,deprecated,,,2026-06-13T06:21:38.132105Z,2026-10-31T04:55:14.341149Z
+statusChanged,io.github.CSOAI-ORG/fishkeeper-ai-mcp,active,deprecated,,,2026-08-19T15:20:10.27801Z,2026-10-31T04:55:16.535701Z
+statusChanged,io.github.CSOAI-ORG/fitness-ai-mcp,active,deprecated,,,2026-08-19T15:20:11.273547Z,2026-10-31T04:55:18.731085Z
+statusChanged,io.github.CSOAI-ORG/fix-bridge-mcp,active,deprecated,,,2026-09-05T17:30:27.698453Z,2026-10-31T04:55:20.919765Z
+statusChanged,io.github.CSOAI-ORG/flashcard-ai-mcp,active,deprecated,,,2026-08-19T15:20:13.219663Z,2026-10-31T04:55:23.109523Z
+statusChanged,io.github.CSOAI-ORG/flight-logger-mcp,active,deprecated,,,2026-08-19T15:20:14.067796Z,2026-10-31T04:55:25.300831Z
+statusChanged,io.github.CSOAI-ORG/focus-timer-ai-mcp,active,deprecated,,,2026-08-19T15:20:15.14813Z,2026-10-31T04:55:27.501474Z
+statusChanged,io.github.CSOAI-ORG/fsa-food-safety-mcp,active,deprecated,,,2026-08-19T15:21:09.196108Z,2026-10-31T04:55:29.690662Z
+statusChanged,io.github.CSOAI-ORG/gardening-ai-mcp,active,deprecated,,,2026-08-19T15:20:16.390214Z,2026-10-31T04:55:31.885524Z
+statusChanged,io.github.CSOAI-ORG/gdpr-compliance-ai-mcp,active,deprecated,,,2026-08-19T15:20:17.045725Z,2026-10-31T04:55:34.080353Z
+statusChanged,io.github.CSOAI-ORG/geolocation-ai-mcp,active,deprecated,,,2026-08-19T15:20:17.625255Z,2026-10-31T04:55:36.272805Z
+statusChanged,io.github.CSOAI-ORG/git-helper-ai-mcp,active,deprecated,,,2026-08-19T15:20:18.248645Z,2026-10-31T04:55:38.463923Z
+statusChanged,io.github.CSOAI-ORG/gods-eye-geospatial-mcp,active,deprecated,,,2026-08-19T15:20:18.846856Z,2026-10-31T04:55:40.657319Z
+statusChanged,io.github.CSOAI-ORG/gos-claim-validator-mcp,active,deprecated,,,2026-09-05T17:31:07.806414Z,2026-10-31T04:55:42.862066Z
+statusChanged,io.github.CSOAI-ORG/grabhire-ai-mcp,active,deprecated,,,2026-09-05T17:31:10.503264Z,2026-10-31T04:55:45.060745Z
+statusChanged,io.github.CSOAI-ORG/grammar-fix-ai-mcp,active,deprecated,,,2026-08-19T15:20:20.209605Z,2026-10-31T04:55:47.251687Z
+statusChanged,io.github.CSOAI-ORG/gs1-bridge-mcp,active,deprecated,,,2026-09-05T17:30:31.967684Z,2026-10-31T04:55:49.447257Z
+statusChanged,io.github.CSOAI-ORG/gspc,active,deprecated,,,2026-10-08T00:52:17.587811Z,2026-10-31T04:55:51.679628Z
+statusChanged,io.github.CSOAI-ORG/habit-tracker-ai-mcp,active,deprecated,,,2026-08-19T15:20:22.028537Z,2026-10-31T04:55:53.880424Z
+statusChanged,io.github.CSOAI-ORG/hash-utils-ai-mcp,active,deprecated,,,2026-08-19T15:20:22.8502Z,2026-10-31T04:55:56.079406Z
+statusChanged,io.github.CSOAI-ORG/haulage-uk-compliance-mcp,active,deprecated,,,2026-08-19T15:20:23.590646Z,2026-10-31T04:55:58.270037Z
+statusChanged,io.github.CSOAI-ORG/health-check-ai-mcp,active,deprecated,,,2026-08-19T15:20:24.367811Z,2026-10-31T04:56:00.468907Z
+statusChanged,io.github.CSOAI-ORG/healthcare-ai-governance-mcp,active,deprecated,,,2026-08-19T15:20:25.954937Z,2026-10-31T04:56:02.658166Z
+statusChanged,io.github.CSOAI-ORG/healthcare-fhir-mcp,active,deprecated,,,2026-08-19T15:20:26.948697Z,2026-10-31T04:56:04.857239Z
+statusChanged,io.github.CSOAI-ORG/hipaa-compliance-mcp,active,deprecated,,,2026-08-19T15:20:28.07035Z,2026-10-31T04:56:07.05144Z
+statusChanged,io.github.CSOAI-ORG/hl7-fhir-bridge-mcp,active,deprecated,,,2026-09-05T17:30:35.549573Z,2026-10-31T04:56:09.237402Z
+statusChanged,io.github.CSOAI-ORG/hr-management-ai-mcp,active,deprecated,,,2026-08-19T15:20:30.295367Z,2026-10-31T04:56:11.436031Z
+statusChanged,io.github.CSOAI-ORG/html-parser-ai-mcp,active,deprecated,,,2026-08-19T15:20:31.167945Z,2026-10-31T04:56:13.631384Z
+statusChanged,io.github.CSOAI-ORG/hydration-reminder-ai-mcp,active,deprecated,,,2026-08-19T15:20:31.835081Z,2026-10-31T04:56:15.822088Z
+statusChanged,io.github.CSOAI-ORG/icon-generator-ai-mcp,active,deprecated,,,2026-08-19T15:20:32.562157Z,2026-10-31T04:56:18.020092Z
+statusChanged,io.github.CSOAI-ORG/image-metadata-ai-mcp,active,deprecated,,,2026-08-19T15:20:33.411171Z,2026-10-31T04:56:20.214723Z
+statusChanged,io.github.CSOAI-ORG/insurance-verification-mcp,active,deprecated,,,2026-08-19T15:20:34.316946Z,2026-10-31T04:56:22.407052Z
+statusChanged,io.github.mattmohandiss/cad-mcp-server,active,deprecated,,,2026-10-19T01:53:40.175764Z,2026-10-31T00:21:45.577973Z
+statusChanged,io.github.shichuanqiong/agoradm,active,deprecated,,,2026-09-03T19:46:42.883629Z,2026-10-31T00:08:01.268644Z
+statusChanged,io.github.x402-video/mcp,active,deprecated,,,2026-06-11T16:59:06.316073Z,2026-10-31T04:54:45.211778Z

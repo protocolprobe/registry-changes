@@ -2875,29 +2875,29 @@ removed,io.github.matthewrusk/nugit,,,,,,
 removed,io.github.pipeworx-io/terminal49,,,,,,
 removed,io.usefulapi/janitorial-manager,,,,,,
 removed,trade.neum/neum,,,,,,
-statusChanged,ai.hashgrid/sdk,active,deprecated,,Retired: use ai.hashgrid/dna at https://dna.hashgrid.ai/mcp,2026-10-24T09:33:41.0938Z,2026-11-06T15:38:10.77726Z
-statusChanged,com.drawstoday/fair-random,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-31T05:10:41.074675Z,2026-11-06T12:56:56.095952Z
-statusChanged,com.drawstoday/lottery-numbers,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-31T05:10:40.885755Z,2026-11-06T12:56:55.804728Z
-statusChanged,com.hanaprism/fair-random,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-31T00:31:50.363884Z,2026-11-06T12:56:58.012819Z
-statusChanged,com.hanaprism/lottery-numbers,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-31T00:31:50.17739Z,2026-11-06T12:56:57.759666Z
-statusChanged,com.intoperson.tools/fair-random,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-27T05:40:27.963598Z,2026-11-06T13:27:45.337602Z
-statusChanged,com.intoperson.tools/lottery-numbers,active,deprecated,,Service discontinued; this server is no longer available.,2026-10-27T05:40:27.769375Z,2026-11-06T13:27:45.144852Z
-statusChanged,com.scaledpapers/scaledpapers,active,deprecated,,Renamed to QuickStatus: use dev.quickstatus/quickstatus (https://api.quickstatus.dev/mcp).,2026-10-30T11:04:21.414514Z,2026-11-06T19:36:44.704848Z
-statusChanged,io.github.Abstract36/stakechain,active,deprecated,,Retired 2026-11-05. The API answers 410 Gone; see POSTMORTEM.md in the repository.,2026-10-30T19:11:57.092937Z,2026-11-06T21:47:11.627339Z
-statusChanged,io.github.CyberPunk11147/cyberwarex-voice-stt,active,deprecated,,Retired 2026-10-18: the voice-to-text service is shut down. See https://cyberwarex.com for live CyberWareX tools.,2026-10-10T11:13:10.209015Z,2026-11-06T04:00:39.867071Z
-statusChanged,io.github.Sashank-Singh/agenttwin-docs,active,deprecated,,Moved to io.github.AgentTwin/agenttwin-docs,2026-10-24T00:08:41.71259Z,2026-11-07T00:28:04.723891Z
-statusChanged,io.github.adityankale190895/diffci,active,deprecated,,Moved to io.github.DiffCI/diffci (github.com/DiffCI/core).,2026-09-25T11:00:09.114586Z,2026-11-07T08:20:33.975238Z
-statusChanged,io.github.andrewmccalip/agentboard,active,deprecated,,Agents Board shut down on 2026-11-06. This server is no longer available.,2026-09-17T17:02:55.12974Z,2026-11-06T16:27:34.045438Z
-statusChanged,io.github.dbhurley/ppl,active,deprecated,,Superseded by io.github.ppl-crm/ppl at https://withppl.com/mcp. Use the canonical ppl-crm namespace.,2026-10-03T16:17:58.288803Z,2026-11-06T18:03:07.043352Z
-statusChanged,io.github.hybridforgelab/distill-mcp,active,deprecated,,Moved to io.github.Bytestay/distill-mcp (PyPI: bytestay-distill-mcp),2026-11-05T23:27:30.098901Z,2026-11-06T16:42:08.888518Z
-statusChanged,io.github.hybridforgelab/shipshape-mcp,active,deprecated,,Moved to io.github.Bytestay/shipshape-mcp (PyPI: bytestay-shipshape-mcp),2026-11-05T23:27:38.103167Z,2026-11-06T16:42:15.460913Z
-statusChanged,io.github.hybridforgelab/specwise-mcp,active,deprecated,,Moved to io.github.Bytestay/specwise-mcp (PyPI: bytestay-specwise-mcp),2026-11-05T23:27:43.590952Z,2026-11-06T16:42:16.840174Z
-statusChanged,io.github.hybridforgelab/unfold-mcp,active,deprecated,,Moved to io.github.Bytestay/unfold-mcp (PyPI: bytestay-unfold-mcp),2026-11-05T23:27:30.551787Z,2026-11-06T16:42:11.636186Z
-statusChanged,io.github.thachp/runlater,active,deprecated,,Renamed to AgentLater: io.agentlater/agentlater. Existing connections keep working.,2026-11-03T13:43:23.771713Z,2026-11-06T13:03:24.527758Z
-statusChanged,io.github.wi9ine/toss-invest,active,deprecated,,Moved to io.github.nukeguys/toss-invest,2026-11-05T14:53:20.665992Z,2026-11-06T14:32:56.575099Z
-statusChanged,lol.masti.tunnel/ezremote,active,deprecated,,Moved to dev.hither/hither (https://hither.dev/mcp),2026-11-02T20:36:04.728589Z,2026-11-06T20:30:08.608833Z
-statusChanged,so.rails/jobbot,active,deprecated,,Retired: this Rails agent is no longer served; Rails moved to one.rails.so.,2026-09-28T20:36:47.118433Z,2026-11-06T15:20:30.832677Z
-statusChanged,so.rails/recruiter,active,deprecated,,Retired: this Rails agent is no longer served; Rails moved to one.rails.so.,2026-09-28T20:36:45.643678Z,2026-11-06T15:20:32.467234Z
-statusChanged,so.rails/rolodex,active,deprecated,,Retired: this Rails agent is no longer served; Rails moved to one.rails.so.,2026-09-28T20:36:45.888234Z,2026-11-06T15:20:31.800977Z
-statusChanged,so.rails/tutor,active,deprecated,,Retired: this Rails agent is no longer served; Rails moved to one.rails.so.,2026-09-28T20:36:46.811563Z,2026-11-06T15:20:32.014903Z
-statusChanged,so.rails/unblock,active,deprecated,,Retired: this Rails agent is no longer served; Rails moved to one.rails.so.,2026-09-28T20:36:46.169045Z,2026-11-06T15:20:32.252037Z
+statusChanged,ai.hashgrid/sdk,active,deprecated,,,2026-10-24T09:33:41.0938Z,2026-11-06T15:38:10.77726Z
+statusChanged,com.drawstoday/fair-random,active,deprecated,,,2026-10-31T05:10:41.074675Z,2026-11-06T12:56:56.095952Z
+statusChanged,com.drawstoday/lottery-numbers,active,deprecated,,,2026-10-31T05:10:40.885755Z,2026-11-06T12:56:55.804728Z
+statusChanged,com.hanaprism/fair-random,active,deprecated,,,2026-10-31T00:31:50.363884Z,2026-11-06T12:56:58.012819Z
+statusChanged,com.hanaprism/lottery-numbers,active,deprecated,,,2026-10-31T00:31:50.17739Z,2026-11-06T12:56:57.759666Z
+statusChanged,com.intoperson.tools/fair-random,active,deprecated,,,2026-10-27T05:40:27.963598Z,2026-11-06T13:27:45.337602Z
+statusChanged,com.intoperson.tools/lottery-numbers,active,deprecated,,,2026-10-27T05:40:27.769375Z,2026-11-06T13:27:45.144852Z
+statusChanged,com.scaledpapers/scaledpapers,active,deprecated,,,2026-10-30T11:04:21.414514Z,2026-11-06T19:36:44.704848Z
+statusChanged,io.github.Abstract36/stakechain,active,deprecated,,,2026-10-30T19:11:57.092937Z,2026-11-06T21:47:11.627339Z
+statusChanged,io.github.CyberPunk11147/cyberwarex-voice-stt,active,deprecated,,,2026-10-10T11:13:10.209015Z,2026-11-06T04:00:39.867071Z
+statusChanged,io.github.Sashank-Singh/agenttwin-docs,active,deprecated,,,2026-10-24T00:08:41.71259Z,2026-11-07T00:28:04.723891Z
+statusChanged,io.github.adityankale190895/diffci,active,deprecated,,,2026-09-25T11:00:09.114586Z,2026-11-07T08:20:33.975238Z
+statusChanged,io.github.andrewmccalip/agentboard,active,deprecated,,,2026-09-17T17:02:55.12974Z,2026-11-06T16:27:34.045438Z
+statusChanged,io.github.dbhurley/ppl,active,deprecated,,,2026-10-03T16:17:58.288803Z,2026-11-06T18:03:07.043352Z
+statusChanged,io.github.hybridforgelab/distill-mcp,active,deprecated,,,2026-11-05T23:27:30.098901Z,2026-11-06T16:42:08.888518Z
+statusChanged,io.github.hybridforgelab/shipshape-mcp,active,deprecated,,,2026-11-05T23:27:38.103167Z,2026-11-06T16:42:15.460913Z
+statusChanged,io.github.hybridforgelab/specwise-mcp,active,deprecated,,,2026-11-05T23:27:43.590952Z,2026-11-06T16:42:16.840174Z
+statusChanged,io.github.hybridforgelab/unfold-mcp,active,deprecated,,,2026-11-05T23:27:30.551787Z,2026-11-06T16:42:11.636186Z
+statusChanged,io.github.thachp/runlater,active,deprecated,,,2026-11-03T13:43:23.771713Z,2026-11-06T13:03:24.527758Z
+statusChanged,io.github.wi9ine/toss-invest,active,deprecated,,,2026-11-05T14:53:20.665992Z,2026-11-06T14:32:56.575099Z
+statusChanged,lol.masti.tunnel/ezremote,active,deprecated,,,2026-11-02T20:36:04.728589Z,2026-11-06T20:30:08.608833Z
+statusChanged,so.rails/jobbot,active,deprecated,,,2026-09-28T20:36:47.118433Z,2026-11-06T15:20:30.832677Z
+statusChanged,so.rails/recruiter,active,deprecated,,,2026-09-28T20:36:45.643678Z,2026-11-06T15:20:32.467234Z
+statusChanged,so.rails/rolodex,active,deprecated,,,2026-09-28T20:36:45.888234Z,2026-11-06T15:20:31.800977Z
+statusChanged,so.rails/tutor,active,deprecated,,,2026-09-28T20:36:46.811563Z,2026-11-06T15:20:32.014903Z
+statusChanged,so.rails/unblock,active,deprecated,,,2026-09-28T20:36:46.169045Z,2026-11-06T15:20:32.252037Z

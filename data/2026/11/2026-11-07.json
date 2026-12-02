@@ -11351,10 +11351,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: use ai.hashgrid/dna at https://dna.hashgrid.ai/mcp"
-      },
       "updatedAt": {
         "from": "2026-10-24T09:33:41.0938Z",
         "to": "2026-11-06T15:38:10.77726Z"
@@ -11365,10 +11361,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
       },
       "updatedAt": {
         "from": "2026-10-31T05:10:41.074675Z",
@@ -11381,10 +11373,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-31T05:10:40.885755Z",
         "to": "2026-11-06T12:56:55.804728Z"
@@ -11395,10 +11383,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
       },
       "updatedAt": {
         "from": "2026-10-31T00:31:50.363884Z",
@@ -11411,10 +11395,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-31T00:31:50.17739Z",
         "to": "2026-11-06T12:56:57.759666Z"
@@ -11425,10 +11405,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
       },
       "updatedAt": {
         "from": "2026-10-27T05:40:27.963598Z",
@@ -11441,10 +11417,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued; this server is no longer available."
-      },
       "updatedAt": {
         "from": "2026-10-27T05:40:27.769375Z",
         "to": "2026-11-06T13:27:45.144852Z"
@@ -11455,10 +11427,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to QuickStatus: use dev.quickstatus/quickstatus (https://api.quickstatus.dev/mcp)."
       },
       "updatedAt": {
         "from": "2026-10-30T11:04:21.414514Z",
@@ -11471,10 +11439,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-11-05. The API answers 410 Gone; see POSTMORTEM.md in the repository."
-      },
       "updatedAt": {
         "from": "2026-10-30T19:11:57.092937Z",
         "to": "2026-11-06T21:47:11.627339Z"
@@ -11485,10 +11449,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 2026-10-18: the voice-to-text service is shut down. See https://cyberwarex.com for live CyberWareX tools."
       },
       "updatedAt": {
         "from": "2026-10-10T11:13:10.209015Z",
@@ -11501,10 +11461,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.AgentTwin/agenttwin-docs"
-      },
       "updatedAt": {
         "from": "2026-10-24T00:08:41.71259Z",
         "to": "2026-11-07T00:28:04.723891Z"
@@ -11515,10 +11471,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.DiffCI/diffci (github.com/DiffCI/core)."
       },
       "updatedAt": {
         "from": "2026-09-25T11:00:09.114586Z",
@@ -11531,10 +11483,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Agents Board shut down on 2026-11-06. This server is no longer available."
-      },
       "updatedAt": {
         "from": "2026-09-17T17:02:55.12974Z",
         "to": "2026-11-06T16:27:34.045438Z"
@@ -11545,10 +11493,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by io.github.ppl-crm/ppl at https://withppl.com/mcp. Use the canonical ppl-crm namespace."
       },
       "updatedAt": {
         "from": "2026-10-03T16:17:58.288803Z",
@@ -11561,10 +11505,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Bytestay/distill-mcp (PyPI: bytestay-distill-mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-05T23:27:30.098901Z",
         "to": "2026-11-06T16:42:08.888518Z"
@@ -11575,10 +11515,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Bytestay/shipshape-mcp (PyPI: bytestay-shipshape-mcp)"
       },
       "updatedAt": {
         "from": "2026-11-05T23:27:38.103167Z",
@@ -11591,10 +11527,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Bytestay/specwise-mcp (PyPI: bytestay-specwise-mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-05T23:27:43.590952Z",
         "to": "2026-11-06T16:42:16.840174Z"
@@ -11605,10 +11537,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Bytestay/unfold-mcp (PyPI: bytestay-unfold-mcp)"
       },
       "updatedAt": {
         "from": "2026-11-05T23:27:30.551787Z",
@@ -11621,10 +11549,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to AgentLater: io.agentlater/agentlater. Existing connections keep working."
-      },
       "updatedAt": {
         "from": "2026-11-03T13:43:23.771713Z",
         "to": "2026-11-06T13:03:24.527758Z"
@@ -11635,10 +11559,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.nukeguys/toss-invest"
       },
       "updatedAt": {
         "from": "2026-11-05T14:53:20.665992Z",
@@ -11651,10 +11571,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to dev.hither/hither (https://hither.dev/mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-02T20:36:04.728589Z",
         "to": "2026-11-06T20:30:08.608833Z"
@@ -11665,10 +11581,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: this Rails agent is no longer served; Rails moved to one.rails.so."
       },
       "updatedAt": {
         "from": "2026-09-28T20:36:47.118433Z",
@@ -11681,10 +11593,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: this Rails agent is no longer served; Rails moved to one.rails.so."
-      },
       "updatedAt": {
         "from": "2026-09-28T20:36:45.643678Z",
         "to": "2026-11-06T15:20:32.467234Z"
@@ -11695,10 +11603,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: this Rails agent is no longer served; Rails moved to one.rails.so."
       },
       "updatedAt": {
         "from": "2026-09-28T20:36:45.888234Z",
@@ -11711,10 +11615,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: this Rails agent is no longer served; Rails moved to one.rails.so."
-      },
       "updatedAt": {
         "from": "2026-09-28T20:36:46.811563Z",
         "to": "2026-11-06T15:20:32.014903Z"
@@ -11725,10 +11625,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: this Rails agent is no longer served; Rails moved to one.rails.so."
       },
       "updatedAt": {
         "from": "2026-09-28T20:36:46.169045Z",

@@ -2291,13 +2291,13 @@ removed,io.github.zw008/vmware-storage,,,,,,
 removed,io.github.zw008/vmware-vdi,,,,,,
 removed,io.github.zw008/vmware-vks,,,,,,
 removed,kr.xdata/xdata-mcp,,,,,,
-statusChanged,com.darmousseh/habits-guard,active,deprecated,,The hosted service is retired; the endpoint no longer answers.,2026-11-12T21:46:59.456283Z,2026-11-15T02:06:31.073305Z
-statusChanged,com.snagcast/snagcast,active,deprecated,,Snagcast is now Wuai. Use app.wuai/wuai (https://wuai.app/mcp).,2026-10-30T16:54:48.7978Z,2026-11-15T01:59:03.865864Z
-statusChanged,com.terudo/docs,active,deprecated,,"Merged into com.terudo/partner: one server at https://terudo.com/mcp/ (docs without a key, your account with one)",2026-11-13T20:52:22.047909Z,2026-11-14T14:09:35.21704Z
-statusChanged,com.uncommonear/mcp,active,deprecated,,Renamed to com.uncommonear/free-music-sound-effects,2026-10-29T01:41:24.285384Z,2026-11-14T18:03:28.997646Z
-statusChanged,io.github.ANTONDrakon/duebuddy-invoices,active,deprecated,,Moved to work.duebuddy/invoices,2026-10-08T18:35:35.455879Z,2026-11-15T02:03:02.154567Z
-statusChanged,io.github.RunTimeAdmin/archipelago-x402-mcp,active,deprecated,,Archipelago has been retired; this server no longer works.,2026-10-29T22:48:06.423961Z,2026-11-14T15:56:13.269703Z
-statusChanged,io.github.ZzNible/network-evidence,active,deprecated,,Historical v0.0.2 Cloud Run endpoint is not a verified current NE Suite v1.2.1 service. Use the signed local source and offline MCP setup: https://github.com/ZzNible/network-evidence/blob/main/docs/START_HERE.md,2026-10-09T08:27:11.580133Z,2026-11-14T14:59:18.951249Z
-statusChanged,io.github.agteo/goyondo,active,deprecated,,Moved to run.goyondo/goyondo,2026-11-10T15:11:31.447191Z,2026-11-14T16:44:12.204225Z
-statusChanged,io.github.hbenabdallah/phpgraph,active,deprecated,,Moved to io.github.alpine-ronin/phpgraph,2026-11-13T17:59:07.808873Z,2026-11-14T18:41:53.613841Z
-statusChanged,kr.enterads/free-shorts,active,deprecated,,Moved to kr.videocreate/free-shorts (https://videocreate.kr/mcp),2026-11-13T15:04:19.897646Z,2026-11-14T18:14:26.44226Z
+statusChanged,com.darmousseh/habits-guard,active,deprecated,,,2026-11-12T21:46:59.456283Z,2026-11-15T02:06:31.073305Z
+statusChanged,com.snagcast/snagcast,active,deprecated,,,2026-10-30T16:54:48.7978Z,2026-11-15T01:59:03.865864Z
+statusChanged,com.terudo/docs,active,deprecated,,,2026-11-13T20:52:22.047909Z,2026-11-14T14:09:35.21704Z
+statusChanged,com.uncommonear/mcp,active,deprecated,,,2026-10-29T01:41:24.285384Z,2026-11-14T18:03:28.997646Z
+statusChanged,io.github.ANTONDrakon/duebuddy-invoices,active,deprecated,,,2026-10-08T18:35:35.455879Z,2026-11-15T02:03:02.154567Z
+statusChanged,io.github.RunTimeAdmin/archipelago-x402-mcp,active,deprecated,,,2026-10-29T22:48:06.423961Z,2026-11-14T15:56:13.269703Z
+statusChanged,io.github.ZzNible/network-evidence,active,deprecated,,,2026-10-09T08:27:11.580133Z,2026-11-14T14:59:18.951249Z
+statusChanged,io.github.agteo/goyondo,active,deprecated,,,2026-11-10T15:11:31.447191Z,2026-11-14T16:44:12.204225Z
+statusChanged,io.github.hbenabdallah/phpgraph,active,deprecated,,,2026-11-13T17:59:07.808873Z,2026-11-14T18:41:53.613841Z
+statusChanged,kr.enterads/free-shorts,active,deprecated,,,2026-11-13T15:04:19.897646Z,2026-11-14T18:14:26.44226Z

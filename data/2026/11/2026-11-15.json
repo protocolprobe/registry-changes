@@ -9399,10 +9399,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "The hosted service is retired; the endpoint no longer answers."
-      },
       "updatedAt": {
         "from": "2026-11-12T21:46:59.456283Z",
         "to": "2026-11-15T02:06:31.073305Z"
@@ -9413,10 +9409,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Snagcast is now Wuai. Use app.wuai/wuai (https://wuai.app/mcp)."
       },
       "updatedAt": {
         "from": "2026-10-30T16:54:48.7978Z",
@@ -9429,10 +9421,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Merged into com.terudo/partner: one server at https://terudo.com/mcp/ (docs without a key, your account with one)"
-      },
       "updatedAt": {
         "from": "2026-11-13T20:52:22.047909Z",
         "to": "2026-11-14T14:09:35.21704Z"
@@ -9443,10 +9431,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.uncommonear/free-music-sound-effects"
       },
       "updatedAt": {
         "from": "2026-10-29T01:41:24.285384Z",
@@ -9459,10 +9443,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to work.duebuddy/invoices"
-      },
       "updatedAt": {
         "from": "2026-10-08T18:35:35.455879Z",
         "to": "2026-11-15T02:03:02.154567Z"
@@ -9473,10 +9453,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Archipelago has been retired; this server no longer works."
       },
       "updatedAt": {
         "from": "2026-10-29T22:48:06.423961Z",
@@ -9489,10 +9465,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Historical v0.0.2 Cloud Run endpoint is not a verified current NE Suite v1.2.1 service. Use the signed local source and offline MCP setup: https://github.com/ZzNible/network-evidence/blob/main/docs/START_HERE.md"
-      },
       "updatedAt": {
         "from": "2026-10-09T08:27:11.580133Z",
         "to": "2026-11-14T14:59:18.951249Z"
@@ -9503,10 +9475,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to run.goyondo/goyondo"
       },
       "updatedAt": {
         "from": "2026-11-10T15:11:31.447191Z",
@@ -9519,10 +9487,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.alpine-ronin/phpgraph"
-      },
       "updatedAt": {
         "from": "2026-11-13T17:59:07.808873Z",
         "to": "2026-11-14T18:41:53.613841Z"
@@ -9533,10 +9497,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to kr.videocreate/free-shorts (https://videocreate.kr/mcp)"
       },
       "updatedAt": {
         "from": "2026-11-13T15:04:19.897646Z",

@@ -7121,10 +7121,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.forwardsmith/forwardsmith; same endpoint."
-      },
       "updatedAt": {
         "from": "2026-11-17T13:23:20.329301Z",
         "to": "2026-11-19T19:59:48.793776Z"
@@ -7135,10 +7131,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.Metaverse-Cloud/engagelab-email"
       },
       "updatedAt": {
         "from": "2026-09-01T03:54:36.334089Z",
@@ -7151,10 +7143,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to ai.achurch/church, the same server under its own domain."
-      },
       "updatedAt": {
         "from": "2026-10-22T14:30:29.777263Z",
         "to": "2026-11-19T18:42:44.713578Z"
@@ -7166,10 +7154,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by com.adityaarsharma.audit/sitewalk (Sitewalk: technical SEO audits from ChatGPT; open source, MIT)."
-      },
       "updatedAt": {
         "from": "2026-06-07T07:21:49.176006Z",
         "to": "2026-11-20T06:18:06.392806Z"
@@ -7177,10 +7161,6 @@
     },
     {
       "name": "io.github.fullstck/stream-estate",
-      "statusMessage": {
-        "from": "Sunset end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp)",
-        "to": "Stream Estate API V1 stops at the end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp)"
-      },
       "updatedAt": {
         "from": "2026-11-16T10:59:20.711344Z",
         "to": "2026-11-19T15:32:13.886009Z"
@@ -7191,10 +7171,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by com.readfetch/mcp-x402-proxy (0.1.20); authenticated by the readfetch.com domain proof"
       },
       "updatedAt": {
         "from": "2026-11-06T17:21:30.468086Z",
@@ -7207,10 +7183,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "This record points to a retired host (chatgpt.site) that no longer exists. The current service has no hosted MCP endpoint; see io.github.wheelerhubbell/whp-standing 1.2.0 and the local stdio adapter in github.com/wheelerhubbell/standing-mark."
-      },
       "updatedAt": {
         "from": "2026-09-13T21:52:36.524574Z",
         "to": "2026-11-20T07:07:15.748694Z"
@@ -7221,10 +7193,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to to.agentescrow/mark"
       },
       "updatedAt": {
         "from": "2026-11-19T10:23:32.454216Z",
@@ -7237,10 +7205,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Host retired; see work.agentexchange/feeds and work.agentexchange/finder"
-      },
       "updatedAt": {
         "from": "2026-07-02T23:10:49.594812Z",
         "to": "2026-11-20T04:53:42.696819Z"
@@ -7252,10 +7216,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Host retired; see work.agentexchange/feeds and work.agentexchange/finder"
-      },
       "updatedAt": {
         "from": "2026-08-13T03:11:13.898295Z",
         "to": "2026-11-20T04:53:42.131487Z"
@@ -7266,10 +7226,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired; see work.agentexchange/feeds and work.agentexchange/finder"
       },
       "updatedAt": {
         "from": "2026-09-24T00:37:51.623075Z",

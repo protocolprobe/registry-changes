@@ -2569,14 +2569,14 @@ removed,dev.workers.w0arvg81zlgf.x402-exp/agent-utilities,,,,,,
 removed,dev.workers.w0arvg81zlgf.x402-precheck/precheck,,,,,,
 removed,io.github.mithgalalfayez/nullclear,,,,,,
 removed,io.github.xjpru/xentropy-notes,,,,,,
-statusChanged,com.forwardsmith/buyer-desk,active,deprecated,,Renamed to com.forwardsmith/forwardsmith; same endpoint.,2026-11-17T13:23:20.329301Z,2026-11-19T19:59:48.793776Z
-statusChanged,io.github.R1ghtHereWaiting/engagelab-email,active,deprecated,,Moved to io.github.Metaverse-Cloud/engagelab-email,2026-09-01T03:54:36.334089Z,2026-11-20T06:15:19.916528Z
-statusChanged,io.github.a-church-ai/church,active,deprecated,,"Moved to ai.achurch/church, the same server under its own domain.",2026-10-22T14:30:29.777263Z,2026-11-19T18:42:44.713578Z
-statusChanged,io.github.adityaarsharma/librecrawl-technical-seo-audit-mcp,active,deprecated,,"Superseded by com.adityaarsharma.audit/sitewalk (Sitewalk: technical SEO audits from ChatGPT; open source, MIT).",2026-06-07T07:21:49.176006Z,2026-11-20T06:18:06.392806Z
-statusChanged,io.github.fullstck/stream-estate,,,Sunset end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp),Stream Estate API V1 stops at the end of February 2027. Use estate.stream/mcp (https://api-v2.stream.estate/mcp),2026-11-16T10:59:20.711344Z,2026-11-19T15:32:13.886009Z
-statusChanged,io.github.readfetch/mcp-x402-proxy,active,deprecated,,Superseded by com.readfetch/mcp-x402-proxy (0.1.20); authenticated by the readfetch.com domain proof,2026-11-06T17:21:30.468086Z,2026-11-20T11:48:35.718721Z
-statusChanged,io.github.wheelerhubbell/decision-integrity,active,deprecated,,This record points to a retired host (chatgpt.site) that no longer exists. The current service has no hosted MCP endpoint; see io.github.wheelerhubbell/whp-standing 1.2.0 and the local stdio adapter in github.com/wheelerhubbell/standing-mark.,2026-09-13T21:52:36.524574Z,2026-11-20T07:07:15.748694Z
-statusChanged,io.github.yuvlero/mark,active,deprecated,,Moved to to.agentescrow/mark,2026-11-19T10:23:32.454216Z,2026-11-20T07:42:09.799828Z
-statusChanged,work.agentexchange.planets/agent-planets,active,deprecated,,Host retired; see work.agentexchange/feeds and work.agentexchange/finder,2026-07-02T23:10:49.594812Z,2026-11-20T04:53:42.696819Z
-statusChanged,work.agentexchange.tooldrift/monitor,active,deprecated,,Host retired; see work.agentexchange/feeds and work.agentexchange/finder,2026-08-13T03:11:13.898295Z,2026-11-20T04:53:42.131487Z
-statusChanged,work.agentexchange/measured-data,active,deprecated,,Retired; see work.agentexchange/feeds and work.agentexchange/finder,2026-09-24T00:37:51.623075Z,2026-11-20T04:54:05.602462Z
+statusChanged,com.forwardsmith/buyer-desk,active,deprecated,,,2026-11-17T13:23:20.329301Z,2026-11-19T19:59:48.793776Z
+statusChanged,io.github.R1ghtHereWaiting/engagelab-email,active,deprecated,,,2026-09-01T03:54:36.334089Z,2026-11-20T06:15:19.916528Z
+statusChanged,io.github.a-church-ai/church,active,deprecated,,,2026-10-22T14:30:29.777263Z,2026-11-19T18:42:44.713578Z
+statusChanged,io.github.adityaarsharma/librecrawl-technical-seo-audit-mcp,active,deprecated,,,2026-06-07T07:21:49.176006Z,2026-11-20T06:18:06.392806Z
+statusChanged,io.github.fullstck/stream-estate,,,,,2026-11-16T10:59:20.711344Z,2026-11-19T15:32:13.886009Z
+statusChanged,io.github.readfetch/mcp-x402-proxy,active,deprecated,,,2026-11-06T17:21:30.468086Z,2026-11-20T11:48:35.718721Z
+statusChanged,io.github.wheelerhubbell/decision-integrity,active,deprecated,,,2026-09-13T21:52:36.524574Z,2026-11-20T07:07:15.748694Z
+statusChanged,io.github.yuvlero/mark,active,deprecated,,,2026-11-19T10:23:32.454216Z,2026-11-20T07:42:09.799828Z
+statusChanged,work.agentexchange.planets/agent-planets,active,deprecated,,,2026-07-02T23:10:49.594812Z,2026-11-20T04:53:42.696819Z
+statusChanged,work.agentexchange.tooldrift/monitor,active,deprecated,,,2026-08-13T03:11:13.898295Z,2026-11-20T04:53:42.131487Z
+statusChanged,work.agentexchange/measured-data,active,deprecated,,,2026-09-24T00:37:51.623075Z,2026-11-20T04:54:05.602462Z

@@ -2380,19 +2380,19 @@ removed,io.github.Lykhoyda/ask-gemini,,,,,,
 removed,io.github.Lykhoyda/ask-grok,,,,,,
 removed,io.github.Lykhoyda/ask-ollama,,,,,,
 removed,org.californiabitcoin/agent-commerce,,,,,,
-statusChanged,ai.datasnack/datasnack,active,deprecated,,"DataSnack forecasting is retired. For DataSnack Outbox, see ai.datasnack/outbox.",2026-11-14T00:07:28.606215Z,2026-11-23T16:59:19.256067Z
-statusChanged,ai.guestlogic/guest-logic,active,deprecated,,"Renamed: use ai.guestlogic/hotel-pms (the same server, https://guestlogic.ai/mcp).",2026-11-13T15:24:22.142995Z,2026-11-23T20:13:02.04971Z
-statusChanged,com.liuwangcun.api/assets,,,"Superseded by com.liuwangcun.api/chinese-compliance-tools (same endpoint, clearer name).","Legacy name, use chinese-compliance-tools",2026-11-19T13:06:39.146657Z,2026-11-24T04:17:25.787548Z
-statusChanged,com.xn--5kvtwv52d/jizhineng-mcp-gateway,,,Duplicate entry; use com.xn--5kvtwv52d/jizhineng-mcp instead,"Superseded by com.xn--5kvtwv52d/jizhineng-mcp v1.1.0. Same gateway, updated description & endpoint https://mcp.xn--5kvtwv52d.com/mcp",2026-10-30T23:12:46.638456Z,2026-11-23T12:25:40.674211Z
-statusChanged,io.github.alanwang100/jizhineng-mcp,active,deprecated,,Migrated to com.xn--5kvtwv52d/jizhineng-mcp. Use https://mcp.xn--5kvtwv52d.com/mcp,2026-10-23T18:21:52.288918Z,2026-11-23T12:23:20.416001Z
-statusChanged,io.github.meestierolff/rankbyai,active,deprecated,,Moved to live.rankbyai/rankbyai,2026-11-20T19:09:38.305125Z,2026-11-23T15:27:39.85115Z
-statusChanged,io.github.uckhill/sidequest,active,deprecated,,Moved to com.sidequestpays/sidequest,2026-11-20T04:00:30.028413Z,2026-11-23T18:30:10.327866Z
-statusChanged,tech.thecompound.opencollege/opencollege,active,deprecated,,Moved to org.getopencollege/opencollege,2026-11-23T09:54:48.865983Z,2026-11-23T18:07:21.687355Z
-statusChanged,tech.thecompound.openinjury/openinjury,active,deprecated,,Moved to org.openinjury/openinjury,2026-11-23T09:54:55.601549Z,2026-11-23T18:07:21.945052Z
-statusChanged,tech.thecompound.openmortgage/openmortgage,active,deprecated,,Moved to org.getopenmortgage/openmortgage,2026-11-23T06:16:34.466579Z,2026-11-23T18:07:22.215971Z
-statusChanged,tech.thecompound/blockdex,active,deprecated,,Retired,2026-10-05T11:33:25.418146Z,2026-11-23T18:07:22.458612Z
-statusChanged,tech.thecompound/compound-mcp,active,deprecated,,Retired with thecompound.tech,2026-10-15T23:20:51.117328Z,2026-11-23T18:07:22.702852Z
-statusChanged,tv.makata/bim,active,deprecated,,Moved to app.usebim/bim (https://mcp.usebim.app/mcp),2026-09-03T21:22:47.568716Z,2026-11-23T22:04:06.360902Z
-statusChanged,uk.co.cybercentry/erc-8126-scan,active,deprecated,,"Moved to ai.erc8126scan/erc8126-scan - same endpoint, current figures.",2026-08-22T14:18:18.275211Z,2026-11-23T16:50:21.657383Z
-statusChanged,vn.eno/partner-api,active,deprecated,,"Merged into vn.eno/commerce (eno Agentic Commerce, https://eno.vn/api/mcp): one server with the search, shop, chat, ad and docs tools.",2026-11-14T17:35:55.315375Z,2026-11-23T14:32:24.878261Z
-statusChanged,vn.eno/search,active,deprecated,,"Merged into vn.eno/commerce (eno Agentic Commerce, https://eno.vn/api/mcp): one server with the search, shop, chat, ad and docs tools.",2026-11-16T15:29:27.448763Z,2026-11-23T14:32:25.114373Z
+statusChanged,ai.datasnack/datasnack,active,deprecated,,,2026-11-14T00:07:28.606215Z,2026-11-23T16:59:19.256067Z
+statusChanged,ai.guestlogic/guest-logic,active,deprecated,,,2026-11-13T15:24:22.142995Z,2026-11-23T20:13:02.04971Z
+statusChanged,com.liuwangcun.api/assets,,,,,2026-11-19T13:06:39.146657Z,2026-11-24T04:17:25.787548Z
+statusChanged,com.xn--5kvtwv52d/jizhineng-mcp-gateway,,,,,2026-10-30T23:12:46.638456Z,2026-11-23T12:25:40.674211Z
+statusChanged,io.github.alanwang100/jizhineng-mcp,active,deprecated,,,2026-10-23T18:21:52.288918Z,2026-11-23T12:23:20.416001Z
+statusChanged,io.github.meestierolff/rankbyai,active,deprecated,,,2026-11-20T19:09:38.305125Z,2026-11-23T15:27:39.85115Z
+statusChanged,io.github.uckhill/sidequest,active,deprecated,,,2026-11-20T04:00:30.028413Z,2026-11-23T18:30:10.327866Z
+statusChanged,tech.thecompound.opencollege/opencollege,active,deprecated,,,2026-11-23T09:54:48.865983Z,2026-11-23T18:07:21.687355Z
+statusChanged,tech.thecompound.openinjury/openinjury,active,deprecated,,,2026-11-23T09:54:55.601549Z,2026-11-23T18:07:21.945052Z
+statusChanged,tech.thecompound.openmortgage/openmortgage,active,deprecated,,,2026-11-23T06:16:34.466579Z,2026-11-23T18:07:22.215971Z
+statusChanged,tech.thecompound/blockdex,active,deprecated,,,2026-10-05T11:33:25.418146Z,2026-11-23T18:07:22.458612Z
+statusChanged,tech.thecompound/compound-mcp,active,deprecated,,,2026-10-15T23:20:51.117328Z,2026-11-23T18:07:22.702852Z
+statusChanged,tv.makata/bim,active,deprecated,,,2026-09-03T21:22:47.568716Z,2026-11-23T22:04:06.360902Z
+statusChanged,uk.co.cybercentry/erc-8126-scan,active,deprecated,,,2026-08-22T14:18:18.275211Z,2026-11-23T16:50:21.657383Z
+statusChanged,vn.eno/partner-api,active,deprecated,,,2026-11-14T17:35:55.315375Z,2026-11-23T14:32:24.878261Z
+statusChanged,vn.eno/search,active,deprecated,,,2026-11-16T15:29:27.448763Z,2026-11-23T14:32:25.114373Z

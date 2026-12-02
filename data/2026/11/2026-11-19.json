@@ -6296,10 +6296,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved. See io.github.qants-labs/mizan-ledger"
-      },
       "updatedAt": {
         "from": "2026-11-14T15:58:41.043436Z",
         "to": "2026-11-18T21:52:49.707726Z"
@@ -6310,10 +6306,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use io.github.AnshumanAtrey/global-job-search-api, the same all-in-one job search"
       },
       "updatedAt": {
         "from": "2026-11-12T21:59:43.509791Z",
@@ -6326,10 +6318,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Reins has closed and is no longer maintained."
-      },
       "updatedAt": {
         "from": "2026-10-04T02:36:54.463281Z",
         "to": "2026-11-18T22:40:48.492631Z"
@@ -6340,10 +6328,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to com.pinlyx/crm (npm: pinlyx-mcp, remote: https://api.pinlyx.com/mcp)."
       },
       "updatedAt": {
         "from": "2026-09-21T17:08:10.593734Z",
@@ -6356,10 +6340,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.langmail/caldav-mcp"
-      },
       "updatedAt": {
         "from": "2026-05-27T09:24:56.888788Z",
         "to": "2026-11-19T11:47:39.345325Z"
@@ -6370,10 +6350,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.langmail/carddav-mcp"
       },
       "updatedAt": {
         "from": "2026-11-18T09:38:48.454456Z",
@@ -6386,10 +6362,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to Gryz. Use io.github.grtwo-jcansler/gryz at https://www.gryz.ai/api/mcp"
-      },
       "updatedAt": {
         "from": "2026-06-15T00:57:16.63497Z",
         "to": "2026-11-18T15:21:24.877118Z"
@@ -6400,10 +6372,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use io.github.Blawby/blawby at https://blawby.com/api/mcp."
       },
       "updatedAt": {
         "from": "2026-11-16T12:21:12.385278Z",
@@ -6416,10 +6384,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to io.github.modern-ai-inc/ai-recommendation-rate-mcp. Same endpoint."
-      },
       "updatedAt": {
         "from": "2026-10-03T15:53:34.878762Z",
         "to": "2026-11-18T15:59:36.343595Z"
@@ -6430,10 +6394,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: this server is now net.thingspool/robot-rooms (Robot Rooms, a game by ThingsPool)."
       },
       "updatedAt": {
         "from": "2026-11-17T01:16:41.618538Z",

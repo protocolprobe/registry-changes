@@ -6674,10 +6674,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use ai.denegra.taskthread/taskthread"
-      },
       "updatedAt": {
         "from": "2026-11-12T09:42:53.045895Z",
         "to": "2026-11-13T14:56:37.160685Z"
@@ -6688,10 +6684,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Deal Score is closed."
       },
       "updatedAt": {
         "from": "2026-10-07T22:44:20.094479Z",
@@ -6704,10 +6696,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Galactic Radar is closed. Galactic Bridge's service for AI agents is com.galacticbridge/sourcing at https://galacticbridge.com/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-07T01:34:09.04848Z",
         "to": "2026-11-14T10:05:52.456611Z"
@@ -6718,10 +6706,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Superseded by a newer version."
       },
       "updatedAt": {
         "from": "2026-11-12T17:46:11.530937Z",
@@ -6734,10 +6718,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to dev.qrdx/qrdx (same server: https://mcp.qrdx.dev/mcp)."
-      },
       "updatedAt": {
         "from": "2026-11-12T22:25:04.838888Z",
         "to": "2026-11-14T09:44:59.298332Z"
@@ -6748,10 +6728,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired on 2026-11-14. This project is no longer maintained; no further updates, security fixes, or support are planned."
       },
       "updatedAt": {
         "from": "2026-06-19T05:26:35.580133Z",
@@ -6764,10 +6740,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by io.feedlio/feedlio, hosted at https://mcp.feedlio.io/mcp"
-      },
       "updatedAt": {
         "from": "2026-09-10T09:24:30.852781Z",
         "to": "2026-11-13T15:50:02.965159Z"
@@ -6778,10 +6750,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-aiops (repository: github.com/vmware-skills/VMware-AIops). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-25T07:33:14.345975Z",
@@ -6794,10 +6762,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-aria (repository: github.com/vmware-skills/VMware-Aria). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T15:49:25.391085Z",
         "to": "2026-11-13T15:18:00.061424Z"
@@ -6808,10 +6772,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-avi (repository: github.com/vmware-skills/VMware-AVI). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-21T15:50:46.622787Z",
@@ -6824,10 +6784,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-debug (repository: github.com/vmware-skills/VMware-Debug). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T11:49:00.037731Z",
         "to": "2026-11-13T15:17:08.687153Z"
@@ -6838,10 +6794,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-harden (repository: github.com/vmware-skills/VMware-Harden). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-21T13:10:06.412351Z",
@@ -6854,10 +6806,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-log-insight (repository: github.com/vmware-skills/VMware-Log-Insight). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T15:52:04.207328Z",
         "to": "2026-11-13T15:17:23.247178Z"
@@ -6868,10 +6816,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-monitor (repository: github.com/vmware-skills/VMware-Monitor). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-21T15:47:49.398616Z",
@@ -6884,10 +6828,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-nsx (repository: github.com/vmware-skills/VMware-NSX). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T15:50:03.453656Z",
         "to": "2026-11-13T15:18:18.576596Z"
@@ -6898,10 +6838,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-nsx-security (repository: github.com/vmware-skills/VMware-NSX-Security). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-21T15:50:38.788793Z",
@@ -6914,10 +6850,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-pilot (repository: github.com/vmware-skills/VMware-Pilot). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T11:49:29.358887Z",
         "to": "2026-11-13T15:17:15.633131Z"
@@ -6928,10 +6860,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-storage (repository: github.com/vmware-skills/VMware-Storage). Install the new name for current versions."
       },
       "updatedAt": {
         "from": "2026-07-21T15:47:58.50275Z",
@@ -6944,10 +6872,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-vdi (repository: github.com/vmware-skills/VMware-VDI). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-31T14:17:21.283163Z",
         "to": "2026-11-13T15:17:12.717083Z"
@@ -6959,10 +6883,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.vmware-skills/vmware-vks (repository: github.com/vmware-skills/VMware-VKS). Install the new name for current versions."
-      },
       "updatedAt": {
         "from": "2026-07-21T15:48:33.996717Z",
         "to": "2026-11-13T15:17:43.290965Z"
@@ -6973,10 +6893,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: this server is now net.dmytro-prototypes/cad-control-mcp-server (npm @dmytro-prototypes/cad-control-mcp-server). See https://dmytro-prototypes.net/products/control-autocad"
       },
       "updatedAt": {
         "from": "2026-09-08T20:36:08.645404Z",

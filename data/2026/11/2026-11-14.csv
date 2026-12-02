@@ -1790,24 +1790,24 @@ removed,com.bizgigz/talent-ecosystem,,,,,,
 removed,io.github.2xe/ask-emil,,,,,,
 removed,io.github.DanKaten/packageguard,,,,,,
 removed,io.github.som2026-commits/kestrova,,,,,,
-statusChanged,ai.denegra.taskflow/taskflow,active,deprecated,,Renamed: use ai.denegra.taskthread/taskthread,2026-11-12T09:42:53.045895Z,2026-11-13T14:56:37.160685Z
-statusChanged,com.cardealscore/dealscore,active,deprecated,,Deal Score is closed.,2026-10-07T22:44:20.094479Z,2026-11-13T18:29:11.570052Z
-statusChanged,com.galacticbridge/radar-exit-check,active,deprecated,,Galactic Radar is closed. Galactic Bridge's service for AI agents is com.galacticbridge/sourcing at https://galacticbridge.com/mcp,2026-11-07T01:34:09.04848Z,2026-11-14T10:05:52.456611Z
-statusChanged,io.github.Ishan73744/aurelmark,active,deprecated,,Superseded by a newer version.,2026-11-12T17:46:11.530937Z,2026-11-13T16:18:39.382154Z
-statusChanged,io.github.bucharitesh/qrdx,active,deprecated,,Moved to dev.qrdx/qrdx (same server: https://mcp.qrdx.dev/mcp).,2026-11-12T22:25:04.838888Z,2026-11-14T09:44:59.298332Z
-statusChanged,io.github.charistas/posokanei-mcp,active,deprecated,,"Retired on 2026-11-14. This project is no longer maintained; no further updates, security fixes, or support are planned.",2026-06-19T05:26:35.580133Z,2026-11-14T08:33:20.981525Z
-statusChanged,io.github.itechsoftsolution16/feedlio,active,deprecated,,"Replaced by io.feedlio/feedlio, hosted at https://mcp.feedlio.io/mcp",2026-09-10T09:24:30.852781Z,2026-11-13T15:50:02.965159Z
-statusChanged,io.github.zw008/vmware-aiops,active,deprecated,,Moved to io.github.vmware-skills/vmware-aiops (repository: github.com/vmware-skills/VMware-AIops). Install the new name for current versions.,2026-07-25T07:33:14.345975Z,2026-11-13T15:17:30.190215Z
-statusChanged,io.github.zw008/vmware-aria,active,deprecated,,Moved to io.github.vmware-skills/vmware-aria (repository: github.com/vmware-skills/VMware-Aria). Install the new name for current versions.,2026-07-21T15:49:25.391085Z,2026-11-13T15:18:00.061424Z
-statusChanged,io.github.zw008/vmware-avi,active,deprecated,,Moved to io.github.vmware-skills/vmware-avi (repository: github.com/vmware-skills/VMware-AVI). Install the new name for current versions.,2026-07-21T15:50:46.622787Z,2026-11-13T15:18:12.636477Z
-statusChanged,io.github.zw008/vmware-debug,active,deprecated,,Moved to io.github.vmware-skills/vmware-debug (repository: github.com/vmware-skills/VMware-Debug). Install the new name for current versions.,2026-07-21T11:49:00.037731Z,2026-11-13T15:17:08.687153Z
-statusChanged,io.github.zw008/vmware-harden,active,deprecated,,Moved to io.github.vmware-skills/vmware-harden (repository: github.com/vmware-skills/VMware-Harden). Install the new name for current versions.,2026-07-21T13:10:06.412351Z,2026-11-13T15:18:04.629489Z
-statusChanged,io.github.zw008/vmware-log-insight,active,deprecated,,Moved to io.github.vmware-skills/vmware-log-insight (repository: github.com/vmware-skills/VMware-Log-Insight). Install the new name for current versions.,2026-07-21T15:52:04.207328Z,2026-11-13T15:17:23.247178Z
-statusChanged,io.github.zw008/vmware-monitor,active,deprecated,,Moved to io.github.vmware-skills/vmware-monitor (repository: github.com/vmware-skills/VMware-Monitor). Install the new name for current versions.,2026-07-21T15:47:49.398616Z,2026-11-13T15:17:37.071047Z
-statusChanged,io.github.zw008/vmware-nsx,active,deprecated,,Moved to io.github.vmware-skills/vmware-nsx (repository: github.com/vmware-skills/VMware-NSX). Install the new name for current versions.,2026-07-21T15:50:03.453656Z,2026-11-13T15:18:18.576596Z
-statusChanged,io.github.zw008/vmware-nsx-security,active,deprecated,,Moved to io.github.vmware-skills/vmware-nsx-security (repository: github.com/vmware-skills/VMware-NSX-Security). Install the new name for current versions.,2026-07-21T15:50:38.788793Z,2026-11-13T15:18:22.830623Z
-statusChanged,io.github.zw008/vmware-pilot,active,deprecated,,Moved to io.github.vmware-skills/vmware-pilot (repository: github.com/vmware-skills/VMware-Pilot). Install the new name for current versions.,2026-07-21T11:49:29.358887Z,2026-11-13T15:17:15.633131Z
-statusChanged,io.github.zw008/vmware-storage,active,deprecated,,Moved to io.github.vmware-skills/vmware-storage (repository: github.com/vmware-skills/VMware-Storage). Install the new name for current versions.,2026-07-21T15:47:58.50275Z,2026-11-13T15:17:52.05724Z
-statusChanged,io.github.zw008/vmware-vdi,active,deprecated,,Moved to io.github.vmware-skills/vmware-vdi (repository: github.com/vmware-skills/VMware-VDI). Install the new name for current versions.,2026-07-31T14:17:21.283163Z,2026-11-13T15:17:12.717083Z
-statusChanged,io.github.zw008/vmware-vks,active,deprecated,,Moved to io.github.vmware-skills/vmware-vks (repository: github.com/vmware-skills/VMware-VKS). Install the new name for current versions.,2026-07-21T15:48:33.996717Z,2026-11-13T15:17:43.290965Z
-statusChanged,net.dmytro-prototypes/cadbridge-mcp-autocad,active,deprecated,,Renamed: this server is now net.dmytro-prototypes/cad-control-mcp-server (npm @dmytro-prototypes/cad-control-mcp-server). See https://dmytro-prototypes.net/products/control-autocad,2026-09-08T20:36:08.645404Z,2026-11-14T08:27:56.721869Z
+statusChanged,ai.denegra.taskflow/taskflow,active,deprecated,,,2026-11-12T09:42:53.045895Z,2026-11-13T14:56:37.160685Z
+statusChanged,com.cardealscore/dealscore,active,deprecated,,,2026-10-07T22:44:20.094479Z,2026-11-13T18:29:11.570052Z
+statusChanged,com.galacticbridge/radar-exit-check,active,deprecated,,,2026-11-07T01:34:09.04848Z,2026-11-14T10:05:52.456611Z
+statusChanged,io.github.Ishan73744/aurelmark,active,deprecated,,,2026-11-12T17:46:11.530937Z,2026-11-13T16:18:39.382154Z
+statusChanged,io.github.bucharitesh/qrdx,active,deprecated,,,2026-11-12T22:25:04.838888Z,2026-11-14T09:44:59.298332Z
+statusChanged,io.github.charistas/posokanei-mcp,active,deprecated,,,2026-06-19T05:26:35.580133Z,2026-11-14T08:33:20.981525Z
+statusChanged,io.github.itechsoftsolution16/feedlio,active,deprecated,,,2026-09-10T09:24:30.852781Z,2026-11-13T15:50:02.965159Z
+statusChanged,io.github.zw008/vmware-aiops,active,deprecated,,,2026-07-25T07:33:14.345975Z,2026-11-13T15:17:30.190215Z
+statusChanged,io.github.zw008/vmware-aria,active,deprecated,,,2026-07-21T15:49:25.391085Z,2026-11-13T15:18:00.061424Z
+statusChanged,io.github.zw008/vmware-avi,active,deprecated,,,2026-07-21T15:50:46.622787Z,2026-11-13T15:18:12.636477Z
+statusChanged,io.github.zw008/vmware-debug,active,deprecated,,,2026-07-21T11:49:00.037731Z,2026-11-13T15:17:08.687153Z
+statusChanged,io.github.zw008/vmware-harden,active,deprecated,,,2026-07-21T13:10:06.412351Z,2026-11-13T15:18:04.629489Z
+statusChanged,io.github.zw008/vmware-log-insight,active,deprecated,,,2026-07-21T15:52:04.207328Z,2026-11-13T15:17:23.247178Z
+statusChanged,io.github.zw008/vmware-monitor,active,deprecated,,,2026-07-21T15:47:49.398616Z,2026-11-13T15:17:37.071047Z
+statusChanged,io.github.zw008/vmware-nsx,active,deprecated,,,2026-07-21T15:50:03.453656Z,2026-11-13T15:18:18.576596Z
+statusChanged,io.github.zw008/vmware-nsx-security,active,deprecated,,,2026-07-21T15:50:38.788793Z,2026-11-13T15:18:22.830623Z
+statusChanged,io.github.zw008/vmware-pilot,active,deprecated,,,2026-07-21T11:49:29.358887Z,2026-11-13T15:17:15.633131Z
+statusChanged,io.github.zw008/vmware-storage,active,deprecated,,,2026-07-21T15:47:58.50275Z,2026-11-13T15:17:52.05724Z
+statusChanged,io.github.zw008/vmware-vdi,active,deprecated,,,2026-07-31T14:17:21.283163Z,2026-11-13T15:17:12.717083Z
+statusChanged,io.github.zw008/vmware-vks,active,deprecated,,,2026-07-21T15:48:33.996717Z,2026-11-13T15:17:43.290965Z
+statusChanged,net.dmytro-prototypes/cadbridge-mcp-autocad,active,deprecated,,,2026-09-08T20:36:08.645404Z,2026-11-14T08:27:56.721869Z

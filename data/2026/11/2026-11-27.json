@@ -7069,10 +7069,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to co.glp1prices/glp1-price-index"
-      },
       "updatedAt": {
         "from": "2026-11-25T07:30:13.545367Z",
         "to": "2026-11-26T13:08:59.660889Z"
@@ -7083,10 +7079,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to com.luminous-algo/luminous-mcp-optical-engineering-raytracing"
       },
       "updatedAt": {
         "from": "2026-11-25T09:16:08.747597Z",
@@ -7099,10 +7091,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Project shut down"
-      },
       "updatedAt": {
         "from": "2026-11-11T08:05:19.785506Z",
         "to": "2026-11-27T03:57:33.162521Z"
@@ -7113,10 +7101,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 27 Nov 2026: the Actor is no longer available."
       },
       "updatedAt": {
         "from": "2026-09-26T14:47:31.820816Z",
@@ -7129,10 +7113,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired 27 Nov 2026: the Actor is no longer available."
-      },
       "updatedAt": {
         "from": "2026-09-26T14:46:58.779469Z",
         "to": "2026-11-27T08:50:22.185235Z"
@@ -7143,10 +7123,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Service discontinued on 2026-11-27. The nmjib.com MCP endpoint is no longer available; read https://nmjib.com directly."
       },
       "updatedAt": {
         "from": "2026-09-16T14:49:27.73405Z",
@@ -7159,10 +7135,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Moved to io.github.sceneview/mcp"
-      },
       "updatedAt": {
         "from": "2026-03-25T10:32:40.391536Z",
         "to": "2026-11-26T20:50:08.343044Z"
@@ -7173,10 +7145,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use io.github.balrok12/choiflix for AI pricing. Connection instructions: https://choiflix.md/docs/mcp/"
       },
       "updatedAt": {
         "from": "2026-11-09T08:38:52.964471Z",

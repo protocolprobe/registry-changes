@@ -2212,11 +2212,11 @@ removed,io.github.zz959397ghb/zzm73nips,,,,,,
 removed,io.github.zz959397ghb/zzm73v6,,,,,,
 removed,io.github.zz959397ghb/zzm75,,,,,,
 returned,ai.eukollab/eukreate-find-home,,,,,,
-statusChanged,co.founden.glp1pricesco/glp1-price-index,active,deprecated,,Moved to co.glp1prices/glp1-price-index,2026-11-25T07:30:13.545367Z,2026-11-26T13:08:59.660889Z
-statusChanged,com.luminous-algo/luminous-mcp,active,deprecated,,Moved to com.luminous-algo/luminous-mcp-optical-engineering-raytracing,2026-11-25T09:16:08.747597Z,2026-11-26T16:02:57.373733Z
-statusChanged,com.mcpheartbeat/mcp-heartbeat,active,deprecated,,Project shut down,2026-11-11T08:05:19.785506Z,2026-11-27T03:57:33.162521Z
-statusChanged,com.meridianlabssoftware/ats-jobs,active,deprecated,,Retired 27 Nov 2026: the Actor is no longer available.,2026-09-26T14:47:31.820816Z,2026-11-27T08:50:23.055161Z
-statusChanged,com.meridianlabssoftware/google-trends,active,deprecated,,Retired 27 Nov 2026: the Actor is no longer available.,2026-09-26T14:46:58.779469Z,2026-11-27T08:50:22.185235Z
-statusChanged,com.nmjib/nmjib,active,deprecated,,Service discontinued on 2026-11-27. The nmjib.com MCP endpoint is no longer available; read https://nmjib.com directly.,2026-09-16T14:49:27.73405Z,2026-11-27T04:45:06.226186Z
-statusChanged,io.github.ThomasGorisse/sceneview,active,deprecated,,Moved to io.github.sceneview/mcp,2026-03-25T10:32:40.391536Z,2026-11-26T20:50:08.343044Z
-statusChanged,io.github.balrok12/archive-md,active,deprecated,,Use io.github.balrok12/choiflix for AI pricing. Connection instructions: https://choiflix.md/docs/mcp/,2026-11-09T08:38:52.964471Z,2026-11-26T17:15:40.28445Z
+statusChanged,co.founden.glp1pricesco/glp1-price-index,active,deprecated,,,2026-11-25T07:30:13.545367Z,2026-11-26T13:08:59.660889Z
+statusChanged,com.luminous-algo/luminous-mcp,active,deprecated,,,2026-11-25T09:16:08.747597Z,2026-11-26T16:02:57.373733Z
+statusChanged,com.mcpheartbeat/mcp-heartbeat,active,deprecated,,,2026-11-11T08:05:19.785506Z,2026-11-27T03:57:33.162521Z
+statusChanged,com.meridianlabssoftware/ats-jobs,active,deprecated,,,2026-09-26T14:47:31.820816Z,2026-11-27T08:50:23.055161Z
+statusChanged,com.meridianlabssoftware/google-trends,active,deprecated,,,2026-09-26T14:46:58.779469Z,2026-11-27T08:50:22.185235Z
+statusChanged,com.nmjib/nmjib,active,deprecated,,,2026-09-16T14:49:27.73405Z,2026-11-27T04:45:06.226186Z
+statusChanged,io.github.ThomasGorisse/sceneview,active,deprecated,,,2026-03-25T10:32:40.391536Z,2026-11-26T20:50:08.343044Z
+statusChanged,io.github.balrok12/archive-md,active,deprecated,,,2026-11-09T08:38:52.964471Z,2026-11-26T17:15:40.28445Z

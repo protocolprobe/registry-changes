@@ -1802,6 +1802,6 @@ newVersion,xyz.t0ll/toll,1.0.3,1.0.4,,,,
 removed,com.aiapplyd/aiapplyd,,,,,,
 removed,io.github.plastrlab/skyelight-mcp,,,,,,
 removed,io.github.tera-sarah/ndaa-ai,,,,,,
-statusChanged,ai.storerouter/storerouter,active,deprecated,,Replaced by ai.storerouter/developer (https://mcp.dev.storerouter.ai/mcp). Merchants: ai.storerouter/merchant.,2026-11-04T16:39:11.194521Z,2026-11-05T20:53:30.0928Z
-statusChanged,com.commonrig/commonrig,active,deprecated,,Retired with the CommonRig store; no longer maintained.,2026-10-19T01:06:30.058688Z,2026-11-05T15:09:46.115359Z
-statusChanged,io.github.johnisanerd/zillow-api,active,deprecated,,Retired: the Zillow Actor behind this server no longer returns data.,2026-09-08T01:13:23.576835Z,2026-11-05T22:13:02.25479Z
+statusChanged,ai.storerouter/storerouter,active,deprecated,,,2026-11-04T16:39:11.194521Z,2026-11-05T20:53:30.0928Z
+statusChanged,com.commonrig/commonrig,active,deprecated,,,2026-10-19T01:06:30.058688Z,2026-11-05T15:09:46.115359Z
+statusChanged,io.github.johnisanerd/zillow-api,active,deprecated,,,2026-09-08T01:13:23.576835Z,2026-11-05T22:13:02.25479Z

@@ -7726,10 +7726,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by ai.storerouter/developer (https://mcp.dev.storerouter.ai/mcp). Merchants: ai.storerouter/merchant."
-      },
       "updatedAt": {
         "from": "2026-11-04T16:39:11.194521Z",
         "to": "2026-11-05T20:53:30.0928Z"
@@ -7741,10 +7737,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired with the CommonRig store; no longer maintained."
-      },
       "updatedAt": {
         "from": "2026-10-19T01:06:30.058688Z",
         "to": "2026-11-05T15:09:46.115359Z"
@@ -7755,10 +7747,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired: the Zillow Actor behind this server no longer returns data."
       },
       "updatedAt": {
         "from": "2026-09-08T01:13:23.576835Z",

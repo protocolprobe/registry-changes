@@ -1838,15 +1838,15 @@ removed,io.github.char5742/uspto-patents-mcp,,,,,,
 removed,io.github.crunchtools/trentina,,,,,,
 removed,io.github.diegobruegger-prog/shortformkit,,,,,,
 removed,io.github.nanoparse-dev/nanoparse-mcp,,,,,,
-statusChanged,ai.pidgeon/mcp,active,deprecated,,Pidgeon is now Zurchin: com.zurchin/mcp,2026-11-27T09:32:43.500946Z,2026-11-27T16:54:35.456715Z
-statusChanged,com.andrechek.room-planner/mcp,active,deprecated,,Renamed: use com.andrechek.room-planner/room-planner (same endpoint https://room-planner.andrechek.com/mcp).,2026-11-25T21:48:51.094746Z,2026-11-27T21:22:08.285336Z
-statusChanged,com.mcplookup/mcp,active,deprecated,,The MCPLookup public MCP server has been retired.,2026-08-17T01:21:38.642946Z,2026-11-27T16:46:34.476928Z
-statusChanged,com.thetempleofdoom.titan-mcp/titan,active,deprecated,,Offline: the GPU host behind this server is down. Will return when hardware is back.,2026-09-23T16:13:45.424017Z,2026-11-28T00:19:22.487012Z
-statusChanged,com.wedding-seat/wedding-planner,active,deprecated,,Wedding Seat has closed and this server no longer runs.,2026-07-16T07:43:22.832746Z,2026-11-27T15:13:10.964189Z
-statusChanged,io.github.f-tiger/getecoback-climate-weather,active,deprecated,,Use io.github.f-tiger/hvac-btu-heat-klimaanlage at https://getecoback.com/mcp/v1. This legacy URL remains compatible.,2026-08-11T15:17:50.360711Z,2026-11-27T13:41:38.810299Z
-statusChanged,io.github.f-tiger/getecoback-raumklima,active,deprecated,,Use io.github.f-tiger/hvac-btu-heat-klimaanlage at https://getecoback.com/mcp/v1. This legacy URL remains compatible.,2026-08-11T15:17:50.639331Z,2026-11-27T13:41:39.544677Z
-statusChanged,io.github.hawaleska/packaging-symbols,active,deprecated,,"QYSLEY PackagingSymbols is transitioning to a standalone AI Agent Skill distributed through Agensi. This MCP server is being retired. For product information and future updates, visit https://qysley.se.",2026-11-22T21:29:32.167766Z,2026-11-27T17:11:22.014557Z
-statusChanged,io.github.nachthelad/argentina-mcp,active,deprecated,,Replaced by ar.com.nachthelad/argentina-mcp. Use https://argentina-mcp.nachthelad.com.ar/mcp.,2026-11-27T00:39:01.719169Z,2026-11-27T12:42:41.991723Z
-statusChanged,io.github.pironjulien/nexus-agymail,active,deprecated,,Retired on 2026-11-24. Antigravity now has an official Gmail connector.,2026-11-08T10:53:24.687733Z,2026-11-27T16:07:28.966777Z
-statusChanged,io.github.pironjulien/nexus-indesign,active,deprecated,,Retired on 2026-11-27. Adobe's official Adobe for Creativity connector covers InDesign.,2026-11-11T10:39:21.239448Z,2026-11-27T16:07:28.325961Z
-statusChanged,io.github.wnsod/oneqaz-trading-mcp,active,deprecated,,Renamed to ai.felpra/felpra-trading-mcp — https://felpra.ai,2026-10-17T01:40:38.998412Z,2026-11-27T14:20:47.833797Z
+statusChanged,ai.pidgeon/mcp,active,deprecated,,,2026-11-27T09:32:43.500946Z,2026-11-27T16:54:35.456715Z
+statusChanged,com.andrechek.room-planner/mcp,active,deprecated,,,2026-11-25T21:48:51.094746Z,2026-11-27T21:22:08.285336Z
+statusChanged,com.mcplookup/mcp,active,deprecated,,,2026-08-17T01:21:38.642946Z,2026-11-27T16:46:34.476928Z
+statusChanged,com.thetempleofdoom.titan-mcp/titan,active,deprecated,,,2026-09-23T16:13:45.424017Z,2026-11-28T00:19:22.487012Z
+statusChanged,com.wedding-seat/wedding-planner,active,deprecated,,,2026-07-16T07:43:22.832746Z,2026-11-27T15:13:10.964189Z
+statusChanged,io.github.f-tiger/getecoback-climate-weather,active,deprecated,,,2026-08-11T15:17:50.360711Z,2026-11-27T13:41:38.810299Z
+statusChanged,io.github.f-tiger/getecoback-raumklima,active,deprecated,,,2026-08-11T15:17:50.639331Z,2026-11-27T13:41:39.544677Z
+statusChanged,io.github.hawaleska/packaging-symbols,active,deprecated,,,2026-11-22T21:29:32.167766Z,2026-11-27T17:11:22.014557Z
+statusChanged,io.github.nachthelad/argentina-mcp,active,deprecated,,,2026-11-27T00:39:01.719169Z,2026-11-27T12:42:41.991723Z
+statusChanged,io.github.pironjulien/nexus-agymail,active,deprecated,,,2026-11-08T10:53:24.687733Z,2026-11-27T16:07:28.966777Z
+statusChanged,io.github.pironjulien/nexus-indesign,active,deprecated,,,2026-11-11T10:39:21.239448Z,2026-11-27T16:07:28.325961Z
+statusChanged,io.github.wnsod/oneqaz-trading-mcp,active,deprecated,,,2026-10-17T01:40:38.998412Z,2026-11-27T14:20:47.833797Z

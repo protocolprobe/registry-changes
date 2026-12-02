@@ -6158,10 +6158,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Pidgeon is now Zurchin: com.zurchin/mcp"
-      },
       "updatedAt": {
         "from": "2026-11-27T09:32:43.500946Z",
         "to": "2026-11-27T16:54:35.456715Z"
@@ -6172,10 +6168,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed: use com.andrechek.room-planner/room-planner (same endpoint https://room-planner.andrechek.com/mcp)."
       },
       "updatedAt": {
         "from": "2026-11-25T21:48:51.094746Z",
@@ -6188,10 +6180,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "The MCPLookup public MCP server has been retired."
-      },
       "updatedAt": {
         "from": "2026-08-17T01:21:38.642946Z",
         "to": "2026-11-27T16:46:34.476928Z"
@@ -6202,10 +6190,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Offline: the GPU host behind this server is down. Will return when hardware is back."
       },
       "updatedAt": {
         "from": "2026-09-23T16:13:45.424017Z",
@@ -6218,10 +6202,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Wedding Seat has closed and this server no longer runs."
-      },
       "updatedAt": {
         "from": "2026-07-16T07:43:22.832746Z",
         "to": "2026-11-27T15:13:10.964189Z"
@@ -6232,10 +6212,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Use io.github.f-tiger/hvac-btu-heat-klimaanlage at https://getecoback.com/mcp/v1. This legacy URL remains compatible."
       },
       "updatedAt": {
         "from": "2026-08-11T15:17:50.360711Z",
@@ -6248,10 +6224,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Use io.github.f-tiger/hvac-btu-heat-klimaanlage at https://getecoback.com/mcp/v1. This legacy URL remains compatible."
-      },
       "updatedAt": {
         "from": "2026-08-11T15:17:50.639331Z",
         "to": "2026-11-27T13:41:39.544677Z"
@@ -6262,10 +6234,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "QYSLEY PackagingSymbols is transitioning to a standalone AI Agent Skill distributed through Agensi. This MCP server is being retired. For product information and future updates, visit https://qysley.se."
       },
       "updatedAt": {
         "from": "2026-11-22T21:29:32.167766Z",
@@ -6278,10 +6246,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Replaced by ar.com.nachthelad/argentina-mcp. Use https://argentina-mcp.nachthelad.com.ar/mcp."
-      },
       "updatedAt": {
         "from": "2026-11-27T00:39:01.719169Z",
         "to": "2026-11-27T12:42:41.991723Z"
@@ -6292,10 +6256,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired on 2026-11-24. Antigravity now has an official Gmail connector."
       },
       "updatedAt": {
         "from": "2026-11-08T10:53:24.687733Z",
@@ -6308,10 +6268,6 @@
         "from": "active",
         "to": "deprecated"
       },
-      "statusMessage": {
-        "from": null,
-        "to": "Retired on 2026-11-27. Adobe's official Adobe for Creativity connector covers InDesign."
-      },
       "updatedAt": {
         "from": "2026-11-11T10:39:21.239448Z",
         "to": "2026-11-27T16:07:28.325961Z"
@@ -6322,10 +6278,6 @@
       "status": {
         "from": "active",
         "to": "deprecated"
-      },
-      "statusMessage": {
-        "from": null,
-        "to": "Renamed to ai.felpra/felpra-trading-mcp — https://felpra.ai"
       },
       "updatedAt": {
         "from": "2026-10-17T01:40:38.998412Z",
